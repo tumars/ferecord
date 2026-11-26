@@ -1,0 +1,14 @@
+sites/main/edgeone.json
+  h_93af5c22d6d8a7 10-19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "5a032272383386f92994e26e204be399a5a3a2ea",
+  "prompts": {},
+  "humans": {
+    "h_93af5c22d6d8a7": {
+      "author": "tumars <9925509+tumars@users.noreply.github.com>"
+    }
+  }
+}
