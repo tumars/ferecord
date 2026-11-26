@@ -1,0 +1,38 @@
+sites/artclue/public/assets/app-DUe614-C.js
+  h_93af5c22d6d8a7 1-3,5-6,9-10,15-16,18,21,25,27,34-36,48-50,53-54,56,58-60,62-63,65-68,70-72,76-77,80,84,86,89-90,94-99,102,111-114,118,122-126,128,130,135
+sites/artclue/public/assets/app-promotion-CWIAZZb7.js
+  h_93af5c22d6d8a7 1,6
+sites/artclue/public/assets/desktop-Dfk2RB5L.js
+  h_93af5c22d6d8a7 1-2,11-12,15,27,30,32-33,36,38-41,44,46-47,49,58-59,61,65-68,71,78,80,82-85,91,95,100,102-104,107-109,111-114,116-121,124,126-128,130-133,135-138,140,145-146,148,151,154,156-158,162-163,167,170,176-178,180,182-185,192,198-200,205,207,209-210,213,216-219,222-223,229
+sites/artclue/public/assets/hero-space-lRDyhdLr.js
+  h_93af5c22d6d8a7 1
+sites/artclue/public/assets/icon-CHHDhNJj.js
+  h_93af5c22d6d8a7 1
+sites/artclue/public/assets/index-DJBoT6fr.js
+  h_93af5c22d6d8a7 1-2,16,52,66,102,116,152,166,202,216,252,266,302,316,352,366,402,416,452
+sites/artclue/public/index.html
+  h_93af5c22d6d8a7 65,73-74,87-88,137,142-151,330,335
+sites/artclue/public/privacy-en.html
+  h_93af5c22d6d8a7 7-8
+sites/artclue/public/privacy-zh-Hant.html
+  h_93af5c22d6d8a7 7-8,24
+sites/artclue/public/privacy.html
+  h_93af5c22d6d8a7 7-8,24
+sites/artclue/public/robots.txt
+  h_93af5c22d6d8a7 1-4
+sites/artclue/public/sitemap.xml
+  h_93af5c22d6d8a7 1-38
+sites/artclue/public/source-version.txt
+  h_93af5c22d6d8a7 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "50c373d2ac87e0c4de8e7becdc0f64702711b088",
+  "prompts": {},
+  "humans": {
+    "h_93af5c22d6d8a7": {
+      "author": "tumars <9925509+tumars@users.noreply.github.com>"
+    }
+  }
+}
