@@ -1,0 +1,48 @@
+sites/artclue/edgeone.json
+  h_93af5c22d6d8a7 1-5
+sites/artclue/public/assets/app-BHFMVlrl.css
+  h_93af5c22d6d8a7 1
+sites/artclue/public/assets/app-CC0iNTV_.js
+  h_93af5c22d6d8a7 1-135
+sites/artclue/public/assets/app-promotion-DJ8njEqY.js
+  h_93af5c22d6d8a7 1-12
+sites/artclue/public/assets/app-promotion-DUPMThDz.css
+  h_93af5c22d6d8a7 1
+sites/artclue/public/assets/desktop-2xv4MlRJ.js
+  h_93af5c22d6d8a7 1-229
+sites/artclue/public/assets/desktop-wPeC591j.css
+  h_93af5c22d6d8a7 1
+sites/artclue/public/assets/hero-space-CCnlF3MM.css
+  h_93af5c22d6d8a7 1
+sites/artclue/public/assets/hero-space-_hTy0SVl.js
+  h_93af5c22d6d8a7 1-178
+sites/artclue/public/assets/icon-BSTLXO_I.js
+  h_93af5c22d6d8a7 1
+sites/artclue/public/assets/index-BHgG-St6.js
+  h_93af5c22d6d8a7 1-452
+sites/artclue/public/assets/index-BalK3cr9.css
+  h_93af5c22d6d8a7 1
+sites/artclue/public/images/credits.json
+  h_93af5c22d6d8a7 1
+sites/artclue/public/index.html
+  h_93af5c22d6d8a7 1-346
+sites/artclue/public/privacy-en.html
+  h_93af5c22d6d8a7 1-38
+sites/artclue/public/privacy-zh-Hant.html
+  h_93af5c22d6d8a7 1-38
+sites/artclue/public/privacy.html
+  h_93af5c22d6d8a7 1-47
+sites/artclue/public/source-version.txt
+  h_93af5c22d6d8a7 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "7f94373f11d674bb34ee4cfeb2334f4efd3a992d",
+  "prompts": {},
+  "humans": {
+    "h_93af5c22d6d8a7": {
+      "author": "tumars <9925509+tumars@users.noreply.github.com>"
+    }
+  }
+}
