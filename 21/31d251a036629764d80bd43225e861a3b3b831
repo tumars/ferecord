@@ -1,0 +1,19 @@
+sites/artclue/public/index.html
+  s_86fcb1f2de509a::t_fbd4cae15aa1d5 6-7,12,42,45,70,77,148,321
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "2131d251a036629764d80bd43225e861a3b3b831",
+  "prompts": {},
+  "sessions": {
+    "s_86fcb1f2de509a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2288d-6639-7c51-b08d-e27e5efee267",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "tumars <9925509+tumars@users.noreply.github.com>"
+    }
+  }
+}
