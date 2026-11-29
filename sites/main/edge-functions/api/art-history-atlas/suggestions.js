@@ -198,16 +198,29 @@ export async function onRequestGet(context) {
 
   const keys = [];
   let cursor;
-  while (keys.length < limit) {
-    const page = await kv.list({ prefix, cursor, limit: Math.min(256, limit - keys.length) });
-    for (const entry of page.keys || []) keys.push(entry.key);
-    if (page.complete || !page.cursor) break;
-    cursor = page.cursor;
+  try {
+    while (keys.length < limit) {
+      const options = { prefix, limit: Math.min(256, limit - keys.length) };
+      if (cursor) options.cursor = cursor;
+      const page = await kv.list(options);
+      for (const entry of page.keys || []) keys.push(entry.key);
+      if (page.complete || !page.cursor) break;
+      cursor = page.cursor;
+    }
+  } catch (error) {
+    console.error("Suggestion KV list failed", error instanceof Error ? error.message : String(error));
+    return jsonResponse(request, { ok: false, error: "storage_list_failed" }, 500);
   }
 
   const items = [];
   for (const key of keys) {
-    const raw = await kv.get(key);
+    let raw;
+    try {
+      raw = await kv.get(key);
+    } catch (error) {
+      console.error("Suggestion KV read failed", error instanceof Error ? error.message : String(error));
+      return jsonResponse(request, { ok: false, error: "storage_read_failed" }, 500);
+    }
     if (!raw) continue;
     try {
       items.push({ id: key, ...JSON.parse(raw) });
