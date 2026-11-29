@@ -1,0 +1,19 @@
+sites/main/edge-functions/api/art-history-atlas/suggestions.js
+  s_b9338021ba844c::t_26c5cf2734c893 1-257
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "113f02ebdc200f2416bc57722e7041a28939a9a3",
+  "prompts": {},
+  "sessions": {
+    "s_b9338021ba844c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a222ae-33ad-79e0-8aaa-b67b7db754fa",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "tumars <9925509+tumars@users.noreply.github.com>"
+    }
+  }
+}
