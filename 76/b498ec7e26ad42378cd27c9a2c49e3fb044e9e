@@ -1,0 +1,23 @@
+sites/artclue/public/privacy-en.html
+  s_c82c00c248617b::t_d7226ce0436a0d 24,32-33
+sites/artclue/public/privacy-zh-Hant.html
+  s_c82c00c248617b::t_7bf4cb0d4e2d1f 24,32-33
+sites/artclue/public/privacy.html
+  s_c82c00c248617b::t_23f177260e13ec 24,36-38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "76b498ec7e26ad42378cd27c9a2c49e3fb044e9e",
+  "prompts": {},
+  "sessions": {
+    "s_c82c00c248617b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22768-4294-72c3-b826-6c051a8a3a89",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "tumars <9925509+tumars@users.noreply.github.com>"
+    }
+  }
+}
