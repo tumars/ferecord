@@ -66,6 +66,7 @@ const {
   description,
   ogImage: initOgImage,
   canonicalURL,
+  contentLanguage,
   pubDatetime,
   modDatetime,
   timezone,
@@ -101,6 +102,7 @@ const ogImage = ogImageUrl
   description={description}
   ogImage={ogImage}
   canonicalURL={canonicalURL}
+  contentLanguage={contentLanguage}
   pubDatetime={pubDatetime}
   modDatetime={modDatetime}
 >
@@ -137,7 +139,9 @@ const ogImage = ogImageUrl
 
     <article
       id="article"
+      lang={contentLanguage}
       class:list={[
+        { "translated-post": contentLanguage },
         "mt-8 w-full",
         "app-prose max-w-app",
         "prose-pre:bg-(--shiki-light-bg) dark:prose-pre:bg-(--shiki-dark-bg)",
@@ -164,6 +168,12 @@ const ogImage = ogImageUrl
   </main>
   <Footer />
 </PostLayout>
+
+<style>
+  .translated-post :global(td) {
+    min-width: 8rem;
+  }
+</style>
 
 <script is:inline data-astro-rerun>
   function createProgressBar() {

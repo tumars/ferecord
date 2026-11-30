@@ -7,13 +7,14 @@ type Props = {
   description?: string;
   ogImage?: string;
   canonicalURL?: string;
+  contentLanguage?: string;
   pubDatetime?: Date;
   modDatetime?: Date | null;
 };
 
 const { site } = config;
 
-const { title, description, ogImage, canonicalURL, pubDatetime, modDatetime } =
+const { title, description, ogImage, canonicalURL, contentLanguage, pubDatetime, modDatetime } =
   Astro.props;
 
 const structuredData = {
@@ -21,6 +22,7 @@ const structuredData = {
   "@type": "BlogPosting",
   headline: title ?? site.title,
   image: ogImage,
+  ...(contentLanguage && { inLanguage: contentLanguage }),
   ...(pubDatetime && { datePublished: pubDatetime.toISOString() }),
   ...(modDatetime && { dateModified: modDatetime.toISOString() }),
   author: [
@@ -33,7 +35,7 @@ const structuredData = {
 };
 ---
 
-<Layout {title} {description} {ogImage} {canonicalURL}>
+<Layout {title} {description} {ogImage} {canonicalURL} {contentLanguage}>
   <Fragment slot="head">
     <!-- Override og:type for article pages -->
     <meta property="og:type" content="article" />
