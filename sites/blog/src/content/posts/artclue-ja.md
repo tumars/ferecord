@@ -35,7 +35,7 @@ Artclueでは、絵画の鑑賞を入口に、年表、人物、美術館を行�
 
 | 年表 | 作品の分類 | 時代のページ | 鑑賞ガイド |
 | :---: | :---: | :---: | :---: |
-| ![年代を動かして見る美術史の年表](/artclue-article/ja/cards/07-timeline.jpg) | ![時代別の作品一覧](/artclue-article/ja/cards/13-works-browse.jpg) | ![印象派の時代を紹介するページ](/artclue-article/ja/cards/14-period-hall.jpg) | ![絵と解説を読む鑑賞ガイド](/artclue-article/ja/cards/06-guide.jpg) |
+| ![1876年を表示した美術史の年表](/artclue-article/ja/cards/07-timeline.jpg) | ![時代別の作品一覧](/artclue-article/ja/cards/13-works-browse.jpg) | ![印象派の時代を紹介するページ](/artclue-article/ja/cards/14-period-hall.jpg) | ![絵と解説を読む鑑賞ガイド](/artclue-article/ja/cards/06-guide.jpg) |
 
 ## 画家が生きた時代と人物のつながり
 
@@ -43,7 +43,7 @@ Artclueでは、絵画の鑑賞を入口に、年表、人物、美術館を行�
 
 | 時間 | 関係 | 名簿 | 人物の詳細 |
 | :---: | :---: | :---: | :---: |
-| ![画家たちの生没年を並べた時間軸](/artclue-article/ja/cards/11-people-time.jpg) | ![画家の出会いや影響を示す関係図](/artclue-article/ja/cards/08-relationships.jpg) | ![時代別の人物名簿](/artclue-article/ja/cards/15-people-list.jpg) | ![モネの人物紹介と作品](/artclue-article/ja/cards/12-person-detail.jpg) |
+| ![画家たちの生没年を並べた時間軸](/artclue-article/ja/cards/11-people-time.jpg) | ![モネを中心に出会いや影響を示す関係図](/artclue-article/ja/cards/08-relationships.jpg) | ![時代別の人物名簿](/artclue-article/ja/cards/15-people-list.jpg) | ![モネの人物紹介と作品](/artclue-article/ja/cards/12-person-detail.jpg) |
 
 ## 美術館ガイドとアートの足跡
 
@@ -51,7 +51,7 @@ Artclueでは、絵画の鑑賞を入口に、年表、人物、美術館を行�
 
 | 作品に会える場所 | 都市のページ | 美術館のページ | アートの足跡 |
 | :---: | :---: | :---: | :---: |
-| ![美術館と都市の地図](/artclue-article/ja/cards/16-where-overview.jpg) | ![パリで収録されている美術館](/artclue-article/ja/cards/09-where-to-see.jpg) | ![美術館ごとの所蔵作品一覧](/artclue-article/ja/cards/05-museum.jpg) | ![訪れた美術館の地図](/artclue-article/ja/cards/10-footprint.jpg) |
+| ![美術館と都市の地図](/artclue-article/ja/cards/16-where-overview.jpg) | ![パリで収録されている美術館](/artclue-article/ja/cards/09-where-to-see.jpg) | ![シカゴ美術館の時代別所蔵作品一覧](/artclue-article/ja/cards/05-museum.jpg) | ![訪れたルーヴル美術館を記録した地図](/artclue-article/ja/cards/10-footprint.jpg) |
 
 ## ダウンロードと体験
 

@@ -35,7 +35,7 @@ Quand on regarde les tableaux un à un, les liens peuvent nous échapper. Dans �
 
 | Chronologie | Catégories d’œuvres | Fiche d’une période | Parcours |
 | :---: | :---: | :---: | :---: |
-| ![La chronologie interactive de l’histoire de l’art](/artclue-article/fr/cards/07-timeline.jpg) | ![Les œuvres classées par période](/artclue-article/fr/cards/13-works-browse.jpg) | ![La fiche de l’impressionnisme](/artclue-article/fr/cards/14-period-hall.jpg) | ![Un parcours avec un tableau et son commentaire](/artclue-article/fr/cards/06-guide.jpg) |
+| ![La chronologie de l’histoire de l’art réglée sur 1876](/artclue-article/fr/cards/07-timeline.jpg) | ![Les œuvres classées par période](/artclue-article/fr/cards/13-works-browse.jpg) | ![La fiche de l’impressionnisme](/artclue-article/fr/cards/14-period-hall.jpg) | ![Un parcours avec un tableau et son commentaire](/artclue-article/fr/cards/06-guide.jpg) |
 
 ## Les artistes, leur époque et leurs relations
 
@@ -43,7 +43,7 @@ La rubrique « Personnes » est consacrée à celles et ceux qui se cachent derr
 
 | Temps | Relations | Catalogue | Fiche d’un artiste |
 | :---: | :---: | :---: | :---: |
-| ![Les années de vie des artistes sur une frise](/artclue-article/fr/cards/11-people-time.jpg) | ![Le réseau des rencontres et des influences entre artistes](/artclue-article/fr/cards/08-relationships.jpg) | ![Le catalogue des artistes](/artclue-article/fr/cards/15-people-list.jpg) | ![La fiche de Claude Monet et ses tableaux](/artclue-article/fr/cards/12-person-detail.jpg) |
+| ![Les années de vie des artistes sur une frise](/artclue-article/fr/cards/11-people-time.jpg) | ![Le réseau des rencontres et des influences autour de Claude Monet](/artclue-article/fr/cards/08-relationships.jpg) | ![Le catalogue des artistes](/artclue-article/fr/cards/15-people-list.jpg) | ![La fiche de Claude Monet et ses tableaux](/artclue-article/fr/cards/12-person-detail.jpg) |
 
 ## Guide des musées et parcours artistique
 
@@ -51,7 +51,7 @@ Si vous prévoyez d’aller voir les originaux, ouvrez « Où voir les œuvres �
 
 | Où voir les œuvres | Fiche d’une ville | Fiche d’un musée | Parcours artistique |
 | :---: | :---: | :---: | :---: |
-| ![Les musées et la carte des villes](/artclue-article/fr/cards/16-where-overview.jpg) | ![Les musées répertoriés à Paris](/artclue-article/fr/cards/09-where-to-see.jpg) | ![Les œuvres répertoriées dans un musée](/artclue-article/fr/cards/05-museum.jpg) | ![La carte des musées visités](/artclue-article/fr/cards/10-footprint.jpg) |
+| ![Les musées et la carte des villes](/artclue-article/fr/cards/16-where-overview.jpg) | ![Les musées répertoriés à Paris](/artclue-article/fr/cards/09-where-to-see.jpg) | ![La collection de l’Art Institute of Chicago, par période](/artclue-article/fr/cards/05-museum.jpg) | ![La carte des visites avec le Louvre à Paris](/artclue-article/fr/cards/10-footprint.jpg) |
 
 ## Télécharger et découvrir Artclue
 
