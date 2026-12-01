@@ -73,6 +73,8 @@ Three.js 固定为 0.187.0，背景源文件位于 `sites/main/src/universe-scen
 
 画海官网由独立 EdgeOne 项目提供，域名为 `https://artclue.ferecord.com/`。主站作品卡直达官网。主站中间件将旧的 `/art-history-atlas` 入口和子路径永久重定向至官网，保留查询参数中的语言和访问来源。源码维护在 `tumars/art-history-atlas`，网站产物同步到本仓库的 `sites/artclue/public/`，由官网独立发布。`source-version.txt` 标记对应的源码版本。具体操作见部署说明。
 
+已撤下的日、法文画海博客文章各留一条临时跳转。`/posts/artclue-ja/` 和 `/posts/artclue-fr/` 跳到对应语言的官网首页，保留外部推荐链接的查询参数。文章仍从博客内容集合移除。
+
 Tibi 产品页按「产品价值与真实界面 → 六步功能 → 应用截图 → 隐私 → 下载」组织，吉祥物仅作装饰配图，不设介绍文案/专区。保留品牌 Logo，静态 WebP 点缀截图说明、功能、隐私和下载区域，产品 UI 截图仍是主要展示依据。截图统一采用应用字体，并明确区分应用示例数据和界面原型；细节与素材采集方法见 [Tibi 设计约定](../sites/tibi/design.md)。2026-11-16 下载入口改为 `dl.ferecord.com` 的腾讯云 COS 固定下载名，云端安装包已完成公开下载与校验。站点部署目录与域名映射不变。
 
 注册商及权威 DNS 已于 2026-11-10 从 GoDaddy 转至腾讯云 DNSPod。主站 `edgeone.json` 配置非 www 域名到 www 的 301，已接替 GoDaddy 裸域名转发。每个产品子域名使用对应 Makers 项目分配的 CNAME，不能复用主站的 CNAME 目标。主站与裸域名转发的具体记录、HTTPS 状态及历史恢复信息维护在 `docs/deployment.md`。
