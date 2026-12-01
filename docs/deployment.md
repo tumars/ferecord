@@ -132,7 +132,7 @@ GoDaddy 已添加 `blog` CNAME → `blog.ferecord.com.pages.dnsoe4.com`，控制
 
 ## Artclue 官网
 
-官网由独立 EdgeOne 项目从 `sites/artclue/public/` 发布至 [artclue.ferecord.com](https://artclue.ferecord.com/)。源码仓库的 `deploy.yml` 将网站产物同步到此目录。访问官网的 `/source-version.txt` 可核对图谱源码提交。主站首页卡片直达官网，`/art-history-atlas/` 历史入口由 `sites/main/edgeone.json` 维护。
+官网由独立 EdgeOne 项目从 `sites/artclue/public/` 发布至 [artclue.ferecord.com](https://artclue.ferecord.com/)。源码仓库的 `deploy.yml` 将网站产物同步到此目录。访问官网的 `/source-version.txt` 可核对图谱源码提交。主站首页卡片直达官网。`/art-history-atlas` 历史入口和子路径由 `sites/main/middleware.js` 返回 301，保留原路径后缀和查询参数。部署后可用带 `?lang=ja&utm_source=chatgpt.com` 的旧链接检查 `Location`，再访问官网验证语言和来源。
 
 ### 原二级页面部署记录（2026-11-02）
 
