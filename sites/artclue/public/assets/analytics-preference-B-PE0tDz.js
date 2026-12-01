@@ -1,0 +1,1 @@
+const a="aha.analytics.v1";function r(){return navigator.doNotTrack!=="1"&&!navigator.globalPrivacyControl}function n(){try{return localStorage.getItem(a)==="true"&&r()}catch{return!1}}function e(t){try{return localStorage.setItem(a,JSON.stringify(t)),!0}catch{return!1}}export{a as A,n as a,r as p,e as s};

@@ -1,4 +1,4 @@
-import{W as a,b as p,e as o}from"./index-LDWFWEGT.js";import{a as i}from"./icon-B2CJkcmJ.js";const e="/assets/app-store-qr-CdcrmmhH.png";function n(){const r=document.querySelector("#ios-app");if(r){if(!a.appStore){r.hidden=!0;return}r.innerHTML=`<div class="app-promo-inner">
+import{S as a}from"./index-BKBDXfsi.js";import{t as p,e as o}from"./i18n-Bm7iXbpn.js";import{a as i}from"./icon-B2CJkcmJ.js";import"./preload-helper-BxaVoaJg.js";const e="/assets/app-store-qr-CdcrmmhH.png";function d(){const r=document.querySelector("#ios-app");if(r){if(!a.appStore){r.hidden=!0;return}r.innerHTML=`<div class="app-promo-inner">
     <img class="app-promo-icon" src="${i}" alt="" width="64" height="64" loading="lazy">
     <div class="app-promo-copy">
       <div class="app-promo-brand">iOS App</div>
@@ -9,4 +9,4 @@ import{W as a,b as p,e as o}from"./index-LDWFWEGT.js";import{a as i}from"./icon-
       <a class="app-store-button ui-btn ui-btn--primary ui-btn--lg" href="${o(a.appStore)}" target="_blank" rel="noopener noreferrer">${p("在 App Store 下载")} <span aria-hidden="true">↗</span></a>
       <a class="app-promo-qr" href="${o(a.appStore)}" target="_blank" rel="noopener noreferrer" aria-labelledby="app-qr-label"><img src="${e}" alt="" width="96" height="96" loading="lazy"><span id="app-qr-label">${p("扫码下载")}</span></a>
     </div>
-  </div>`}}export{n as initAppPromotion};
+  </div>`}}export{d as initAppPromotion};
