@@ -73,6 +73,8 @@ Three.js 固定为 0.187.0，背景源文件位于 `sites/main/src/universe-scen
 
 画海官网由独立 EdgeOne 项目提供，域名为 `https://artclue.ferecord.com/`。主站作品卡直达官网。主站中间件将旧的 `/art-history-atlas` 入口和子路径永久重定向至官网，保留查询参数中的语言和访问来源。源码维护在 `tumars/art-history-atlas`，网站产物同步到本仓库的 `sites/artclue/public/`，由官网独立发布。`source-version.txt` 标记对应的源码版本。具体操作见部署说明。
 
+ChatGPT 搜索有时链接到 ferecord 首页。通过带 `utm_source=chatgpt.com` 的首页进入时，画海作品卡把这个固定值传给官网。首页静态链接仍指向官网的规范地址，页面访问统计仍以访客同意为前提。
+
 已撤下的日、法文画海博客文章各留一条临时跳转。`/posts/artclue-ja/` 和 `/posts/artclue-fr/` 跳到对应语言的官网首页，保留外部推荐链接的查询参数。文章仍从博客内容集合移除。
 
 Tibi 产品页按「产品价值与真实界面 → 六步功能 → 应用截图 → 隐私 → 下载」组织，吉祥物仅作装饰配图，不设介绍文案/专区。保留品牌 Logo，静态 WebP 点缀截图说明、功能、隐私和下载区域，产品 UI 截图仍是主要展示依据。截图统一采用应用字体，并明确区分应用示例数据和界面原型；细节与素材采集方法见 [Tibi 设计约定](../sites/tibi/design.md)。2026-11-16 下载入口改为 `dl.ferecord.com` 的腾讯云 COS 固定下载名，云端安装包已完成公开下载与校验。站点部署目录与域名映射不变。

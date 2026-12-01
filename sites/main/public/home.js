@@ -5,6 +5,15 @@ const starButton = document.querySelector('.curiosity-star');
 const notice = document.querySelector('.scene-notice');
 const caption = document.querySelector('.scene-caption-text');
 const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+const chatGptSource = 'chatgpt.com';
+if (new URLSearchParams(location.search).get('utm_source') === chatGptSource) {
+  const artclueLink = document.querySelector('.huahai-card .card-link');
+  const destination = new URL(artclueLink.href);
+  destination.searchParams.set('utm_source', chatGptSource);
+  artclueLink.href = destination.href;
+}
+
 let scene;
 let loading;
 let manuallyPaused = false;
