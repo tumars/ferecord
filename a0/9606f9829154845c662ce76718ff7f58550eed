@@ -1,0 +1,21 @@
+sites/blog/src/content/posts/artclue-fr.md
+  s_8a7ba5155693c3::t_c328701efbde30 38,46,54
+sites/blog/src/content/posts/artclue-ja.md
+  s_8a7ba5155693c3::t_c328701efbde30 38,46,54
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a09606f9829154845c662ce76718ff7f58550eed",
+  "prompts": {},
+  "sessions": {
+    "s_8a7ba5155693c3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22d02-54f5-7821-b53f-5e9d07a8a24e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "tumars <9925509+tumars@users.noreply.github.com>"
+    }
+  }
+}
