@@ -130,7 +130,11 @@ GoDaddy 已添加 `blog` CNAME → `blog.ferecord.com.pages.dnsoe4.com`，控制
 
 首次部署 `dp9opyrj3noz` 在切换 Node.js 24.22.2 时失败。已改用平台设置中实际提供的预装版本 24.18.0，并同步 `.nvmrc`，避免构建时下载不可用版本。
 
-## 艺术史图谱二级页面（2026-11-02）
+## Artclue 官网
+
+官网由独立 EdgeOne 项目从 `sites/artclue/public/` 发布至 [artclue.ferecord.com](https://artclue.ferecord.com/)。源码仓库的 `deploy.yml` 将网站产物同步到此目录。访问官网的 `/source-version.txt` 可核对图谱源码提交。主站首页卡片直达官网，`/art-history-atlas/` 历史入口由 `sites/main/edgeone.json` 维护。
+
+### 原二级页面部署记录（2026-11-02）
 
 - 入口：`https://www.ferecord.com/art-history-atlas/`，首页产品区提供链接。
 - 源码：`https://github.com/tumars/art-history-atlas`，首次同步版本 `8d0107c`。

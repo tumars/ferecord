@@ -52,7 +52,7 @@ GitHub: ferecord / main
 作品卡采用轻巧的“悬浮展签”：保留产品图标、分类、两行简短介绍、真实界面缩略图与入口，去掉重复说明、英文分类行、编号和功能标签。桌面卡片宽 252px，高约 260px，截图收成 72px 高的预览条，错位放在星球两侧。整张卡可点击；悬停及键盘聚焦时回正并强化阴影。手机端按“标题 → 插画 → Tibi → 画海”自然滚动，卡片改为约 170px 高的横向短卡：左侧图标与介绍、右侧小截图、底部平台信息与入口，不持续漂浮。保留可见键盘焦点、跳到作品链接，尊重系统减少动态效果的偏好，并提供暂停漂浮按钮。
 
 - **Tibi 提比**：以兴趣阅读、点词语境释义、AI 辅助及原句复习为核心；标记 macOS、本地优先、开源，进入 `https://tibi.ferecord.com`。不把其他平台描述为已发布。
-- **画海 Huahai**：使用当前名称，介绍画作漫游、十八间时代展厅、细看与人物联系，进入既有 `/art-history-atlas/`。网站与 iOS 内容权益不同，首页不承诺 App 上架或展示未核验的购买入口。
+- **画海 Artclue**：保留中文名并使用当前英文名，介绍画作漫游、十八间时代展厅、细看与人物联系，卡片直达 `https://artclue.ferecord.com/`。网站与 iOS 内容权益不同，首页不展示购买入口。
 - **随笔**：保留 `https://blog.ferecord.com`，作为导航及创作手记入口。
 
 页脚增加“来打个招呼”联系区，展示 [X @Tumars](https://x.com/Tumars)、[邮箱 menghui9898@hotmail.com](mailto:menghui9898@hotmail.com) 和 [GitHub tumars](https://github.com/tumars)。X 与邮箱来自画海已有公开隐私政策，GitHub 来自现有产品仓库与博客作者信息。社交链接新窗口打开，邮箱使用 `mailto:`；三个入口可键盘访问，手机自动换行并保留至少 44px 高的触控区域，兼容白昼与蓝调。
@@ -71,7 +71,7 @@ Three.js 固定为 0.187.0，背景源文件位于 `sites/main/src/universe-scen
 
 ## 产品与域名维护
 
-艺术史图谱作为主站二级页面，入口为 `https://www.ferecord.com/art-history-atlas/`，首页产品区提供链接。独立源码维护在 `tumars/art-history-atlas`，每次推送或合入该仓库 `main`，Actions 校验并构建后自动提交产物到本仓库 `sites/main/public/art-history-atlas/`，随主站部署；图片及署名清单一并托管，保留图谱原有交互与 GitHub Pages 发布方式。不使用 iframe，也不增加 Makers 项目或 DNS 记录。同步只替换图谱目录，`source-version.txt` 标记对应源码版本；构建失败不更新主站。具体操作见部署说明。
+画海官网由独立 EdgeOne 项目提供，域名为 `https://artclue.ferecord.com/`。主站作品卡直达官网，旧的 `/art-history-atlas/` 入口由主站配置重定向。源码维护在 `tumars/art-history-atlas`，网站产物同步到本仓库的 `sites/artclue/public/`，由官网独立发布。`source-version.txt` 标记对应的源码版本。具体操作见部署说明。
 
 Tibi 产品页按「产品价值与真实界面 → 六步功能 → 应用截图 → 隐私 → 下载」组织，吉祥物仅作装饰配图，不设介绍文案/专区。保留品牌 Logo，静态 WebP 点缀截图说明、功能、隐私和下载区域，产品 UI 截图仍是主要展示依据。截图统一采用应用字体，并明确区分应用示例数据和界面原型；细节与素材采集方法见 [Tibi 设计约定](../sites/tibi/design.md)。2026-11-16 下载入口改为 `dl.ferecord.com` 的腾讯云 COS 固定下载名，云端安装包已完成公开下载与校验。站点部署目录与域名映射不变。
 
