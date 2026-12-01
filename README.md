@@ -2,14 +2,17 @@
 
 产品介绍网站仓库：一个 Git 仓库管理多个站点，每个站点使用独立的 EdgeOne Makers 项目和域名。
 
-当前包含主站作品墙、博客与产品站 Tibi。主站用 3D 童话插画和悬浮卡片介绍 Tibi 提比、画海 Huahai，正式入口为 `https://www.ferecord.com`，博客为 `https://blog.ferecord.com`，Tibi 目标域名为 `https://tibi.ferecord.com`。域名配置与验证状态见部署说明。
+当前包含主站作品墙、博客和 Tibi、Artclue 产品站。主站用 3D 童话插画和悬浮卡片介绍 Tibi 提比和画海 Artclue。 [主站](https://www.ferecord.com/) · [博客](https://blog.ferecord.com/) · [Tibi](https://tibi.ferecord.com/)
 
-艺术史图谱位于主站二级页面：<https://www.ferecord.com/art-history-atlas/>。源码独立维护，主站托管其构建产物；更新流程见 [部署说明](docs/deployment.md#艺术史图谱二级页面2026-11-02)。
+[Artclue（画海，亦称 Huahai）](https://artclue.ferecord.com/) 是一部交互式西方艺术史图谱，按作品、人物、时代和馆藏地点组织内容，提供英文自学和看展导读。网站源码独立维护，发布目录为 `sites/artclue/public/`。 [官网导读](https://artclue.ferecord.com/guides/) · [部署说明](docs/deployment.md#artclue-官网)
 
 ## 目录
 
 ```text
 sites/
+  artclue/               # Artclue 官网，独立发布
+    edgeone.json
+    public/              # 图谱和导读构建产物
   blog/                  # FErecord · Blog，Astro + AstroPaper
     src/content/posts/   # Markdown/MDX 文章
     public/              # 图片、图标等公开静态资源
