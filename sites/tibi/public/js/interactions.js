@@ -30,8 +30,8 @@ function enhanceReveals() {
 function enhanceNavigation() {
   const header = document.querySelector('.top');
   const links = [...header.querySelectorAll('.nav a[href^="#"]')];
-  // 按页面阅读顺序定位：界面 → 功能 → AI 学伴（功能区里的一段）→ 隐私 → 下载，与页头导航一致。
-  const sections = ['shots', 'features', 'companion', 'privacy', 'download'].map((id) => document.getElementById(id));
+  // 按页面阅读顺序定位：界面 → 功能 → 电台 → AI 学伴 → 隐私 → 下载，与页头导航一致。
+  const sections = ['shots', 'features', 'radio', 'companion', 'privacy', 'download'].map((id) => document.getElementById(id));
   let scheduled = false;
   function update() {
     scheduled = false;

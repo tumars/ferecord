@@ -103,3 +103,17 @@ TIBI_CAPTURE_DEPS=/path/to/node_modules node sites/tibi/scripts/capture-ui.cjs
 ## 腾讯云分发（2026-11-16）
 
 所有下载按钮统一使用 `https://dl.ferecord.com/latest/Tibi_aarch64.dmg`（腾讯云 COS），安装说明提供同源 `latest/SHA256SUMS.txt` 校验和，不再引导 GitHub 下载。只修改链接与说明，布局不变。COS 已上传并完成公开下载校验，使用原有已签名、公证的 0.1.0 Apple Silicon 正式产物。配套客户端与发布工具设计见 Tibi 仓库 `docs/dev/tencent-distribution.md`。此决定取代首发时的 GitHub 主下载方式。
+
+## 对齐 Tibi v0.2.4 功能与新界面（2026-12-03）
+
+随 Tibi v0.1.4–v0.2.4 迭代（全站 Design System 与双色调图标升级、阅读器 Source Serif 4 排版与新版总结/生词面板、电台播客听读与发现广场、本地离线 Whisper 语音转写、macOS 顶部菜单栏快捷查词、硅基流动一站式预设、后台静默更新与默认关闭的可选使用统计），同步更新官网文案、页面结构与全部 29 张真实界面素材：
+
+- **首屏与定位**：保留「Tibi 提比 · AI first 的英语学习全能助手」品牌与暖奶油/陶土视觉基调，并渐进启用 `@supports (corner-shape: squircle)` 与应用 v0.2 设计语言呼应。主标题升级为「读和听喜欢的英文，／顺便把英语学会」，引导语概括文章、书籍与英文播客同处精学及 AI 导听/原句复习。页头导航更新为「界面、功能、电台（`#radio`）、AI 学伴（`#companion`）、隐私、源码、下载提比」，`interactions.js` 滚动高亮清单同步按 DOM 顺序更新。
+- **界面轮播（`#shots`，7 张 1920×1200 JPEG）**：依次为 `home`（首页）、`reader`（新版阅读器 + 语境词卡 + CEFR 标尺总结面板）、`radio-episode`（电台单集听读 + 双说话人逐字稿 + AI 导听章节 + 底部播控条）、`radio`（发现电台 45+ 英文精选广场）、`chat`（近义词辨析与原句练习卡）、`review`（复习概览）、`stats`（统计曲线与 Tibi 洞察）。移除旧版 `screenshots/feeds.jpg`。
+- **功能区（`#features`）**：
+  - 重点区由 4 段扩展为 5 段：01 读（导入、OCR、订阅与 Source Serif 4 排版）、02 听（`#radio`，发现电台、官方字幕 / 本地离线 Whisper 转写、逐句高亮、盲听/单句循环/A-B 复读、AI 导听与离线下载收藏）、03 读懂（点词语境释义、六档熟练度、右栏生词页签与全站右键菜单）、04 AI 学伴（`#companion`，卡片式对话与找文章/找电台）、05 记住（文章与播客原句进入 FSRS 复习与专项练习）。
+  - 「还有这些」6 张小卡（1200×750 / 600×375 WebP）：`menubar`（macOS 顶部菜单栏 `⌥⇧D` 快捷查词面板，采自真实 `tray.html` 并合成菜单栏示意）、`summary`（新版总结与导听）、`ask`（阅读器侧栏问 Tibi）、`aloud`（全文朗读与 Kokoro 本地语音）、`dict`（离线词典）、`stats`（统计与 Tibi 洞察）。移除旧版 `features/scout*.webp`。
+  - 底部四项纯文字能力更新为：浏览器剪藏、生词与 OPML 迁移、接入其他 AI 工具（MCP）、多设备同步与静默更新。
+- **隐私与下载说明**：隐私区对齐最新 `PRIVACY.md`，改为「无需账号，可选使用统计默认关闭」，补充播客逐字稿、音频缓存、离线 Whisper/Kokoro/OCR 模型及自有静态分发域名说明；页脚保留 `/assets/analytics.js` 与应用隐私（`PRIVACY.md`）、网站隐私（`/privacy.html`）双入口。下载区全部 4 处直链保持腾讯云 COS `https://dl.ferecord.com/latest/Tibi_aarch64.dmg` 与 `SHA256SUMS.txt`，`details` 补充本地离线转写、硅基流动预设与后台静默更新说明。
+- **采集脚本更新**：`demo-core.mts` 升级至 `0.2.4` 并启用 `/media` 静态音频服务与演示本地路径导入；`seed-demo.mjs` 适配当前内置示例（`How a Compiler Sees Your Code`、`Why Cities Are Getting Hotter`、`Peter Pan`），新增静音 MP3 + 双主持 VTT 英文播客导入与 AI 导听写入、本地演示模型占位记录（不联网）；`capture-ui.cjs` 支持分别指定 `TIBI_CAPTURE_DEPS` 与 `TIBI_SHARP_DEPS`，自动补齐演示对话、新增 `radio` 与 `menubar` 采集，并修正懒加载图片的 `img.decode()` 等待避免阻塞。
+- **本轮验证（2026-12-03）**：Chrome 实测 320、360、390、560、768、900、1280、1440px 全部无横向溢出、无脚本错误；Swiper 7 张截图与 7 个分页点正常；全部 38 处本地资源路径存在、4 处下载直链均为 COS 地址、5 处页内导航锚点匹配；390px 无 JS 回退正常；目视核对全部新版产品截图及 1440px / 390px 首屏渲染，`node --check` 与 `git diff --check` 通过。本轮未提交、推送或部署。

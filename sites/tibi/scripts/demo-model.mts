@@ -49,6 +49,44 @@ const RULES: Rule[] = [
 ];
 
 function plain(all: string, last: string): string {
+  if (all.includes('英语播客听读助手') && all.includes('"chapters"')) {
+    return JSON.stringify({
+      chapters: [
+        { start_sec: 0, title_zh: '为什么小模型突然追上来了', title_en: 'Why small models caught up', summary: '对比云端大模型与端侧小模型在响应速度和日常任务上的变化。' },
+        { start_sec: 165, title_zh: '蒸馏与更干净的训练语料', title_en: 'Distillation and cleaner data', summary: '拆解知识蒸馏与高质量合成数据如何让参数更少的模型保持准确。' },
+        { start_sec: 360, title_zh: '延迟、隐私与离线可用', title_en: 'Latency, privacy, and offline use', summary: '讨论端侧推理在响应延迟、数据留在本机和零联网成本上的实际收益。' },
+        { start_sec: 540, title_zh: '什么时候该用小模型', title_en: 'When small models win', summary: '总结选型经验：高频轻量任务用本地模型，复杂推理再交给云端。' },
+      ],
+    });
+  }
+  if (all.includes('英语播客听读助手') && all.includes('"pre_vocab"')) {
+    return JSON.stringify({
+      pre_vocab: [
+        { text: 'latency', zh: '（网络或系统的）响应延迟' },
+        { text: 'distillation', zh: '知识蒸馏（用大模型教小模型）' },
+        { text: 'bottleneck', zh: '瓶颈，制约效率的关键环节' },
+        { text: 'on-device', zh: '设备端本地运行的' },
+        { text: 'pragmatic', zh: '务实的，重实效的' },
+      ],
+    });
+  }
+  if (all.includes('英语播客听读助手') && all.includes('"spoken_expressions"')) {
+    return JSON.stringify({
+      spoken_expressions: [
+        { text: 'walk me through', zh: '一步步给我讲讲' },
+        { text: 'cut down on', zh: '大幅减少、压低' },
+        { text: 'boils down to', zh: '归根结底在于' },
+        { text: 'trade-off', zh: '权衡、取舍' },
+        { text: 'in the ballpark of', zh: '大约在……这个量级' },
+      ],
+    });
+  }
+  if (all.includes('英语播客听读助手') && all.includes('"summary"')) {
+    return JSON.stringify({
+      summary: '本期由两位科技主持 Maya 和 Liam 对谈，拆解轻量级语言模型近年来快速追赶大模型的三个关键原因：更高质量的训练数据、知识蒸馏技术，以及端侧推理在响应延迟与本地隐私上的明显优势。两人还结合实际开发场景，给出了端侧模型与云端模型分工配合的务实建议。',
+      advice: '语速自然、对话轮次清晰，适合先花 30 秒扫一遍听前关键词，再开盲听听完第一遍，遇到听不清的句子按 V 揭晓或开启单句循环。',
+    });
+  }
   if (all.includes('"summary"')) return JSON.stringify({ summary: '文章用一个求面积的小函数，依次讲了编译器的几道工序：词法分析把字符切成 token，语法分析搭出抽象语法树，语义分析检查名字和类型，最后经过中间表示、优化，生成机器能执行的代码。', keywords: ['compiler'], advice: '技术名词多但句子不难，先抓住每一节的第一句。' });
   if (all.includes('"phrases"')) return JSON.stringify({ phrases: [] });
   if (all.includes('"hard_sentences"')) return JSON.stringify({ hard_sentences: [] });
@@ -67,11 +105,11 @@ const ALWAYS = ['lookup_word', 'add_to_wordbook', 'ask_user', 'import_document',
 const stream = (model: any, context: any, options: any) => {
   const s = createAssistantMessageEventStream();
   const msgs = context.messages as { role: string; content: any; toolName?: string }[];
-  const all = JSON.stringify(msgs);
+  const all = JSON.stringify(context.systemPrompt ?? '') + '\n' + JSON.stringify(msgs);
   const lastUser = [...msgs].reverse().find(m => m.role === 'user');
   const c = lastUser?.content;
   const last = (typeof c === 'string' ? c : Array.isArray(c) ? c.map((x: any) => x.text ?? '').join('') : '').replace(/<attachment>[\s\S]*?<\/attachment>/g, '').trim();
-  const chat = (JSON.stringify(context.systemPrompt ?? '') + all).includes('你是 Tibi');
+  const chat = all.includes('你是 Tibi');
   const tail = msgs[msgs.length - 1];
   // 技能（找文章等）的系统提示不一定是"你是 Tibi"，按用户这句话本身匹配；长文本是一次性的分析提示
   const rule = last.length < 300 ? RULES.find(r => r.match.test(last)) : undefined;
