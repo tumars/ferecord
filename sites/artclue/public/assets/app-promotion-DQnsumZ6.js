@@ -1,4 +1,4 @@
-import{S as r}from"./index-tTMyDRwn.js";import{a as t,t as p,e as a}from"./i18n-D1ADVv-t.js";import{u as l,s as e,b as n}from"./desktop-BZ02zKg7.js";import{a as s}from"./icon-B2CJkcmJ.js";import"./preload-helper-BxaVoaJg.js";import"./analytics-BXHHMgHg.js";import"./analytics-preference-B-PE0tDz.js";import"./hero-space-BWoygSqz.js";const d="/assets/app-store-qr-CdcrmmhH.png";function i(o){return`<div class="app-promo-inner">
+import{S as r}from"./index-G1vsU0PJ.js";import{a as t,t as p,e as a}from"./i18n-gIGS6O6Z.js";import{u as l,s as e,b as n}from"./desktop-3f_PeHLK.js";import{a as s}from"./icon-B2CJkcmJ.js";import"./preload-helper-BxaVoaJg.js";import"./analytics-Dj3gtzXO.js";import"./analytics-preference-B-PE0tDz.js";import"./_virtual_app-only-C9mVLob8.js";const d="/assets/app-store-qr-CdcrmmhH.png";function i(o){return`<div class="app-promo-inner">
     <img class="app-promo-icon" src="${s}" alt="" width="64" height="64" loading="lazy">
     <div class="app-promo-copy">
       <div class="app-promo-brand">iOS App</div>

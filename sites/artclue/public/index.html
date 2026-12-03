@@ -95,19 +95,29 @@
   <script>
     // 尽早应用用户选过的主题，避免闪烁
     try { var t = localStorage.getItem("aha.theme"); if (t === '"light"' || t === '"dark"') document.documentElement.dataset.theme = JSON.parse(t); } catch (e) {}
-    // 手机进入独立页层（判断与 main.ts 一致）：先隐藏桌面骨架，只显示启动画面
-    if (document.documentElement.classList.contains("native") || matchMedia("(max-width: 700px)").matches || (matchMedia("(pointer: coarse)").matches && Math.min(screen.width, screen.height) <= 700)) {
-      var root = document.documentElement, dark = root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+    // 手机进入独立页层（判断与 main.ts 一致）：先隐藏桌面骨架，只显示启动画面；桌面首屏同样先显示暗场启动画面，避免未加载样式时闪现裸 HTML
+    var root = document.documentElement;
+    if (root.classList.contains("native") || matchMedia("(max-width: 700px)").matches || (matchMedia("(pointer: coarse)").matches && Math.min(screen.width, screen.height) <= 700)) {
+      var dark = root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
       root.classList.add("m-boot");
       document.querySelector('meta[name="theme-color"]').content = dark ? "#0b1520" : "#dcd7cd";
+    } else {
+      root.classList.add("d-boot");
     }
   </script>
   <style>
-    /* 手机启动画面：与画海的底色一致（浅色是展厅墙，深色是夜空），一件金框小画、站名与一条金色进度线 */
+    /* 启动画面：手机按主题色，桌面与暗场画海同底色（#07090d），避免异步样式和内容就绪前裸露未排版骨架 */
     .boot-splash { display: none; }
     html.m-boot body { margin: 0; background: #dcd7cd; }
     html.m-boot body > :not(.boot-splash):not(#mobile-app) { display: none !important; }
     html.m-boot .boot-splash { position: fixed; inset: 0; z-index: 1000; display: grid; place-content: center; justify-items: center; gap: 12px; background: #dcd7cd; color: #23211d; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; transition: opacity .5s ease, visibility 0s .5s; }
+    html.d-boot body { margin: 0; overflow: hidden; height: 100vh; background: #07090d; }
+    html.d-boot body > :not(.boot-splash) { visibility: hidden !important; pointer-events: none !important; }
+    html.d-boot .boot-splash { position: fixed; inset: 0; z-index: 1000; display: grid; place-content: center; justify-items: center; gap: 12px; background: #07090d; color: #f1ede3; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; transition: opacity .35s ease, visibility 0s .35s; }
+    html.d-boot .boot-splash .bs-frame { background: #1e1b17; box-shadow: inset 0 0 0 1px rgba(224, 195, 140, .5), 0 16px 22px -12px rgba(236, 166, 72, .35); }
+    html.d-boot .boot-splash .bs-frame i { background-image: linear-gradient(115deg, #1d2833 30%, #2c3a47 50%, #1d2833 70%); }
+    html.d-boot .boot-splash em { background: rgba(217, 182, 106, .2); }
+    html.d-boot .boot-splash em::after { background: #d9b66a; }
     .boot-splash .bs-frame { width: 56px; height: 72px; padding: 4px; margin-bottom: 12px; border-radius: 2px; background: #e8d7ad; box-shadow: inset 0 0 0 1px rgba(170, 132, 62, .6), 0 14px 26px -16px rgba(60, 48, 30, .55); animation: bs-float 3.2s ease-in-out infinite alternate; }
     .boot-splash .bs-frame i { display: block; height: 100%; border-radius: 1px; background: linear-gradient(115deg, #cfc6b4 30%, #e3dccd 50%, #cfc6b4 70%) 0 0 / 300% 100%; animation: bs-light 2.4s ease-in-out infinite; }
     .boot-splash b { font-family: "Songti SC", "Noto Serif SC", "STSong", serif; font-size: 30px; font-weight: 600; letter-spacing: .16em; text-indent: .16em; line-height: 0; }
@@ -137,9 +147,9 @@
     html.native .boot-splash > * { display: none !important; }
     html.native .boot-splash.failed > span { display: block !important; }
   </style>
-  <script type="module" crossorigin src="/assets/index-tTMyDRwn.js"></script>
+  <script type="module" crossorigin src="/assets/index-G1vsU0PJ.js"></script>
   <link rel="modulepreload" crossorigin href="/assets/preload-helper-BxaVoaJg.js">
-  <link rel="modulepreload" crossorigin href="/assets/i18n-D1ADVv-t.js">
+  <link rel="modulepreload" crossorigin href="/assets/i18n-gIGS6O6Z.js">
   <link rel="stylesheet" crossorigin href="/assets/index-BbZe39HL.css">
 </head>
 <body>
