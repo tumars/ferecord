@@ -1,0 +1,80 @@
+# Artclue
+
+> Artclue (known as Huahai / 画海 in Chinese) is a free interactive Western art history atlas for the web with an optional offline iPhone app. It connects 234 free web artworks (428 in the iOS app) across 18 historical periods with 17 interactive visual diagrams, a dual-scale chronology (Expanded Scale and Linear Scale alongside 30 world events), 67 artist lifelines and relationship graphs, 12 comparative close-reading essays, true-to-scale wall-size comparisons, and 158 world museums and sites in 9 languages (English, Simplified Chinese, Traditional Chinese, Japanese, French, Spanish, German, Korean, and Italian).
+
+- Official website: https://artclue.ferecord.com/
+- iOS App Store: https://apps.apple.com/app/id6832430652
+- Full machine-readable knowledge digest: https://artclue.ferecord.com/llms-full.txt
+- Privacy: No user accounts, no ads, no ad tracking (https://artclue.ferecord.com/privacy-en.html)
+
+## Core Guides
+
+- [How to Start Learning Art History on Your Own (15-Minute Routine)](https://artclue.ferecord.com/guides/): Practical four-step observation routine using Monet, Vermeer, and Van Gogh.
+- [A Western Art History Timeline in Five Paintings](https://artclue.ferecord.com/guides/western-art-history-timeline/): Chronological route from Leonardo da Vinci (c. 1503) to Van Gogh (1889) explaining Expanded vs. Linear time scales.
+- [Three Louvre Paintings to Study Before Your First Visit](https://artclue.ferecord.com/guides/louvre-paintings/): Pre-visit guide to Mona Lisa, The Wedding Feast at Cana, and Liberty Leading the People.
+- [Girl with a Pearl Earring: What to Look For](https://artclue.ferecord.com/guides/girl-with-a-pearl-earring/): Close-looking guide to Vermeer's lighting, pose, unoutlined pearl, and Mauritshuis research.
+- [Monet's Haystacks: What Color Are the Shadows?](https://artclue.ferecord.com/guides/monet-haystacks/): Color-contrast exercise on Claude Monet's Stacks of Wheat at the Art Institute of Chicago.
+- [Kunst selbst entdecken (German Discovery Guides)](https://artclue.ferecord.com/de/): German-language guides on Dürer, Caspar David Friedrich, Romanticism, and Hamburger Kunsthalle.
+
+## 18 Western Art Periods
+
+- [All 18 Western Art History Periods](https://artclue.ferecord.com/periods/): Full chronological index.
+- [Prehistoric Art (About 30,000 BC – 2000 BC)](https://artclue.ferecord.com/periods/prehistory/): Long before writing or cities existed, people carried torches into dark caves to paint charging bison and press handprints onto cold stone. Those images were never room ornaments; they were prayers, rituals, and tribal memory passed across generations.
+- [Ancient Egypt (About 3100 BC – 30 BC)](https://artclue.ferecord.com/periods/egypt/): When ancient Egyptians depicted a person, it was rarely for a keepsake—it was to help the soul recognise itself in the afterlife. Wall paintings splice profile face, frontal eye, frontal shoulders, and profile feet onto one body, while pharaohs tower above attendants in a canon that held for nearly three millennia.
+- [Ancient Greece (About 3000 BC – 31 BC)](https://artclue.ferecord.com/periods/greece/): The Greeks believed mathematical harmony hid inside the human body. From stiffly upright marble youths to athletes shifting their weight and twisting at the waist, cold stone gradually learned to breathe.
+- [Ancient Rome (About 509 BC – 476 AD)](https://artclue.ferecord.com/periods/rome/): Where Greeks carved flawless gods, Romans preferred weathered elders and arenas built for tens of thousands. Wrinkles and balding pates went unsoftened, while arches and concrete raised the architectural face of a Mediterranean empire.
+- [Early Christianity and Byzantium (c. 4th – 15th century)](https://artclue.ferecord.com/periods/byzantine/): Lifelike likeness no longer mattered; what mattered was making anyone who looked up believe heaven stood right before them. Walls streaming with gold mosaic, weightless elongated saints, and direct, unblinking eyes draw the viewer out of the earthly world.
+- [Romanesque and Gothic (Circa 11th – 15th century)](https://artclue.ferecord.com/periods/gothic/): Medieval cathedrals climbed higher with every generation. Romanesque churches held fast with thick walls and round arches; Gothic builders used pointed arches and exterior flying buttresses to carry the roof’s weight, trading heavy masonry for walls of stained glass.
+- [Early Renaissance (Circa 14th – 15th century)](https://artclue.ferecord.com/periods/early-ren/): Humanity stepped back to centre stage, and linear perspective turned a solid brick wall into a window you felt you could walk straight into.
+- [Masters of the High Renaissance (c. 1490–1580)](https://artclue.ferecord.com/periods/high-ren/): Across two or three decades at the turn of the sixteenth century, grand commissions from Medici and Milanese courts to the Roman papacy propelled Leonardo da Vinci, Michelangelo Buonarroti, and Raphael to the summit. They brought classical proportion, anatomy, and space to supreme equilibrium—before political upheaval sparked the tauter tensions of Mannerism.
+- [Venetian School (Circa 15th – 16th century)](https://artclue.ferecord.com/periods/venice/): Florence insisted on rigorous preliminary drawing; Venice preferred to build directly with rich oil pigment, velvet sheen, and sunset gold, warming the canvas until it felt soft to the touch.
+- [Northern Renaissance (Circa 15th – 16th century)](https://artclue.ferecord.com/periods/north-ren/): While Italians chased classical sculpture and monumental design, painters north of the Alps looked at the world as if through a magnifying glass. Every eyelash, glint on a brass chandelier, and household object carried exquisite craft and coded meaning.
+- [Baroque (About 1600 – 1750)](https://artclue.ferecord.com/periods/baroque/): A blade of light slices through pitch-black shadow, freezing bodies at peak tension. Baroque art refuses polite distance—it hauls you into the drama and jolts the pulse.
+- [Rococo (About 1720 – 1780)](https://artclue.ferecord.com/periods/rococo/): Pastels, powder blue, shell-scroll curves, and barely stifled giggles amid garden flirtations. Saints and heroes stepped out for a breather while the canvas became a French aristocrat’s private drawing room.
+- [Neoclassicism (About 1760 – 1830)](https://artclue.ferecord.com/periods/neoclassic/): Away with sugar and flirtation; back to the chill gravity of Greece and Rome. Outlines crisp as carved marble reliefs, oaths of civic sacrifice, and stern rhetoric tailored for revolution and empire.
+- [Romanticism (About 1800 – 1850)](https://artclue.ferecord.com/periods/romantic/): No cold ruler can measure a gale, solitude, or terror. Shipwrecks, street uprisings, lone figures perched above fog-choked peaks, and molten colour flooded the canvas: Romanticism held that only fierce emotion touches truth.
+- [Realism (About 1840 – 1880)](https://artclue.ferecord.com/periods/realism/): No nymphs, no Caesars, and no pastoral sugar-coating over peasant toil. Gustave Courbet and Jean-François Millet painted stonebreakers and country funerals on the monumental scale of royal coronations, forcing a haughty Paris Salon to look ordinary life in the eye.
+- [Impressionism (Circa 1867 – 1886)](https://artclue.ferecord.com/periods/impression/): Sunlight hits river water and rooftops, and ten minutes later the colour has already slipped away. Fed up with official Salon rules, these painters staged their own shows—packing hurried brushstrokes, tinted shadows, railway steam, and weekend dances into the frame.
+- [Post-Impressionism (Circa 1886 – 1905)](https://artclue.ferecord.com/periods/post-impression/): “Post-Impressionism” was never a unified club—it was a label stitched around four solitary trailblazers after the fact. Paul Cézanne dismantled apples and mountains to their bones, Vincent van Gogh burned grief and joy into trembling strokes, Paul Gauguin chased flat colour and dream, and Georges Seurat dotted light like an optical scientist.
+- [Modern Art (About 1905 – 1960s)](https://artclue.ferecord.com/periods/modern/): In a single century, the old rules were dismantled piece by piece. A green stripe sliced down a woman’s nose, guitars splintered into multiple angles flattened side by side, pure lines and hues cast off real objects—and finally a porcelain urinal signed with a pseudonym marched into the gallery.
+
+## 12 Comparative Close-Reading Essays
+
+- [All 12 Guided Readings](https://artclue.ferecord.com/readings/): Question-led visual comparisons.
+- [Two Venuses, Two Different Bodies](https://artclue.ferecord.com/readings/two-venuses/): A palm-sized Palaeolithic figurine and a Greek marble goddess, over twenty millennia apart
+- [Raphael and Caravaggio: Two Lights, Two Views](https://artclue.ferecord.com/readings/even-light-or-spotlight/): Set The School of Athens beside The Calling of Saint Matthew and trace how light steers the eye
+- [Both Recline. Why Did Olympia Cause Controversy?](https://artclue.ferecord.com/readings/olympia-looks-back/): Titian and Manet: a clash that begins with a gaze
+- [Caravaggio: Who Does the Light Lead Us To?](https://artclue.ferecord.com/readings/follow-the-light/): Follow the beam and the pointing hands in The Calling of Saint Matthew
+- [Less Than Thirty Years Apart: Why Did the Style Change?](https://artclue.ferecord.com/readings/pleasure-and-martyrdom/): Fragonard and David · From Rococo to Revolution
+- [Fighting for a Country: Restraint or Passion?](https://artclue.ferecord.com/readings/line-or-colour/): David and Delacroix · Neoclassicism and Romanticism
+- [British Painters of One Generation: How Did They See Landscape?](https://artclue.ferecord.com/readings/two-english-landscapes/): Constable and Turner · Countryside and Railway
+- [Same Century, Different Gaze: Who Did Painters Look At?](https://artclue.ferecord.com/readings/labour-and-leisure/): Millet and Renoir · Realism and Impressionism
+- [When Artists Paint Together, Do Their Paintings Look Alike?](https://artclue.ferecord.com/readings/pissarro-cezanne/): Pissarro and Cézanne · Two Ways of Painting the Countryside
+- [Why Did They Stage Their Own Exhibition?](https://artclue.ferecord.com/readings/an-exhibition-of-their-own/): 1874 · Putting Morisot Back at the Heart of Impressionism
+- [Why Is This Table Misaligned?](https://artclue.ferecord.com/readings/cezannes-table/): Cézanne · Spot the Misaligned Parts, Then See the Whole Order
+- [Two Winters from Above: How Painters Capture the Cold](https://artclue.ferecord.com/readings/two-winters/): Set The Hunters in the Snow beside The Boulevard Montmartre on a Winter Morning — two kinds of winter air, three centuries apart
+
+## Major World Museums
+
+- [World Art Museums Directory (35 Featured Collections)](https://artclue.ferecord.com/museums/): Pre-visit artwork index by museum and city.
+- [Musée du Louvre (Paris, France)](https://artclue.ferecord.com/museums/louvre/): 18 free artworks in Artclue.
+- [Musée d’Orsay (Paris, France)](https://artclue.ferecord.com/museums/orsay/): 14 free artworks in Artclue.
+- [National Gallery (London, United Kingdom)](https://artclue.ferecord.com/museums/national-gallery-london/): 13 free artworks in Artclue.
+- [Museum of Modern Art (New York, United States)](https://artclue.ferecord.com/museums/moma/): 12 free artworks in Artclue.
+- [Gallerie degli Uffizi (Florence, Italy)](https://artclue.ferecord.com/museums/uffizi/): 8 free artworks in Artclue.
+- [Prado Museum (Madrid, Spain)](https://artclue.ferecord.com/museums/prado/): 7 free artworks in Artclue.
+- [Art Institute of Chicago (Chicago, United States)](https://artclue.ferecord.com/museums/art-institute-chicago/): 6 free artworks in Artclue.
+- [Courtauld Gallery (London, United Kingdom)](https://artclue.ferecord.com/museums/courtauld/): 5 free artworks in Artclue.
+- [Tate Modern (London, United Kingdom)](https://artclue.ferecord.com/museums/tate-modern/): 5 free artworks in Artclue.
+- [Metropolitan Museum of Art (New York, United States)](https://artclue.ferecord.com/museums/met/): 4 free artworks in Artclue.
+- [Musei Vaticani (Rome, Italy)](https://artclue.ferecord.com/museums/vatican-museums/): 4 free artworks in Artclue.
+- [National Gallery of Art (Washington, DC, United States)](https://artclue.ferecord.com/museums/nga-washington/): 4 free artworks in Artclue.
+- [Peggy Guggenheim Collection (Venice, Italy)](https://artclue.ferecord.com/museums/guggenheim-venice/): 4 free artworks in Artclue.
+- [Philadelphia Museum of Art (Philadelphia, United States)](https://artclue.ferecord.com/museums/philamuseum/): 4 free artworks in Artclue.
+- [Cappella Sistina (Rome, Italy)](https://artclue.ferecord.com/museums/sistine-chapel/): 3 free artworks in Artclue.
+
+## Reference Directories
+
+- [67 Major Western Artists](https://artclue.ferecord.com/artists/): Lifespans, schools, relationships, historical quotations, and works.
+- [234 Free Western Artworks](https://artclue.ferecord.com/works/): Complete free web catalog with primary museum citations and close-looking notes.
+- [Complete Knowledge Digest (llms-full.txt)](https://artclue.ferecord.com/llms-full.txt): Full clean Markdown text of all free periods, readings, museums, artists, and artworks.

@@ -1,7 +1,30 @@
 User-agent: *
 Allow: /
 
+# Explicitly allow major search and AI retrieval crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
 User-agent: OAI-SearchBot
 Allow: /
 
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+# Machine-readable site guide for AI assistants: https://artclue.ferecord.com/llms.txt
 Sitemap: https://artclue.ferecord.com/sitemap.xml

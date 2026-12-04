@@ -16,10 +16,12 @@
       color: #242b34;
       font: 1rem/1.5 system-ui, sans-serif;
     }
-    main { width: min(30rem, calc(100% - 3rem)); margin-inline: auto; }
-    h1 { margin: .25rem 0 1.5rem; font: 2.5rem/1.15 Georgia, serif; }
-    p { margin: 0; }
-    a { display: inline-flex; padding: .65rem 1rem; border: 1px solid; border-radius: .375rem; color: inherit; }
+    main { width: min(34rem, calc(100% - 3rem)); margin-inline: auto; }
+    h1 { margin: .25rem 0 1rem; font: 2.5rem/1.15 Georgia, serif; }
+    p { margin: 0 0 1.25rem; }
+    .actions { display: flex; flex-wrap: wrap; gap: .75rem; }
+    a { display: inline-flex; padding: .65rem 1rem; border: 1px solid; border-radius: .375rem; color: inherit; text-decoration: none; }
+    a.primary { background: #295548; border-color: #295548; color: #fff; }
     @media (prefers-color-scheme: dark) {
       body { background: #121924; color: #f0e6d5; }
     }
@@ -29,11 +31,24 @@
   <main>
     <p>Artclue</p>
     <h1>Page not found</h1>
-    <a id="home" href="/">Open the art history atlas</a>
+    <p>That link does not match a page on Artclue. Jump back into the interactive Western art history atlas or browse the static reference guides.</p>
+    <div class="actions">
+      <a id="home" class="primary" href="/">Open the art history atlas</a>
+      <a href="/guides/">Art history guides</a>
+      <a href="/periods/">18 art periods</a>
+      <a href="/museums/">World museums</a>
+    </div>
   </main>
   <script>
-    const source = new URLSearchParams(location.search).get('utm_source');
-    if (source === 'chatgpt.com') document.getElementById('home').href = '/?utm_source=chatgpt.com';
+    const allowed = new Set(['chatgpt.com', 'perplexity.ai', 'claude.ai', 'gemini.google.com', 'copilot.microsoft.com']);
+    const source = new URLSearchParams(location.search).get('utm_source')?.toLowerCase();
+    if (source && allowed.has(source)) {
+      for (const link of document.querySelectorAll('a[href^="/"]')) {
+        const url = new URL(link.href);
+        url.searchParams.set('utm_source', source);
+        link.href = url.href;
+      }
+    }
   </script>
 </body>
 </html>

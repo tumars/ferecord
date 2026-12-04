@@ -1,11 +1,26 @@
-// Keep ChatGPT attribution across guide and atlas links on this site.
-const source = new URLSearchParams(location.search).get('utm_source');
-const referrer = document.referrer && new URL(document.referrer);
-if (source === 'chatgpt.com' || referrer?.hostname === 'chatgpt.com') {
+// Keep predefined AI search attribution across Artclue static pages and atlas links.
+(() => {
+  const ALLOWED_PREFIXES = ['/guides/', '/de/', '/periods/', '/readings/', '/museums/', '/artists/', '/works/'];
+  const HOST_TO_UTM = new Map([
+    ['chatgpt.com', 'chatgpt.com'],
+    ['chat.openai.com', 'chatgpt.com'],
+    ['perplexity.ai', 'perplexity.ai'],
+    ['www.perplexity.ai', 'perplexity.ai'],
+    ['claude.ai', 'claude.ai'],
+    ['gemini.google.com', 'gemini.google.com'],
+    ['copilot.microsoft.com', 'copilot.microsoft.com'],
+  ]);
+  const param = new URLSearchParams(location.search).get('utm_source')?.toLowerCase();
+  let refHost = '';
+  try { refHost = document.referrer ? new URL(document.referrer).hostname.toLowerCase() : ''; } catch {}
+  const utm = HOST_TO_UTM.get(param || '') || HOST_TO_UTM.get(refHost);
+  if (!utm) return;
   for (const link of document.querySelectorAll('a[href^="/"]')) {
-    const url = new URL(link.href);
-    if (url.origin !== location.origin || (url.pathname !== '/' && !url.pathname.startsWith('/guides/'))) continue;
-    url.searchParams.set('utm_source', 'chatgpt.com');
+    let url;
+    try { url = new URL(link.href); } catch { continue; }
+    if (url.origin !== location.origin) continue;
+    if (url.pathname !== '/' && !ALLOWED_PREFIXES.some(p => url.pathname.startsWith(p))) continue;
+    url.searchParams.set('utm_source', utm);
     link.href = url.href;
   }
-}
+})();
