@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Artclue Video Player</title>
+  <style>
+    html, body, #stage { margin: 0; padding: 0; width: 100%; height: 100%; background: #000; overflow: hidden; }
+    #stage iframe { display: block; width: 100%; height: 100%; border: 0; }
+  </style>
+</head>
+<body>
+  <div id="stage"></div>
+  <script>
+    (function () {
+      var params = new URLSearchParams(location.search);
+      var videoId = (params.get("v") || "").trim();
+      if (!/^[A-Za-z0-9_-]{11}$/.test(videoId)) {
+        try { parent.postMessage({ source: "huahai-yt", type: "error", code: -1 }, "*"); } catch (e) {}
+        return;
+      }
+      var hl = (params.get("hl") || "en").replace(/[^A-Za-z0-9_-]/g, "");
+      var autoplay = params.get("autoplay") === "0" ? 0 : 1;
+      var start = Math.max(0, parseInt(params.get("start") || "0", 10) || 0);
+      var cc = params.get("cc") === "1";
+      var ccLang = (params.get("cc_lang") || "").replace(/[^A-Za-z0-9_-]/g, "");
+
+      var query = new URLSearchParams({
+        autoplay: String(autoplay),
+        playsinline: "1",
+        rel: "0",
+        modestbranding: "1",
+        enablejsapi: "1",
+        origin: location.origin,
+        hl: hl,
+      });
+      if (start > 0) query.set("start", String(start));
+      if (cc && ccLang) {
+        query.set("cc_load_policy", "1");
+        query.set("cc_lang_pref", ccLang);
+      }
+
+      var iframe = document.createElement("iframe");
+      iframe.id = "yt-player";
+      iframe.src = "https://www.youtube.com/embed/" + encodeURIComponent(videoId) + "?" + query.toString();
+      iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen";
+      iframe.allowFullscreen = true;
+      iframe.setAttribute("webkitallowfullscreen", "true");
+      iframe.referrerPolicy = "strict-origin-when-cross-origin";
+      document.getElementById("stage").appendChild(iframe);
+
+      function postToYoutube(func, args) {
+        if (!iframe.contentWindow) return;
+        try {
+          iframe.contentWindow.postMessage(
+            JSON.stringify({ event: "command", func: func, args: args || [] }),
+            "https://www.youtube.com"
+          );
+        } catch (e) {}
+      }
+
+      window.addEventListener("message", function (e) {
+        if (e.origin === "https://www.youtube.com" && typeof e.data === "string") {
+          try {
+            var msg = JSON.parse(e.data);
+            if (msg && msg.event === "onError") {
+              parent.postMessage({ source: "huahai-yt", type: "error", code: msg.info }, "*");
+            } else if (msg && msg.event === "onReady") {
+              parent.postMessage({ source: "huahai-yt", type: "ready" }, "*");
+            }
+          } catch (err) {}
+          return;
+        }
+        var data = e.data;
+        if (!data || data.source !== "huahai-host") return;
+        if (data.type === "seek" && typeof data.seconds === "number") {
+          postToYoutube("seekTo", [Math.max(0, Math.floor(data.seconds)), true]);
+          postToYoutube("playVideo");
+        } else if (data.type === "pause") {
+          postToYoutube("pauseVideo");
+        }
+      });
+
+      iframe.addEventListener("load", function () {
+        try {
+          iframe.contentWindow.postMessage(JSON.stringify({ event: "listening", id: 1 }), "https://www.youtube.com");
+        } catch (e) {}
+      });
+    })();
+  </script>
+</body>
+</html>
