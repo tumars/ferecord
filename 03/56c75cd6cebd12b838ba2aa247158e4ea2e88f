@@ -1,0 +1,18 @@
+docs/design.md
+  h_93af5c22d6d8a7 32
+sites/movebits/prepare.sh
+  h_93af5c22d6d8a7 14-15
+sites/movebits/public/play/index.html
+  h_93af5c22d6d8a7 333,1091
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "0356c75cd6cebd12b838ba2aa247158e4ea2e88f",
+  "prompts": {},
+  "humans": {
+    "h_93af5c22d6d8a7": {
+      "author": "tumars <9925509+tumars@users.noreply.github.com>"
+    }
+  }
+}
