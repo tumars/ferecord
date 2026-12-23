@@ -1,0 +1,20 @@
+docs/design.md
+  h_93af5c22d6d8a7 7,46,48,50,52,56,61
+sites/main/public/home.js
+  h_93af5c22d6d8a7 24-29,31,81
+sites/main/public/index.html
+  h_93af5c22d6d8a7 7,10,17-18,62,73,90,106-122
+sites/main/public/styles.css
+  h_93af5c22d6d8a7 44,51-52,59,63-65,80,159,162,164-165,173-181,186,188-190,206,210
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "f662e4181a82d1c02a71d6183b599fc41be360bb",
+  "prompts": {},
+  "humans": {
+    "h_93af5c22d6d8a7": {
+      "author": "tumars <9925509+tumars@users.noreply.github.com>"
+    }
+  }
+}

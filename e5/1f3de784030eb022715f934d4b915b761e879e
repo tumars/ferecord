@@ -1,0 +1,19 @@
+sites/blog/src/content/posts/artclue.md
+  s_a8beb15b828904::t_87469430eede47 2-3,5,11,19-21,25,27,29-40,44,50,52,54,58,60-62,64,66,69-70,76,81-82,86,88,92,96,98,100,104-105,107-108
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "e51f3de784030eb022715f934d4b915b761e879e",
+  "prompts": {},
+  "sessions": {
+    "s_a8beb15b828904": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "3f890c70-0090-4dd9-8e06-fb17b14b0448",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "tumars <9925509+tumars@users.noreply.github.com>"
+    }
+  }
+}
