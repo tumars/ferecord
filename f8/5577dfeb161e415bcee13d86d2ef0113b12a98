@@ -1,0 +1,48 @@
+docs/deployment.md
+  h_93af5c22d6d8a7 3-8
+docs/design.md
+  h_93af5c22d6d8a7 46,56
+sites/main/public/index.html
+  h_93af5c22d6d8a7 108
+sites/main/public/movebits/index.html
+  h_93af5c22d6d8a7 1-40
+sites/main/public/movebits/main.css
+  h_93af5c22d6d8a7 1-61
+sites/main/public/movebits/play/coach/coast/art.js
+  h_93af5c22d6d8a7 1
+sites/main/public/movebits/play/coach/coast/coast.js
+  h_93af5c22d6d8a7 1-142
+sites/main/public/movebits/play/coach/coast/three-LICENSE.txt
+  h_93af5c22d6d8a7 1-21
+sites/main/public/movebits/play/coach/coast/three.min.js
+  h_93af5c22d6d8a7 1-3842
+sites/main/public/movebits/play/coach/lagoon/art.js
+  h_93af5c22d6d8a7 1
+sites/main/public/movebits/play/coach/lagoon/breeze.js
+  h_93af5c22d6d8a7 1-211
+sites/main/public/movebits/play/device.js
+  h_93af5c22d6d8a7 1-85
+sites/main/public/movebits/play/index.html
+  h_93af5c22d6d8a7 1-1094
+sites/main/public/movebits/play/otter-titles-OFL.txt
+  h_93af5c22d6d8a7 1-98
+sites/main/public/movebits/play/score.js
+  h_93af5c22d6d8a7 1-9
+sites/main/public/movebits/play/stage.js
+  h_93af5c22d6d8a7 1-418
+sites/main/public/movebits/privacy.html
+  h_93af5c22d6d8a7 1-9
+sites/main/public/movebits/support.html
+  h_93af5c22d6d8a7 1-18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "f85577dfeb161e415bcee13d86d2ef0113b12a98",
+  "prompts": {},
+  "humans": {
+    "h_93af5c22d6d8a7": {
+      "author": "tumars <9925509+tumars@users.noreply.github.com>"
+    }
+  }
+}
