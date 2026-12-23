@@ -1,0 +1,20 @@
+docs/deployment.md
+  h_93af5c22d6d8a7 7
+docs/design.md
+  h_93af5c22d6d8a7 34
+sites/movebits/public/index.html
+  h_93af5c22d6d8a7 8,41,98-101
+sites/movebits/public/main.css
+  h_93af5c22d6d8a7 59-60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "a1248082fe0be1e5f295f90e135599b0818f2498",
+  "prompts": {},
+  "humans": {
+    "h_93af5c22d6d8a7": {
+      "author": "tumars <9925509+tumars@users.noreply.github.com>"
+    }
+  }
+}
