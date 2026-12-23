@@ -7,48 +7,77 @@
 <link rel="canonical" href="https://movebits.ferecord.com/">
 <title>MoveBits · 跟水獭动一分钟</title>
 <meta name="description" content="跟水獭在海边练一首。提肛、踮脚、扭头、侧头和夹背，跟着节拍轻松活动。网页即可试练，Mac 菜单栏随时开练。">
-<link rel="icon" href="otter.webp"><link rel="stylesheet" href="main.css?v=portrait2">
+<link rel="icon" href="otter.webp"><link rel="stylesheet" href="main.css?v=track">
 </head>
 <body>
-<header><a class="logo" href="./"><img src="otter.webp" alt="">MoveBits</a>
-<nav><button id="show">▷  看短片</button><a href="play/#turn">全屏试练 ↗</a></nav></header>
+<header>
+  <a class="logo" href="./" aria-label="MoveBits 首页">
+<svg viewBox="0 0 46 36" aria-hidden="true" fill="currentColor"><g transform="translate(8 0) skewX(-14)"><rect x="0" y="12" width="7" height="17" rx="3.5"/><rect x="10" y="1" width="7" height="34" rx="3.5"/><rect x="20" y="7" width="7" height="22" rx="3.5"/><rect x="30" y="13" width="7" height="10" rx="3.5"/></g></svg>MoveBits</a>
+  <nav aria-label="快捷操作">
+    <a href="support.html" class="tool" aria-label="使用帮助" title="使用帮助"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.25"/><path d="M9.4 9.4a2.65 2.65 0 1 1 4.25 2.1Q12 12.5 12 14m0 2.7v.1"/></svg></a>
+    <a class="tool expand" href="play/#turn" aria-label="全屏试练" title="全屏试练"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg></a>
+    <button class="download" popovertarget="apps" aria-label="下载应用" title="下载应用">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg><span>下载应用</span>
+    </button>
+  </nav>
+  <div popover id="apps">
+    <a id="get" href="https://dl.ferecord.com/movebits/1.0/MoveBits-1.0-macOS.zip">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="12" rx="2"/><path d="M2 19h20"/></svg>
+      <span>下载 Mac 版<small>macOS 14+ · Apple 芯片和 Intel</small></span>
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15m-6-6 6 6 6-6"/></svg>
+    </a>
+    <div><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18.5h2"/></svg><span>iPhone 版<small>App Store 审核中</small></span></div>
+  </div>
+</header>
 <main>
-<article>
-<div class="eyebrow"><svg viewBox="0 0 40 28" aria-hidden="true"><path d="M2 11v6m7-12v18M16 2v24M23 7v14m7-11v8m7-6v4"/></svg>海边运动社</div>
-<h1>跟着拍子，<br><em>动一分钟<svg viewBox="0 0 410 36" preserveAspectRatio="none" aria-hidden="true"><path fill="#ffae58" d="M5 18Q155 -7 405 6L380 12 398 14Q236 11 22 33L29 26 4 29 21 20Z"/></svg></em>。</h1>
-<p>坐久了？挑个动作，跟着水獭练一首。<br>听着拍子动，让眼睛也歇一会儿。</p>
-<div class="downloads"><a id="get" href="https://dl.ferecord.com/movebits/1.0/MoveBits-1.0-macOS.zip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M3 16v4h18v-4"/></svg>下载 Mac 版</a><a id="try" href="play/#turn">在线试练 ↗</a></div>
-<div class="info">macOS 14 及以上 · Apple 芯片和 Intel</div>
-<div class="ios">iOS 版审核中，敬请期待</div>
-</article>
-<button class="greeting" type="button" aria-label="让水獭再挥挥手">
-  <video id="coach" poster="play/coach/anchor.webp" muted playsinline disablepictureinpicture preload="none"></video>
-  <svg class="hello" viewBox="0 0 80 78" fill="#ff8542" aria-hidden="true">
-    <path d="M61 44C52 34 29 15 24 18S17 26 20 29C28 36 47 43 60 48Q65 49 61 44Z"/>
-    <path d="M76 32C75 22 73 4 69 3S58 5 60 11C63 20 69 29 72 34Q76 38 76 32Z"/>
-    <path d="M46 65C29 61 5 62 3 66S4 76 9 75C25 73 32 71 46 69Q51 67 46 65Z"/>
-  </svg>
-  <svg class="swell" viewBox="0 0 178 64" fill="none" stroke="#fffdf6" stroke-linecap="round" aria-hidden="true">
-    <path d="M5 34C19 38 38 4 57 11S69 40 90 33 119 -1 137 9 150 33 173 25" stroke-width="7"/>
-    <path d="M32 57C48 46 54 36 66 42S81 63 102 53 122 29 141 40" stroke-width="4"/>
-  </svg>
-</button>
-<aside id="demo" aria-label="可操作的 MoveBits" hidden>
-<div class="screen"><iframe loading="lazy" title="切换动作并试练" allow="autoplay"></iframe></div>
-<div class="caption">点上方的动作，或左右滑动切换</div>
-<button class="close-demo" aria-label="收起试练">×</button>
-</aside>
+  <article>
+    <h1>跟着节拍<br><em>动一分钟</em></h1>
+    <div class="actions">
+      <a id="try" href="play/#turn"><span>在线试练</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+      <button id="show" title="看短片" aria-label="看短片" aria-haspopup="dialog">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22.8" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M20 17q0-2 2-1l11 7q1.4 1 0 2l-11 7q-2 1-2-1Z" fill="currentColor"/></svg>
+        <span aria-hidden="true">00:<span id="duration">33</span></span>
+      </button>
+    </div>
+  </article>
+  <div class="stage">
+    <svg class="track" aria-hidden="true" viewBox="0 0 500 500" fill="none">
+      <defs>
+        <linearGradient id="fade"><stop stop-color="currentColor" stop-opacity="0"/><stop offset="1" stop-color="currentColor"/></linearGradient>
+      </defs>
+      <g transform="rotate(-15 250 250)" stroke="currentColor">
+        <circle cx="250" cy="250" r="251" stroke-width="1.5"/>
+        <circle cx="250" cy="250" r="263" stroke-width="1"/>
+        <circle cx="250" cy="250" r="275" stroke-width="1"/>
+        <path d="M250 501h-1100M250 513h-1100M250 525h-1100" stroke="url(#fade)"/>
+      </g>
+      <g class="lap" stroke-linecap="round">
+        <circle cx="250" cy="250" r="256" stroke="var(--orange)" stroke-width="8" stroke-dasharray="306 1600" transform="rotate(-56 250 250)"/>
+        <circle cx="250" cy="250" r="256" stroke="var(--orange)" stroke-width="8" stroke-dasharray="24 1600" transform="rotate(19 250 250)"/>
+        <circle cx="250" cy="250" r="256" stroke="var(--ink)" stroke-width="6" stroke-dasharray="90 1600" transform="rotate(131 250 250)"/>
+      </g>
+      <path d="M39 106 7 90m44 1L24 64m42 12L52 41" stroke="var(--orange)" stroke-width="9" stroke-linecap="round"/>
+    </svg>
+    <button class="greeting" type="button" aria-label="让水獭再挥挥手">
+      <video id="coach" poster="play/coach/anchor.webp" muted playsinline disablepictureinpicture preload="none"></video>
+    </button>
+  </div>
+  <aside id="demo" aria-label="可操作的 MoveBits" hidden>
+    <div class="screen"><iframe loading="lazy" title="切换动作并试练" allow="autoplay"></iframe></div>
+    <button class="close-demo" aria-label="收起试练"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button>
+  </aside>
 </main>
 <footer><span>© 2026 MoveBits</span><a href="privacy.html">隐私政策</a><a href="support.html">联系与支持</a></footer>
-<dialog aria-label="宣传视频"><button aria-label="关闭短片">×</button><video playsinline controls preload="none"></video></dialog>
+<dialog aria-label="宣传视频"><button aria-label="关闭短片"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button><video playsinline controls preload="none"></video></dialog>
 <script>
 const d=document.querySelector('dialog'),v=d.querySelector('video'),f=document.querySelector('iframe')
 const coach=document.querySelector('#coach'),portrait=document.querySelector('.greeting')
+const stage=document.querySelector('.stage')
 const demo=document.querySelector('#demo'),start=document.querySelector('#try')
 const mobile=matchMedia('(max-width:870px)'),reduce=matchMedia('(prefers-reduced-motion:reduce)')
 let inView=false
 function syncCoach(){
- if(!inView||document.hidden||d.open||reduce.matches){
+ if(!inView||stage.hidden||document.hidden||d.open||reduce.matches){
   coach.pause()
   return
  }
@@ -77,8 +106,12 @@ portrait.onclick=()=>{
 function showDemo(open){
  if(open&&!f.hasAttribute('src'))f.src=start.href
  demo.hidden=!open
- portrait.hidden=open&&!mobile.matches
- if(portrait.hidden)coach.pause()
+ const embedded=open&&!mobile.matches
+ stage.hidden=embedded
+ start.querySelector('span').textContent=embedded?'收起试练':'在线试练'
+ if(mobile.matches)start.removeAttribute('aria-expanded')
+ else start.setAttribute('aria-expanded',String(embedded))
+ syncCoach()
  f.contentWindow?.setVisible?.(open&&!d.open)
 }
 mobile.onchange=()=>showDemo(mobile.matches)
@@ -86,6 +119,7 @@ showDemo(mobile.matches)
 start.onclick=e=>{
  if(mobile.matches||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return
  e.preventDefault()
+ if(!demo.hidden){showDemo(false);return}
  showDemo(true)
  f.focus({preventScroll:true})
  if(demo.getBoundingClientRect().bottom>innerHeight)demo.scrollIntoView({block:'center'})
@@ -94,10 +128,16 @@ document.querySelector('.close-demo').onclick=()=>{
  showDemo(false)
  start.focus()
 }
+const compactFilm=matchMedia('(max-width:870px) and (orientation:portrait), (max-height:540px) and (pointer:coarse)')
+function updateDuration(){
+ document.querySelector('#duration').textContent=compactFilm.matches?'20':'33'
+}
+compactFilm.onchange=updateDuration
+updateDuration()
 document.querySelector('#show').onclick=()=>{
  f.contentWindow?.setVisible?.(false)
  coach.pause()
- const vertical=matchMedia('(max-width:870px) and (orientation:portrait), (max-height:540px) and (pointer:coarse)').matches
+ const vertical=compactFilm.matches
  const film=vertical?'film-portrait.mp4':'film.mp4'
  if(v.getAttribute('src')!==film)v.src=film
  d.classList.toggle('vertical',vertical)
