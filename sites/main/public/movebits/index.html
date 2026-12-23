@@ -7,7 +7,7 @@
 <link rel="canonical" href="https://movebits.ferecord.com/">
 <title>MoveBits · 跟水獭动一分钟</title>
 <meta name="description" content="跟水獭在海边练一首。提肛、踮脚、扭头、侧头和夹背，跟着节拍轻松活动。网页即可试练，Mac 菜单栏随时开练。">
-<link rel="icon" href="otter.webp"><link rel="stylesheet" href="main.css?v=wave">
+<link rel="icon" href="otter.webp"><link rel="stylesheet" href="main.css?v=portrait">
 </head>
 <body>
 <header><a class="logo" href="./"><img src="otter.webp" alt="">MoveBits</a>
@@ -40,7 +40,7 @@
 </aside>
 </main>
 <footer><span>© 2026 MoveBits</span><a href="privacy.html">隐私政策</a><a href="support.html">联系与支持</a></footer>
-<dialog aria-label="宣传视频"><button aria-label="关闭短片">×</button><video playsinline controls preload="none" src="film.mp4"></video></dialog>
+<dialog aria-label="宣传视频"><button aria-label="关闭短片">×</button><video playsinline controls preload="none"></video></dialog>
 <script>
 const d=document.querySelector('dialog'),v=d.querySelector('video'),f=document.querySelector('iframe')
 const coach=document.querySelector('#coach'),portrait=document.querySelector('.greeting')
@@ -97,6 +97,10 @@ document.querySelector('.close-demo').onclick=()=>{
 document.querySelector('#show').onclick=()=>{
  f.contentWindow?.setVisible?.(false)
  coach.pause()
+ const vertical=matchMedia('(max-width:870px) and (orientation:portrait), (max-height:540px) and (pointer:coarse)').matches
+ const film=vertical?'film-portrait.mp4':'film.mp4'
+ if(v.getAttribute('src')!==film)v.src=film
+ d.classList.toggle('vertical',vertical)
  d.showModal()
  v.play().catch(()=>{})
 }

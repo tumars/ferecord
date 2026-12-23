@@ -4,6 +4,8 @@
 
 [movebits.ferecord.com](https://movebits.ferecord.com/) 是正式入口，使用腾讯云 Makers 项目 `movebits-ferecord`。主站作品卡、对外分享和商店链接均使用该域名。[主站路径](https://www.ferecord.com/movebits/) 作为备用，独立提供网页和试练，不强制跳转。同步后保留备用页中的 `rel="canonical"`，分别指向独立官网的首页、试练、隐私与帮助页。Mac 安装包仍由 `dl.ferecord.com` 提供。
 
+桌面横版保留 `film.mp4`。将应用工程的 `doc/发布/MoveBits-9x16-mobile.mp4` 复制为同目录的 `film-portrait.mp4`。检查移动端和桌面端点击后各自只请求一个版本，关闭视频时音乐停止。
+
 每次独立站发布后，在主站仓库根目录同步同一份发布目录的内容到 `sites/main/public/movebits/`。仅同步 `public/` 下的网页和资源。主站的 `index.html` 和 `play/index.html` 分别保留 `<base href="/movebits/">` 和 `<base href="/movebits/play/">`。EdgeOne 直接响应省略末尾斜杠的地址，需显式指定相对资源的基准路径。检查差异后与主站一起提交。初次同步取自 `movebits-site` 工作树的 `sites/movebits/public/`，对应提交 `4bfb525`。两个入口都要实测开始练习、播放短片和打开帮助。测试主站时可在浏览器拦截 `movebits.ferecord.com` 的请求，确认试练独立可用。
 
 2026-11-19 画海隐私政策同步：从源码 `b80be73` 的独立工作区运行 `npm ci` 与完整 `npm run build`，只更新简体、繁体、英文政策和 `source-version.txt`；与现有发布产物逐文件哈希比较，其他文件全部一致。政策说明新 iOS 版本的首次统计选择，网页依旧主动开启后发送。没有发布本地其他 App 功能，新构建与商店披露仍单独推进。线上部署结果需另行核验。
