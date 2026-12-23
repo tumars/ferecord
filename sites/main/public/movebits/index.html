@@ -138,7 +138,7 @@ document.querySelector('#show').onclick=()=>{
  f.contentWindow?.setVisible?.(false)
  coach.pause()
  const vertical=compactFilm.matches
- const film=vertical?'film-portrait.mp4':'film.mp4'
+ const film=vertical?'film-portrait.mp4?v=fixed20':'film.mp4'
  if(v.getAttribute('src')!==film)v.src=film
  d.classList.toggle('vertical',vertical)
  d.showModal()
