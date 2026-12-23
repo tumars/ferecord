@@ -1,0 +1,26 @@
+docs/design.md
+  h_93af5c22d6d8a7 32-35
+sites/movebits/public/fonts/display-OFL.txt
+  h_93af5c22d6d8a7 1-93
+sites/movebits/public/fonts/tempo-OFL.txt
+  h_93af5c22d6d8a7 1-93
+sites/movebits/public/index.html
+  h_93af5c22d6d8a7 8-10
+sites/movebits/public/main.css
+  h_93af5c22d6d8a7 1-2,18-19,32-33,38,73,80,90,93,105
+sites/movebits/public/privacy.html
+  h_93af5c22d6d8a7 1-3
+sites/movebits/public/support.html
+  h_93af5c22d6d8a7 1-3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "1215c50b61d47d828f43fec5755dfe5da41008bf",
+  "prompts": {},
+  "humans": {
+    "h_93af5c22d6d8a7": {
+      "author": "tumars <9925509+tumars@users.noreply.github.com>"
+    }
+  }
+}
