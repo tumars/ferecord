@@ -1,0 +1,16 @@
+docs/deployment.md
+  h_93af5c22d6d8a7 7
+sites/main/public/movebits/index.html
+  h_93af5c22d6d8a7 141
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "3f9c83aa59e32342e304d250c61493c2ebde9b49",
+  "prompts": {},
+  "humans": {
+    "h_93af5c22d6d8a7": {
+      "author": "tumars <9925509+tumars@users.noreply.github.com>"
+    }
+  }
+}
