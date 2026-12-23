@@ -43,7 +43,7 @@ GitHub: ferecord / main
 | `sites/tibi` | Tibi 提比产品介绍 | `tibi.ferecord.com` | 代码已就绪；Makers 项目与 DNS 待创建（见部署说明） |
 | `sites/product-example` | 产品站点示例 | 待提供 | 未接入 |
 
-主站用三张可点击的作品卡链接到 Tibi、画海和 MoveBits 官网，博客保留独立导航入口。
+主站用三张可点击的作品卡链接到 Tibi、画海和 MoveBits。博客保留独立导航入口。
 
 ## 主站作品墙（2026-12-23）
 
@@ -53,7 +53,7 @@ GitHub: ferecord / main
 
 - **Tibi 提比**：以兴趣阅读、点词语境释义、AI 辅助及原句复习为核心；标记 macOS、本地优先、开源，进入 `https://tibi.ferecord.com`。不把其他平台描述为已发布。
 - **画海 Artclue**：保留中文名并使用当前英文名，介绍画作漫游、十八间时代展厅、细看与人物联系，卡片直达 `https://artclue.ferecord.com/`。网站与 iOS 内容权益不同，首页不展示购买入口。
-- **MoveBits** 是工位节拍练习工具。卡片链接到 [MoveBits 官网](https://movebits.ferecord.com/)，可以直接试练或下载 Mac 版。图标采用官网的 `otter.webp`，预览采用应用的 `doc/coach/hello.webp`。首页只加载两张本地 WebP，不预载游戏和视频。
+- **MoveBits** 是工位节拍练习工具。卡片链接到[主站内的试练页](https://www.ferecord.com/movebits/)，可以直接试练或下载 Mac 版。它与 [MoveBits 独立官网](https://movebits.ferecord.com/) 使用同一份静态文件，页面、练习、短片和帮助都用相对路径，访问主站时无需单独解析 MoveBits 子域名。图标采用官网的 `otter.webp`，预览采用应用的 `doc/coach/hello.webp`。首页只加载两张本地 WebP，不预载游戏和视频。
 - **随笔**：保留 `https://blog.ferecord.com`，作为导航及创作手记入口。
 
 页脚增加“来打个招呼”联系区，展示 [X @Tumars](https://x.com/Tumars)、[邮箱 menghui9898@hotmail.com](mailto:menghui9898@hotmail.com) 和 [GitHub tumars](https://github.com/tumars)。X 与邮箱来自画海已有公开隐私政策，GitHub 来自现有产品仓库与博客作者信息。社交链接新窗口打开，邮箱使用 `mailto:`；三个入口可键盘访问，手机自动换行并保留至少 44px 高的触控区域，兼容白昼与蓝调。

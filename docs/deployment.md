@@ -1,5 +1,11 @@
 # EdgeOne Makers 部署说明
 
+## MoveBits 两个入口（2026-12-23）
+
+[独立官网](https://movebits.ferecord.com/) 保留原有的腾讯云 Makers 项目 `movebits-ferecord` 和商店链接。主站作品卡指向 [www.ferecord.com/movebits/](https://www.ferecord.com/movebits/)，通过主站部署相同的静态文件，避免用户的 DNS 缓存影响新子域名访问。主站路径不跳转到独立域名。Mac 安装包仍由 `dl.ferecord.com` 提供。
+
+每次独立站发布后，在主站仓库根目录同步同一份发布目录的内容到 `sites/main/public/movebits/`。仅同步 `public/` 下的网页和资源，检查差异后与主站一起提交。初次同步取自 `movebits-site` 工作树的 `sites/movebits/public/`，对应提交 `4bfb525`。两个入口都要实测开始练习、播放短片和打开帮助。测试主站时可在浏览器拦截 `movebits.ferecord.com` 的请求，确认试练独立可用。
+
 2026-11-19 画海隐私政策同步：从源码 `b80be73` 的独立工作区运行 `npm ci` 与完整 `npm run build`，只更新简体、繁体、英文政策和 `source-version.txt`；与现有发布产物逐文件哈希比较，其他文件全部一致。政策说明新 iOS 版本的首次统计选择，网页依旧主动开启后发送。没有发布本地其他 App 功能，新构建与商店披露仍单独推进。线上部署结果需另行核验。
 
 ## 可选访问统计（2026-11-18）

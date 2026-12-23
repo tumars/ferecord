@@ -1,0 +1,61 @@
+:root{--ink:#173e51;--sub:#426071;--orange:#ff8043;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft Yahei",sans-serif;color:var(--ink);background:#fff5e6}
+*{box-sizing:border-box}
+body{margin:0;min-height:100svh;background:radial-gradient(ellipse at 86% 42%,#fff3cd 0,transparent 44%),linear-gradient(162deg,#c9ecf9,#eff7f3 44%,#fff1da 78%,#fff8ec);display:flex;flex-direction:column;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+a:hover{color:#994114}
+a:focus-visible{outline:3px solid #b24419;outline-offset:5px}
+header,main,footer{margin:0 auto;width:min(86%,1130px);display:flex;align-items:center;justify-content:space-between}
+header{padding:25px 0}
+.logo{display:flex;align-items:center;gap:11px;letter-spacing:-1.3px;font:800 26px ui-rounded,"Arial Rounded MT Bold",system-ui}
+.logo img{width:43px;border-radius:28%}
+nav{display:flex;gap:30px;font-size:15px;font-weight:550}
+main{flex:1;justify-content:space-evenly;gap:7vw;padding:16px 0 25px}
+article{padding-bottom:3vh}
+.eyebrow,.downloads,.downloads a{display:flex;align-items:center;gap:12px}
+.eyebrow{font-size:16px;letter-spacing:.18em;color:#34617a;font-weight:650}
+.eyebrow svg,.downloads svg{width:35px;fill:none;stroke:#f47635;stroke-linecap:round;stroke-width:3}
+h1{margin:25px 0 32px;font-size:clamp(58px,6.4vw,90px);font-weight:850;line-height:1.17;letter-spacing:-.057em;white-space:nowrap}
+em{position:relative;z-index:1;font-style:normal}
+em svg{position:absolute;bottom:-.025em;left:-2%;width:108%;height:.38em;z-index:-1}
+p{line-height:1.9;color:var(--sub);font-size:clamp(16px,1.3vw,19px);margin:0}
+.downloads{gap:26px;margin:40px 0 14px;font-size:17px;font-weight:600}
+.downloads svg{width:22px;stroke:currentColor;stroke-width:2}
+#get{background:var(--ink);color:white;border-radius:40px;padding:17px 29px;transition:transform .22s ease,background .22s}
+#get:hover{background:#215772;transform:translateY(-3px)}
+#get:active{transform:scale(.96)}
+.info,.ios,.caption,footer{color:#546774;font-size:14px}
+.ios{margin-top:8px}
+aside{position:relative;width:clamp(315px,38svh,396px);flex:none}
+.screen{border-radius:44px;border:7px solid #fffdf8;overflow:hidden;isolation:isolate;height:clamp(558px,73svh,810px);box-shadow:0 32px 65px -23px #5c463553,0 2px 4px #7f492511;background:#f7e1c7}
+iframe{display:block;width:100%;height:100%;border:none}
+.caption{text-align:center;margin-top:22px;letter-spacing:.035em}
+footer{padding:25px 0;gap:24px;font-size:13px}
+footer span{margin-right:auto}
+body.read main{align-items:flex-start;flex-direction:column;gap:0;max-width:700px;padding:6vh 0 8vh}
+.read h1{font-size:clamp(32px,5vw,56px);margin:0 0 24px}
+.read h2{font-size:20px;margin:28px 0 8px}
+.read main a{color:#944015;text-decoration:underline}
+@media(max-width:870px){
+ header,main,footer{width:min(89%,670px)}
+ header{padding:18px 0}
+ nav{gap:16px;font-size:13px}
+ .logo{font-size:21px;gap:7px}.logo img{width:35px}
+ main{flex-direction:column;gap:42px;justify-content:center;padding-top:4vh}
+ article{text-align:center;padding-bottom:0}
+ .eyebrow,.downloads{justify-content:center}
+ h1{font-size:clamp(52px,12.5vw,78px);margin:18px 0 26px}
+ .eyebrow{font-size:14px}.eyebrow svg{width:29px}
+ p{font-size:15px;text-wrap:pretty}
+ .downloads{flex-direction:row-reverse;margin:26px 0 14px;font-size:16px;gap:19px}
+ #try{background:var(--ink);color:white;border-radius:40px;padding:15px 23px}
+ #get{background:transparent;padding:8px 0;color:var(--ink);gap:6px}
+ .info,.ios,.caption{font-size:13px}
+ aside{width:min(98%,375px)}.screen{height:clamp(550px,164vw,720px);border-radius:32px}
+ footer{font-size:12px;gap:16px}
+}
+@media(prefers-reduced-motion:reduce){#get{transition:none}#get:hover,#get:active{transform:none}}
+button{background:none;padding:0;border:none;font:inherit;color:inherit;cursor:pointer}
+dialog{width:min(1080px,96vw);padding:0;border:0;border-radius:19px;background:#123449}
+dialog::backdrop{background:#0f243bbd;backdrop-filter:blur(8px)}
+dialog video{display:block;width:100%;max-height:88svh}
+dialog button{position:absolute;right:10px;top:10px;z-index:1;width:40px;height:40px;background:#fff9eb;color:#183746;border-radius:50%;font-size:24px}
