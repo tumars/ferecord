@@ -1,6 +1,6 @@
 // Keep predefined AI search attribution across Artclue static pages and atlas links.
 (() => {
-  const ALLOWED_PREFIXES = ['/guides/', '/de/', '/periods/', '/readings/', '/museums/', '/artists/', '/works/'];
+  const ALLOWED_PREFIXES = ['/guides/', '/de/', '/ja/', '/zh/', '/periods/', '/readings/', '/museums/', '/artists/', '/works/', '/videos/'];
   const HOST_TO_UTM = new Map([
     ['chatgpt.com', 'chatgpt.com'],
     ['chat.openai.com', 'chatgpt.com'],

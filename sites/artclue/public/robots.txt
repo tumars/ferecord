@@ -26,5 +26,11 @@ Allow: /
 User-agent: Claude-SearchBot
 Allow: /
 
-# Machine-readable site guide for AI assistants: https://artclue.ferecord.com/llms.txt
+User-agent: DuckAssistBot
+Allow: /
+
+# Machine-readable site guides for AI assistants:
+# EN: https://artclue.ferecord.com/llms.txt
+# JA: https://artclue.ferecord.com/ja/llms.txt
+# ZH: https://artclue.ferecord.com/zh/llms.txt
 Sitemap: https://artclue.ferecord.com/sitemap.xml

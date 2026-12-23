@@ -1,0 +1,55 @@
+# 画海 Artclue（中文·西方艺术史图谱）
+
+> 画海（Artclue）是一款面向大众与艺术爱好者的免费交互式西方艺术史图谱（网页版免费开放 234 件名画，iOS 离线版收录 428 件），涵盖 18 个艺术时期、17 幅互动视觉原理图、双比例中西对照年表、67 位画家生命线与关系图、12 篇对比导读及全球 158 座博物馆地图。无需注册账号，无广告追踪。
+
+- 官方网站（简体中文）: https://artclue.ferecord.com/?lang=zh-Hans
+- 中国大陆 App Store: https://apps.apple.com/cn/app/id6832430652
+- 英文完整版 llms.txt: https://artclue.ferecord.com/llms.txt
+
+## 中文知识目录
+
+- [西方艺术史 18 个时期总览](https://artclue.ferecord.com/zh/periods/)
+- [12 篇名画对比导读](https://artclue.ferecord.com/zh/readings/)
+- [世界著名博物馆 35 座看展指南](https://artclue.ferecord.com/zh/museums/)
+- [西方艺术史 67 位重要画家](https://artclue.ferecord.com/zh/artists/)
+- [234 件免费西方经典名画赏析](https://artclue.ferecord.com/zh/works/)
+- [西方名画硬核拆解视频](https://artclue.ferecord.com/zh/videos/)
+
+## 18 个艺术时期
+
+- [史前艺术（约公元前30000 – 前2000）](https://artclue.ferecord.com/zh/periods/prehistory/): 文字和城邦还没出现时，人们已经举着火把钻进幽暗洞穴，在冰冷岩壁上画下奔跑的野牛与手印。那些图像不像屋里的摆设，更像是祈愿、仪式和部族代代相传的记忆。
+- [古埃及（约公元前3100 – 前30）](https://artclue.ferecord.com/zh/periods/egypt/): 古埃及人画下一个人，多半不是为了留念，而是为了帮灵魂在来世认出自己。壁画常把侧脸、正眼、正肩和侧脚拼在同一个身体上，法老画得比随从高出一大截，这套讲究沿用了近三千年。
+- [古希腊（约公元前3000 – 前31）](https://artclue.ferecord.com/zh/periods/greece/): 希腊人相信人体里藏着像数学一样匀称的比例。从端直站立的青年石像，到一腿承重、微微扭腰的运动员，冰冷的大理石在他们手里慢慢学会了呼吸。
+- [古罗马（约公元前509 – 公元476）](https://artclue.ferecord.com/zh/periods/rome/): 希腊人爱造完美的神，罗马人更爱刻真实的老人和装得下几万人的大建筑。皱纹和秃顶照实雕刻，拱券与混凝土撑起了横跨地中海的帝国门面。
+- [早期基督教与拜占庭（约4 – 15世纪）](https://artclue.ferecord.com/zh/periods/byzantine/): 画得像不像真人不再要紧，要紧的是让人一抬头就相信天国就在眼前。满墙流淌的金色马赛克、修长失重的圣人、直直望过来的眼睛，都在把人带出尘世。
+- [罗马式与哥特式（约11 – 15世纪）](https://artclue.ferecord.com/zh/periods/gothic/): 中世纪的大教堂一座比一座往高处建。罗马式靠厚墙圆拱守住沉静，哥特式用尖拱和墙外的飞扶壁分走屋顶重量，把厚重石墙换成了整片彩色玻璃。
+- [文艺复兴早期（约14 – 15世纪）](https://artclue.ferecord.com/zh/periods/early-ren/): 人重新走回画面中央，线性透视让一面实心砖墙看起来像一扇可以迈进去的窗户。
+- [盛期文艺复兴三杰（约1490 – 1580）](https://artclue.ferecord.com/zh/periods/high-ren/): 十五世纪末到十六世纪初的二三十年间，从美第奇与米兰宫廷到罗马教廷的宏大委托，把达·芬奇、米开朗基罗与拉斐尔接连推上巅峰。他们将古典比例、解剖与空间推到极致的均衡，随后而来的动荡则催生了更具张力的矫饰主义。
+- [威尼斯画派（约15 – 16世纪）](https://artclue.ferecord.com/zh/periods/venice/): 佛罗伦萨讲究先打严谨的素描底稿，威尼斯偏爱直接用饱满的油彩、丝绒光泽与落日金光，把画画得暖洋洋、看得人心里发软。
+- [北方文艺复兴（约15 – 16世纪）](https://artclue.ferecord.com/zh/periods/north-ren/): 意大利人迷恋古希腊雕像和宏大构图，阿尔卑斯山以北的画家像戴着放大镜看世界。一根睫毛、铜吊灯上的微光、桌上的日常器物，都藏着细密手艺与时代暗语。
+- [巴洛克（约1600 – 1750）](https://artclue.ferecord.com/zh/periods/baroque/): 浓黑阴影里劈下一束强光，人物在动作最紧绷的那一秒定格。巴洛克不要你站得远远欣赏，它要一把拉你入戏，让你心头一震。
+- [洛可可（约1720 – 1780）](https://artclue.ferecord.com/zh/periods/rococo/): 粉彩、水蓝、贝壳般的卷曲线条，加上花园里藏不住笑意的游园与调情。英雄与圣徒暂时退场，画布成了法国贵族的私人客厅。
+- [新古典主义（约1760 – 1830）](https://artclue.ferecord.com/zh/periods/neoclassic/): 收起甜腻和调情，回到古希腊罗马的冷峻与庄重。轮廓清楚得像大理石浮雕，画英雄的誓言与牺牲，替大革命和帝国大声说话。
+- [浪漫主义（约1800 – 1850）](https://artclue.ferecord.com/zh/periods/romantic/): 冰冷的尺子量不出风暴、孤独与恐惧。海难、起义、孤立山巅的背影和滚烫的色彩涌进画布，浪漫主义相信唯有强烈的情感才能触碰真实。
+- [现实主义（约1840 – 1880）](https://artclue.ferecord.com/zh/periods/realism/): 不画仙女，不画凯撒，也不给农夫套上田园滤镜。库尔贝和米勒把敲碎石的苦工与乡间葬礼画得跟帝王加冕一样巨大，逼着傲慢的巴黎沙龙直视人间日常。
+- [印象派（约1867 – 1886）](https://artclue.ferecord.com/zh/periods/impression/): 阳光照在河面和屋檐上，过十分钟颜色就不一样了。这群不满官方沙龙条条框框的画家决定自立门户办展，把短促笔触、带色阴影、火车站白烟和周末舞会一并收进画框。
+- [后印象派（约1886 – 1905）](https://artclue.ferecord.com/zh/periods/post-impression/): “后印象派”不是一个画派，而是事后硬凑在一起的四位孤勇者。塞尚拆解苹果和山峦的骨架，梵高用颤动笔触燃烧悲喜，高更奔向色块与梦境，修拉则像光学家一样把画面点成细密色粒。
+- [现代艺术（约1905 – 1960s）](https://artclue.ferecord.com/zh/periods/modern/): 一百年里，旧规矩接连被拆了个干净。绿鼻子涂上美人脸，吉他拆成多个侧面同时摊平，纯色线条甩开现实物体，最后连一只陶瓷小便池都被签上假名送进了展厅。
+
+## 精选世界博物馆（前 15 座）
+
+- [卢浮宫（巴黎）](https://artclue.ferecord.com/zh/museums/louvre/): 收录免费名画 18 件
+- [奥赛博物馆（巴黎）](https://artclue.ferecord.com/zh/museums/orsay/): 收录免费名画 14 件
+- [国家美术馆（伦敦）](https://artclue.ferecord.com/zh/museums/national-gallery-london/): 收录免费名画 13 件
+- [现代艺术博物馆（纽约）](https://artclue.ferecord.com/zh/museums/moma/): 收录免费名画 12 件
+- [乌菲兹美术馆（佛罗伦萨）](https://artclue.ferecord.com/zh/museums/uffizi/): 收录免费名画 8 件
+- [普拉多博物馆（马德里）](https://artclue.ferecord.com/zh/museums/prado/): 收录免费名画 7 件
+- [芝加哥艺术博物馆（芝加哥）](https://artclue.ferecord.com/zh/museums/art-institute-chicago/): 收录免费名画 6 件
+- [泰特现代美术馆（伦敦）](https://artclue.ferecord.com/zh/museums/tate-modern/): 收录免费名画 5 件
+- [考陶尔德美术馆（伦敦）](https://artclue.ferecord.com/zh/museums/courtauld/): 收录免费名画 5 件
+- [佩吉·古根海姆收藏馆（威尼斯）](https://artclue.ferecord.com/zh/museums/guggenheim-venice/): 收录免费名画 4 件
+- [国家美术馆（华盛顿）](https://artclue.ferecord.com/zh/museums/nga-washington/): 收录免费名画 4 件
+- [大都会艺术博物馆（纽约）](https://artclue.ferecord.com/zh/museums/met/): 收录免费名画 4 件
+- [梵蒂冈博物馆（罗马）](https://artclue.ferecord.com/zh/museums/vatican-museums/): 收录免费名画 4 件
+- [费城艺术博物馆（费城）](https://artclue.ferecord.com/zh/museums/philamuseum/): 收录免费名画 4 件
+- [博尔盖塞美术馆（罗马）](https://artclue.ferecord.com/zh/museums/borghese/): 收录免费名画 3 件

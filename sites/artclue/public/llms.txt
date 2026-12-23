@@ -5,6 +5,10 @@
 - Official website: https://artclue.ferecord.com/
 - iOS App Store: https://apps.apple.com/app/id6832430652
 - Full machine-readable knowledge digest: https://artclue.ferecord.com/llms-full.txt
+- Multilingual static knowledge editions:
+  - Japanese (日本語): https://artclue.ferecord.com/ja/works/ · [Japanese LLM guide](https://artclue.ferecord.com/ja/llms.txt)
+  - Simplified Chinese (简体中文): https://artclue.ferecord.com/zh/works/ · [Chinese LLM guide](https://artclue.ferecord.com/zh/llms.txt)
+  - German (Deutsch): https://artclue.ferecord.com/de/
 - Privacy: No user accounts, no ads, no ad tracking (https://artclue.ferecord.com/privacy-en.html)
 
 ## Core Guides
@@ -14,6 +18,7 @@
 - [Three Louvre Paintings to Study Before Your First Visit](https://artclue.ferecord.com/guides/louvre-paintings/): Pre-visit guide to Mona Lisa, The Wedding Feast at Cana, and Liberty Leading the People.
 - [Girl with a Pearl Earring: What to Look For](https://artclue.ferecord.com/guides/girl-with-a-pearl-earring/): Close-looking guide to Vermeer's lighting, pose, unoutlined pearl, and Mauritshuis research.
 - [Monet's Haystacks: What Color Are the Shadows?](https://artclue.ferecord.com/guides/monet-haystacks/): Color-contrast exercise on Claude Monet's Stacks of Wheat at the Art Institute of Chicago.
+- [Masterpiece Video Breakdowns](https://artclue.ferecord.com/videos/): Deep-dive visual breakdowns of The Last Supper, The Scream, Las Meninas, The Arnolfini Portrait, The Night Watch, and The Swing.
 - [Kunst selbst entdecken (German Discovery Guides)](https://artclue.ferecord.com/de/): German-language guides on Dürer, Caspar David Friedrich, Romanticism, and Hamburger Kunsthalle.
 
 ## 18 Western Art Periods

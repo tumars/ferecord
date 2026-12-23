@@ -2,7 +2,7 @@
 
 > Canonical site: https://artclue.ferecord.com/
 > Companion iOS app: https://apps.apple.com/app/id6832430652
-> Coverage: 18 historical periods · 234 free web artworks · 17 interactive visual diagrams · 67 artists · 12 comparative close readings · 35 featured museums (158 total sites) · 9 languages.
+> Coverage: 18 historical periods · 234 free web artworks · 17 interactive visual diagrams · 67 artists · 12 comparative close readings · 35 featured museums (158 total sites) · 9 languages (static hubs in English, Japanese /ja/, Simplified Chinese /zh/, and German /de/).
 
 
 ---
