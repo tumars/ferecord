@@ -4,18 +4,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#f7f7f2">
-    <meta name="description" content="ferecord 的小小作品宇宙。用 Tibi 读感兴趣的英文，在画海 Artclue 探索艺术，让好奇心有处可去。">
+    <meta name="description" content="ferecord 的小小作品宇宙。用 Tibi 读英文，在画海 Artclue 看画，跟 MoveBits 的水獭动一分钟。">
     <meta name="robots" content="noindex, nofollow">
     <meta property="og:title" content="ferecord · 好奇心的小小宇宙">
-    <meta property="og:description" content="读一篇文章，遇见一幅画。这里收藏着我认真打磨的小作品。">
+    <meta property="og:description" content="读一篇文章，遇见一幅画，跟着节拍动一分钟。">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.ferecord.com/">
     <meta property="og:image" content="https://www.ferecord.com/assets/little-universe.webp">
     <title>ferecord · 好奇心的小小宇宙</title>
     <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
     <link rel="preload" href="/assets/little-universe.webp" as="image" type="image/webp">
-    <link rel="stylesheet" href="/styles.css">
-    <script src="/home.js" defer></script>
+    <link rel="stylesheet" href="/styles.css?v=movebits">
+    <script src="/home.js?v=movebits" defer></script>
     <script src="/assets/analytics.js" data-analytics-site="main" defer></script>
   </head>
   <body>
@@ -59,7 +59,7 @@
           <div class="intro">
             <p class="eyebrow"><span></span> A LITTLE UNIVERSE OF MY OWN <span></span></p>
             <h1 id="page-title">把好奇心，<br class="mobile-break">做成小世界<span class="title-period">。</span></h1>
-            <p class="intro-copy">读一篇文章，遇见一幅画。<br class="mobile-break">这里是我认真打磨的小小作品集。</p>
+            <p class="intro-copy">读一篇文章，遇见一幅画，<br class="mobile-break">跟着节拍动一分钟。</p>
           </div>
 
           <div class="work-stage">
@@ -70,7 +70,7 @@
             </div>
             <div class="scene-caption" aria-hidden="true"><svg><use href="#spark"/></svg><span class="scene-caption-text">保持好奇，慢慢创造</span></div>
 
-            <article class="work-card tibi-card" aria-labelledby="tibi-title">
+            <article class="work-card tibi-card" data-project="tibi" aria-labelledby="tibi-title">
               <a class="card-link" href="https://tibi.ferecord.com" aria-labelledby="tibi-title tibi-tagline">
                 <div class="card-heading">
                   <img class="app-icon" src="/assets/tibi-icon.webp" alt="" width="36" height="36">
@@ -87,7 +87,7 @@
               </a>
             </article>
 
-            <article class="work-card huahai-card" aria-labelledby="huahai-title">
+            <article class="work-card huahai-card" data-project="huahai" aria-labelledby="huahai-title">
               <a class="card-link" href="https://artclue.ferecord.com/" aria-labelledby="huahai-title huahai-tagline">
                 <div class="card-heading">
                   <img class="app-icon" src="/assets/huahai-icon.webp?v=20261127" alt="" width="36" height="36">
@@ -100,6 +100,23 @@
                 <div class="card-footer">
                   <span class="product-meta">Web · 艺术探索</span>
                   <span class="card-action">走进画海<span class="arrow-circle"><svg aria-hidden="true"><use href="#arrow"/></svg></span></span>
+                </div>
+              </a>
+            </article>
+
+            <article class="work-card movebits-card" data-project="movebits" aria-labelledby="movebits-title">
+              <a class="card-link" href="https://movebits.ferecord.com/" aria-labelledby="movebits-title movebits-tagline">
+                <div class="card-heading">
+                  <img class="app-icon" src="/assets/movebits-icon.webp" alt="" width="36" height="36">
+                  <div><h2 id="movebits-title">MoveBits</h2><p>工位节拍练习</p></div>
+                </div>
+                <p class="card-summary" id="movebits-tagline">坐久了？<br>跟水獭动一分钟。</p>
+                <div class="product-visual movebits-visual">
+                  <img src="/assets/movebits-coach.webp" alt="戴着橙色发带的水獭在海边挥手" width="768" height="768">
+                </div>
+                <div class="card-footer">
+                  <span class="product-meta">Web · macOS</span>
+                  <span class="card-action">在线试练<span class="arrow-circle"><svg aria-hidden="true"><use href="#arrow"/></svg></span></span>
                 </div>
               </a>
             </article>

@@ -21,8 +21,14 @@ let theme = 'day';
 let focusedProject = null;
 let messageTimer;
 
+const captions = {
+  tibi: '好奇心，从这一页开始。',
+  huahai: '下一幅画，会遇见什么？',
+  movebits: '听，下一拍就开始。',
+};
+
 function updateCaption() {
-  caption.textContent = focusedProject === 'tibi' ? '好奇心，从这一页开始。' : focusedProject === 'huahai' ? '下一幅画，会遇见什么？' : '保持好奇，慢慢创造';
+  caption.textContent = captions[focusedProject] ?? '保持好奇，慢慢创造';
 }
 
 function syncMotionControl() {
@@ -72,7 +78,7 @@ themeToggle.addEventListener('click', () => {
 });
 
 document.querySelectorAll('.work-card').forEach(card => {
-  const project = card.classList.contains('tibi-card') ? 'tibi' : 'huahai';
+  const project = card.dataset.project;
   const enter = () => {
     clearTimeout(messageTimer);
     focusedProject = project;
