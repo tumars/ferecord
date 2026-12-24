@@ -1,0 +1,26 @@
+sites/main/public/movebits/index.html
+  s_d75e6adda1ebd5::t_c5efaa7776ed9e 41,138
+docs/design.md
+  s_d75e6adda1ebd5::t_c5efaa7776ed9e 77
+docs/deployment.md
+  s_d75e6adda1ebd5::t_c5efaa7776ed9e 11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "2a7199c481f3c797227aab22338a3c8b8179b9b8",
+  "prompts": {},
+  "sessions": {
+    "s_d75e6adda1ebd5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a639-73b7-7c70-b76e-1a9261bb3a6e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "tumars <9925509+tumars@users.noreply.github.com>"
+    }
+  },
+  "trace_turns": {
+    "t_c5efaa7776ed9e": 2
+  }
+}
