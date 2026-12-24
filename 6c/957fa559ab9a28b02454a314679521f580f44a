@@ -1,0 +1,25 @@
+sites/main/public/movebits/play/coach/coast/coast.js
+  s_d8fa048d0bc6a4::t_b33becbcfbc518 12-13,25,30,33,51-56,58-72,81-83,92-93,97,103,116-117,137,144,148,155,167-268
+sites/main/public/movebits/play/device.js
+  s_d8fa048d0bc6a4::t_bb34dabf8e45cc 4,22-92,94,99-100,102-124,129-132,134,138,140-143,148-159,161-168
+sites/main/public/movebits/play/score.js
+  s_d8fa048d0bc6a4::t_cd9b89be4512ee 2-17
+sites/main/public/movebits/play/stage.js
+  s_d8fa048d0bc6a4::t_6fc0c225c20741 390-514,541-547
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "6c957fa559ab9a28b02454a314679521f580f44a",
+  "prompts": {},
+  "sessions": {
+    "s_d8fa048d0bc6a4": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "bbb6f9be-aa2c-43d9-b86b-ea6dfc716331",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "tumars <9925509+tumars@users.noreply.github.com>"
+    }
+  }
+}
