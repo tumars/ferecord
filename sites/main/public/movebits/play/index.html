@@ -104,7 +104,7 @@ h3{font-size:14px;color:var(--sub);font-weight:500}small{font-size:14px;color:va
 .switch{margin-left:auto;flex:none;width:46px;height:28px;border-radius:14px;background:#ded8d3;padding:3px;display:block}.switch:before{display:block;content:'';width:22px;height:22px;border-radius:50%;background:white}[role=switch][aria-checked=true] .switch{background:var(--orange)}[role=switch][aria-checked=true] .switch:before{transform:translateX(18px)}
 #shade{-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);position:absolute;inset:0;z-index:30;background:#34253155;display:flex;align-items:flex-end}
 #sheet{width:100%;max-height:calc(100% - max(18px,env(safe-area-inset-top)));padding:17px 6.3cqw max(22px,env(safe-area-inset-bottom));border-radius:24px 24px 0 0;background:var(--paper);overflow:auto;overscroll-behavior:contain;scrollbar-width:none}
-#sheet header{gap:11px}#sheet .toy{width:46px;margin-left:-5px}#sheet h2{font-size:22px;flex:1}
+#sheet header{gap:11px}#sheet:has(.playlist) header{position:sticky;top:-17px;margin-top:-17px;padding:17px 0 8px;background:var(--paper);z-index:1}#sheet .toy{width:46px;margin-left:-5px}#sheet h2{font-size:22px;flex:1}
 #sheet h3{margin:18px 0 5px;font-size:13px}
 #sheet .icon,.listen{display:grid;place-items:center;height:44px;width:44px;margin-right:-10px}
 .track,.switches>button{display:flex;align-items:center;width:100%;gap:10px;font-weight:510;border-bottom:1px solid var(--line)}
@@ -266,8 +266,41 @@ details{color:var(--sub);font-size:14px;line-height:1.65;margin:16px 0 0}summary
  #quickLinks svg{width:17px;height:17px}
  #home:has(#quickLinks) #dial{--cap:max(calc(env(safe-area-inset-top) + 44px),9.5cqh)}
  #home:has(#quickLinks) #hello{top:max(26.5cqh,calc(var(--cap) + var(--row) + 6.6cqh))}
- #tiltHint{font-size:13px;line-height:1.6;color:#87401f;margin:10px 0}
- #direction{position:absolute;top:46%;left:50%;translate:-50% 0;white-space:nowrap;background:#113f58d9;color:#fff9e8;font-size:14px;font-weight:650;border-radius:20px;padding:5px 13px;pointer-events:none}
+/* The accessory belongs to the selected exercise. Keep Start in place. */
+#list .headset{position:absolute;width:clamp(12px,3.55cqw,16px);height:auto;right:1%;top:15%;stroke-width:2.2;pointer-events:none}
+#list [aria-pressed=true] .headset{display:none}
+#tiltEntry{display:flex;align-items:center;gap:2cqw;min-height:44px;height:6.2cqh;flex:none;margin:0 0 1.4cqh;padding:0 3.5cqw;border-radius:16px;background:linear-gradient(105deg,#fffdf4d9,#fff7eab3);color:#244e60;font-weight:650;font-size:clamp(14px,4cqw,17px)}
+#tiltEntry:active{background:#fff9f0}
+#tiltEntry .headset{stroke-width:2;width:23px;height:23px}
+#tiltEntry small{font-weight:450;color:#655246;font-size:clamp(11px,3.1cqw,14px)}
+#tiltEntry b,.tiltLink b{margin-left:auto;display:flex;align-items:center;font-weight:600;color:#a53e11;font-size:clamp(13px,3.5cqw,15px)}
+#tiltEntry b svg,.tiltLink b svg{width:15px;stroke-width:2.3}
+#tiltEntry.ready{background:linear-gradient(103deg,#e0f5ef,#fffcf2)}
+#tiltEntry.ready b{color:#10605f}
+#choice:has(#tiltEntry:not([hidden])) #days i{height:clamp(18px,calc(10cqh - 45px),42px)}
+#choice:has(#tiltEntry:not([hidden])) #weekly{padding:0}
+@container phone (height < 710px){
+ #tiltEntry{margin-bottom:6px}
+ #choice:has(#tiltEntry:not([hidden])) #summary strong{font-size:24px}
+}
+#sheet:has(#calibration){background:linear-gradient(175deg,#d9edf2,#fff3e2 38%,#fffbf6 70%);color:#284654}
+#sheet header>svg{width:25px;height:25px;stroke-width:2}
+#calibration{text-align:center}
+#tiltArt{width:min(39cqw,19cqh);aspect-ratio:1.15;margin:0 auto;overflow:hidden;mask-image:linear-gradient(black 83%,transparent)}
+#tiltArt img{width:100%;display:block}
+#tiltSteps{display:flex;gap:7px;margin:1.6cqh auto 2cqh;font-size:13px;color:#745e4c}
+#tiltSteps span{flex:1}
+#tiltSteps span:before{content:"";display:block;height:4px;border-radius:4px;background:#64422122;margin-bottom:6px}
+#tiltSteps .past:before{background:#518983}
+#tiltSteps .now{font-weight:700;color:#98360d}
+#tiltSteps .now:before{background:#fb823c}
+#tiltPrompt{font:700 clamp(19px,5.3cqw,23px)/1.4 var(--title);color:#442e21}
+#tiltHint{font-size:14px;line-height:1.6;color:#624c3d;margin:6px 0 1.8cqh;min-height:3.2em;text-wrap:balance}
+#calibration button{display:block;min-height:46px;width:100%;font-size:15px;font-weight:550}
+#calibration .primary{font:700 17px var(--title);background:var(--sun);border-radius:30px;min-height:52px;color:#492211}
+#calibration small{display:block;font-size:12px;margin:8px 0 0;color:#705c4b}
+/* Announce direction changes without drawing a second overlay on the lane. */
+#direction{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);pointer-events:none}
 </style>
 <main id="phone">
 <section id="home">
@@ -350,12 +383,12 @@ details{color:var(--sub);font-size:14px;line-height:1.65;margin:16px 0 0}summary
 <section id="page" class="page" hidden></section>
 </main>
 <audio preload="auto" playsinline></audio>
-<script src="coach/coast/art.js"></script>
+<script src="coach/coast/art.js?v=53703d73b560"></script>
 <script>document.getElementById('home').style.setProperty('--art','url("'+coastArt+'")')</script>
-<script src="score.js"></script>
-<script src="coach/lagoon/art.js"></script>
-<script src="coach/lagoon/breeze.js"></script>
-<script src="stage.js"></script>
+<script src="score.js?v=53703d73b560"></script>
+<script src="coach/lagoon/art.js?v=53703d73b560"></script>
+<script src="coach/lagoon/breeze.js?v=53703d73b560"></script>
+<script src="stage.js?v=53703d73b560"></script>
 
 <script>
 const $=s=>document.querySelector(s), home=$('#home'),play=$('#play'),page=$('#page'),music=$('audio'),game=$('#game'), PI=Math.PI
@@ -369,6 +402,7 @@ const glyph={
  pause:'<path d="M8 5v14m8-14v14" stroke-width="4"/>',
  back:'<path d="m15 5-7 7 7 7"/>',next:'<path d="m9 5 7 7-7 7"/>',
  close:'<path d="m6 6 12 12M18 6 6 18"/>',check:'<path d="m4 12 5 5L20 6" stroke-width="2.3"/>',
+ headphones:'<path d="M3 15v-3a9 9 0 0 1 18 0v3"/><rect x="3" y="12" width="5" height="9" rx="2"/><rect x="16" y="12" width="5" height="9" rx="2"/>',
  sound:'<path d="M3 9h4l5-4v14l-5-4H3zM16 9q3 3 0 6m3-9q5 6 0 12"/>',
  mute:'<path d="M3 9h4l5-4v14l-5-4H3zM16 10l5 5m0-5-5 5"/>'
 }
@@ -387,7 +421,7 @@ function save(){return true}
 const legacy=read('settings',{})
 const games=exercises.map((_,i)=>{
  const {song,mute,last,direction}=read('game.'+i,legacy)
- return {song:song==='shuffle'||(Number.isInteger(song)&&tracks[song])?song:2,mute:mute===true,last,direction:i===3&&Math.abs(direction)===1?Number(direction):0}
+ return {song:Number.isInteger(song)&&tracks[song]?song:'shuffle',mute:mute===true,last,direction:i===3&&Math.abs(direction)===1?Number(direction):0}
 })
 const stored=read('log',[])
 let historyLog=Array.isArray(stored)?stored.filter(s=>s&&Number.isInteger(s.mode)&&exercises[s.mode]&&
@@ -709,6 +743,11 @@ function choose(index){
 function createList(){
  exercises.forEach(([name],i)=>{
   const el=button(deck,'<span>'+name+'</span>',()=>{if(i!==selected)choose(i);else endWave()},'exercise')
+  if(i===3&&tiltBridge){
+   el.insertAdjacentHTML('beforeend',icon('headphones'))
+   el.querySelector('svg').classList.add('headset')
+   el.setAttribute('aria-description','支持耳机判向')
+  }
   segments.push(el)
  })
  $('.tune').innerHTML=icon('settings')
@@ -723,6 +762,7 @@ function refreshExercise(){
  const label=random?'随机播放':tracks[config.song][0]
  const duration=random?'约 1 分钟':Math.round(5760/tracks[config.song][1])+' 秒'
  $('#how').textContent=info
+ refreshTilt()
  $('.launch small').innerHTML=(config.mute?icon('mute'):'')+duration
  $('.tune').setAttribute('aria-label','设置'+name+'，'+label+(config.mute?'，静音':''))
  $('.launch').setAttribute('aria-label',name+'，'+detail+'，'+duration+'，'+info+(config.mute?'，静音':'')+'，开始')
@@ -882,7 +922,7 @@ function closeSheet(){
  endPreview()
  function dismiss(){
   shade.hidden=true;shade.inert=false;home.inert=false
-  $('.tune').focus({preventScroll:true})
+  $(sheet.querySelector('#calibration')?'#tiltEntry':'.tune').focus({preventScroll:true})
   syncPortrait()
  }
  if(motion.matches)return dismiss()
@@ -906,11 +946,11 @@ function settings(i){
  }
  sheet.innerHTML='<header>'+toy(i)+'<h2 id="sheetName">'+name+'</h2><button class="icon" aria-label="完成">'+icon('close')+'</button></header><h3>音乐</h3><div class="playlist"></div>'
  sheet.querySelector('header button').onclick=closeSheet
- for(const id of ['shuffle',2,0,1]){
+ for(const id of ['shuffle',...tracks.keys()]){
   const random=id==='shuffle',row=document.createElement('div')
   row.className='track';row.dataset.id=id
   const [title,bpm,style]=random?['随机播放']:tracks[id]
-  const detail=random?'每局换一首，不连续重复':style+' · '+bpm+' BPM'
+  const detail=random?'共 '+tracks.length+' 首，不连续重复':style+' · '+bpm+' BPM'
   const content='<span class="radio">'+icon('check')+'</span><span>'+title+'<small>'+detail+'</small></span>'
   const pick=button(row,content,()=>{endPreview();update({song:id});renderSelection()})
   pick.setAttribute('aria-label',title+'，'+detail)
@@ -926,7 +966,7 @@ function settings(i){
  }
  renderSelection()
  const switches=document.createElement('div')
- switches.className='switches';sheet.append(switches)
+ switches.className='switches';sheet.querySelector('header').after(switches)
  function toggle(label,key,hint){
   const copy=hint?'<small>'+hint+'</small>':''
   const control=button(switches,'<span>'+label+copy+'</span><span class="switch"></span>',()=>{
@@ -935,7 +975,7 @@ function settings(i){
   })
   control.setAttribute('role','switch');control.setAttribute('aria-label',label);control.setAttribute('aria-checked',!!config[key])
  }
- tiltControls(switches,config,update)
+ if(i===3&&tiltBridge)button(switches,'耳机判向<b>'+(config.direction?'已开启':'去开启')+icon('next')+'</b>',openTilt,'tiltLink')
  toggle('静音跟练','mute','练习时关闭所有声音')
  const cue=selected===3?'低音向左倾，高音向右倾，下落音回正。':selected===2?'低音向左看，高音向右看，下落音回正。':'上扬音开始，下落音'+restFor(selected)+'。'
  sheet.insertAdjacentHTML('beforeend','<details><summary>跟练提示</summary><p>'+tips[selected]+' 感到不适请停下。</p><p>'+cue+'轻敲只用来数拍，听到它不用换动作。</p><p>试练记录只在本页有效，刷新后清空。</p></details><details><summary>关于 MoveBits</summary><p>用于日常活动和节奏跟练，不提供诊断或治疗。完成情况由你自己记录。</p><p>网页试练无需相机、麦克风或健康数据。不收集个人信息，不跟踪使用行为。</p><p>场景使用 Three.js（MIT），标题使用资源圆体（SIL OFL）。完整许可随应用提供。</p></details>')
@@ -961,7 +1001,7 @@ const leadWord=i=>['轻收','踮起',i%2?'向右看':'向左看',i%2?'向右倾'
 const restFor=i=>['放松','落下','回正','回正','放松'][i]
 const restWord=()=>restFor(mode)
 function trackPath(id,gameId){
- return (bundled?'':'audio/')+'note-'+id+'-'+exercises[gameId][2]+'.m4a'
+ return (bundled?'':'audio/')+'note-'+id+'-'+exercises[gameId][2]+'.m4a?v=53703d73b560'
 }
 function stop(){
  stopTilt()
@@ -1020,7 +1060,7 @@ function finish(complete){
  stop();done=complete
  if(elapsed<4*seconds()){welcome();return}
  card(complete?'这一首练完了':'记录这次练习吗？',exercises[mode][0]+' · '+Math.round(elapsed)+' 秒',true)
- if(mode===3&&tilt.matched.size)$('.panel p').textContent+=' · 方向相符 '+tilt.matched.size+' 次'
+ if(mode===3&&tilt.matched.size)$('.panel p').textContent+=' · 摘到 '+tilt.matched.size+' 颗星'
  const record=result=>{
   const entry={mode,...(mode===3?{tilt:true}:{}),date:Date.now(),elapsed:Math.round(elapsed),result}
   if(!save('log',[entry,...historyLog])){
@@ -1058,20 +1098,23 @@ music.onpause=()=>{
  window.webkit?.messageHandlers?.training?.postMessage(false)
  if(music.paused&&!music.ended&&!music.error){if(running)pause();else endPreview()}
 }
-music.ontimeupdate=()=>{if(preview>=0&&music.currentTime>=9)endPreview()}
+// Skip the shared count-in only when browsing tracks.
+const previewStart=()=>4*60/tracks[preview][1]
+music.onloadedmetadata=()=>{if(preview>=0)music.currentTime=previewStart()}
+music.ontimeupdate=()=>{if(preview>=0&&music.currentTime>=previewStart()+9)endPreview()}
 music.onended=()=>{if(preview>=0)endPreview();else if(running){elapsed=total();finish(true)}}
 $('#weekly').onclick=review
 $('#exit').innerHTML=icon('close');$('#exit').onclick=()=>finish(false)
 $('#sound').onclick=()=>{
  music.muted=!music.muted;volume()
+ if(music.muted)hushStar()
  if(!motion.matches)$('#sound svg').animate([{transform:'scale(.65)'},{transform:'scale(1.14)'},{transform:'scale(1)'}],{duration:240})
 }
 function inactive(){
  pause();endPreview()
  if(tilt.calibrating){
   stopTilt()
-  $('#headphones').setAttribute('aria-checked','false')
-  $('#tiltHint').textContent='校准暂停，重新开启即可再试。'
+  tiltStep('paused')
  }
 }
 function setVisible(visible){
@@ -1089,8 +1132,8 @@ document.addEventListener('keydown',e=>{
  if(e.key==='Escape'){if(!shade.hidden)closeSheet();else if(running)pause();else if(!page.hidden&&page.classList.contains('review'))welcome();return}
 })
 </script>
-<script src="device.js"></script>
+<script src="device.js?v=53703d73b560"></script>
 <script>createList();welcome();document.querySelector(".launch").disabled=false</script>
-<script src="coach/coast/three.min.js"></script>
-<script src="coach/coast/coast.js"></script>
+<script src="coach/coast/three.min.js?v=53703d73b560"></script>
+<script src="coach/coast/coast.js?v=53703d73b560"></script>
 </html>

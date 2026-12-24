@@ -387,6 +387,131 @@ function cueText(current,guide,active,remaining,age,pad,h){
   oval(x,caption+19,3.4,3.4,i===0?'#fff6cf':'#bceafa8c')
  }
 }
+// Five rounded arms with a lit upper rim. The small versions sit in the raft.
+const starfish=new Path2D()
+for(let i=0;i<5;i++){
+ const a=i*2*Math.PI/5,x=Math.sin(a),y=-Math.cos(a)
+ const p=(r,w)=>[x*r-y*w,y*r+x*w]
+ if(!i)starfish.moveTo(...p(9.7,-7.04))
+ starfish.quadraticCurveTo(...p(10,-6),...p(20.5,-2.6))
+ starfish.quadraticCurveTo(...p(26,0),...p(20.5,2.6))
+ starfish.quadraticCurveTo(...p(10,6),...p(9.7,7.04))
+}
+starfish.closePath()
+function seaStar(x,y,r,rotation,lit=true){
+ c.save();c.translate(x,y);c.rotate(rotation);c.scale(r/22,r/22)
+ c.lineJoin='round'
+ c.lineWidth=r<12?5:3.3
+ c.strokeStyle=lit?'#fff6c2':'#f5b05b'
+ c.stroke(starfish)
+ c.fillStyle=lit?'#b64410':'#fbc16c';c.fill(starfish)
+ c.translate(0,-1.8)
+ c.fillStyle=lit?wash(-20,19,'#fffda5','#ffdb36','#ff8e0a'):wash(-18,18,'#582712','#a24c1f')
+ c.fill(starfish)
+ if(lit&&r>11){
+  for(let i=0;i<5;i++){
+   c.rotate(2*PI/5)
+   c.fillStyle='#fffad17a'
+   c.beginPath();c.moveTo(0,-17);c.lineTo(-6,-9);c.lineTo(0,0);c.fill()
+   oval(0,-13,1.2,1.2,'#fff9d7')
+  }
+  twinkle(0,0,8.3,'#fffce1')
+ }
+ c.restore()
+}
+function starBurst(x,y,age){
+ if(age<0||age>=.78||motion.matches)return
+ const u=age/.78,p=1-(1-u)**3
+ c.save();c.translate(x,y)
+ c.globalAlpha=clamp((1-u)*2.5)
+ halo(0,0,70,'#ffda36',1-u)
+ if(u<.54)ring(0,0,17+30*p,17+30*p,3*(1-u/.54),'#fffbc3')
+ for(let i=0;i<15;i++){
+  const a=2*PI*i/15,r=(31+i*7%24)*p
+  const dx=Math.cos(a)*r,dy=Math.sin(a)*r-9+26*u*u
+  if(i%3===0)twinkle(dx,dy,8*(1-u),'#fffee6')
+  else line([dx*.78,dy*.78,dx,dy],3*(1-u),i%2?'#ffb020':'#fff79a')
+ }
+ c.translate(0,8-10*p);c.rotate(-.14)
+ const zoom=.48+.52*clamp(u*7)+.12*Math.sin(PI*clamp(u*4))
+ c.scale(zoom,zoom);c.transform(1,0,-.16,1,0,0)
+ c.lineJoin='round'
+ const bonus=new Path2D('M-23-3H-16V-10H-9V-3H-2V4H-9V11H-16V4H-23Z M0-10L11-17H20V15H10V-5L4-1Z')
+ c.strokeStyle='#633619';c.lineWidth=7;c.stroke(bonus)
+ c.strokeStyle='#fff7d7';c.lineWidth=4;c.stroke(bonus)
+ c.fillStyle=wash(-15,15,'#fff889','#ffbe16','#ff7917');c.fill(bonus)
+ c.restore()
+}
+function starGame(t,seq,deck,pad){
+ const still=motion.matches,hit=tilt.hit
+ const age=hit&&!still?elapsed-hit.at:Infinity
+ const flight=clamp((age-.34)/.52)
+ const slot=i=>[180+(i-3.5)*16.4+(i<4?-10:10),deck*(1.096-Math.abs(i-3.5)**2*.0017)]
+ const lift=(pad-deck)*.34
+ const high=pad-lift
+ const aim=i=>180+(i%2?113:-113)
+ // The eight sockets line up with the wooden lip, leaving the shell clear.
+ for(let i=0;i<seq.length;i++){
+  const [x,y]=slot(i)
+  const fresh=i===hit?.index
+  const set=tilt.matched.has(i)&&(!fresh||flight===1)
+  const pop=fresh&&age>=.86?Math.sin(PI*clamp((age-.86)/.32)):0
+  if(pop>0)halo(x,y,23,'#ffef69',pop)
+  seaStar(x,y,(set?8.4:6.95)+pop*4,0,set)
+ }
+ if(!tilt.active||tilt.side===null)return
+ const target=seq.findIndex(([a,b])=>t>=a-1&&t<b)
+ if(target>=0&&(!tilt.matched.has(target)||age<.14)){
+  const [start,end]=seq[target],x=aim(target)
+  const f=still?1:Math.min(clamp((t-start+1)*1.7),clamp((end-t)*4))
+  const pulse=still?0:(1-t%1)**3
+  const y=high+(1-f)*23+(still?0:3*Math.sin(t*PI))
+  c.save();c.globalAlpha=f
+  // A string of foam marks the jump from the ring to the next star.
+  if(t>=start&&age>=.16)for(let i=1;i<=6;i++){
+   const u=i/8,side=target%2?1:-1
+   const radius=1.6+(still?0:1.4*Math.max(0,1-Math.abs(u-t%1)*5))
+   oval(180+side*113*u,pad-4-lift*u-16*Math.sin(PI*u),radius,radius,'#fff6baba')
+  }
+  oval(x,high+31,23,5,'#03577f73')
+  ring(x,high+31,25+6*pulse,6+pulse,1.4,'#e0fffd')
+  if(t>=start){
+   halo(x,y,48,'#ffe458',.88+pulse*.35)
+   seaStar(x,y,23+3*pulse,(still?0:.12*Math.sin(t*3))+.14*(target%2?1:-1))
+   twinkle(x-17,y-14,5+4*pulse,'#fffedd')
+   twinkle(x+19,y+8,5,'#fffedd')
+  }else twinkle(x,y+24,9,'#fffdc3')
+  c.restore()
+ }
+ // The pearl follows the sensed side. A successful catch sends it out of the ring.
+ const jump=clamp(age/.16)
+ const px=180+tilt.side*56,py=pad-4
+ if(age>=.38){
+  const r=still?11:11*clamp((age-.38)*4)
+  c.save();c.globalAlpha=r/11
+  ring(px,py+6,16,4,1.5,'#afffff')
+  halo(px,py,24,'#5cfbff')
+  const glass=c.createRadialGradient(px-4,py-5,1,px,py,12)
+  glass.addColorStop(0,'white');glass.addColorStop(.52,'#aaffff');glass.addColorStop(.8,'#51bbfa');glass.addColorStop(1,'#3444ad')
+  oval(px,py,r,r,glass);ring(px,py,r,r,1.7,'#fffde2')
+  c.restore()
+ }
+ if(age>=1.18||age<0)return
+ const x=aim(hit.index)
+ if(jump<1){
+  for(let i=7;i>=0;i--){
+   const u=clamp(jump-i*.065)
+   spark(180+(x-180)*u,py-lift*u-16*Math.sin(PI*u),8-i,'#9cfcff')
+  }
+ }
+ starBurst(x,high,age-.12)
+ if(age>=.34&&flight<1){
+  const [sx,sy]=slot(hit.index)
+  const point=u=>[x+(sx-x)*u+hit.side*29*Math.sin(PI*u),high-29+(sy-high+29)*u-25*Math.sin(PI*u)]
+  for(let i=9;i>0;i--)twinkle(...point(clamp(flight-i*.023)),7-i*.63,'#fff7a2')
+  seaStar(...point(flight),(14-6*flight)*clamp(flight*8),flight*2*PI)
+ }
+}
 function rhythm(){
  const seq=patterns[exercises[mode][2]]
  const idx=seq.findLastIndex(([a])=>a<=beat)
@@ -413,6 +538,13 @@ function rhythm(){
  scenery(h,deck,pad,Math.min(2,age))
  coach(deck,idx,active,t-from,to-from)
  seaLane(t,seq,deck+45,pad,active,age)
+ if(mode===3&&tiltBridge&&games[3].direction){
+  if(tilt.active||tilt.matched.size)starGame(t,seq,deck,pad)
+  if(!tilt.active){
+   if(elapsed<tilt.noticeUntil)guide=tilt.issue+' · 继续跟练'
+  }else if(tilt.side===null)guide='看前方 · 正在连接耳机'
+  else if(beat<2)guide='跟拍侧头，摘到海星'
+ }
  finale(t,deck)
  cueText(current,guide,active,remaining,beat<4?t%1:age,pad,h)
 }

@@ -1,5 +1,9 @@
 # EdgeOne Makers 部署说明
 
+## MoveBits 网页试练同步（2026-12-24）
+
+本次同步独立站的 `play/`，保留备用路径的基准地址与 canonical。两个站点共用同一份 13 首曲目表和 52 条混音，验证时需检查带版本号的实际音频地址。
+
 ## MoveBits 两个入口（2026-12-23）
 
 [movebits.ferecord.com](https://movebits.ferecord.com/) 是正式入口，使用腾讯云 Makers 项目 `movebits-ferecord`。主站作品卡、对外分享和商店链接均使用该域名。[主站路径](https://www.ferecord.com/movebits/) 作为备用，独立提供网页和试练，不强制跳转。同步后保留备用页中的 `rel="canonical"`，分别指向独立官网的首页、试练、隐私与帮助页。Mac 安装包仍由 `dl.ferecord.com` 提供。
