@@ -38,7 +38,7 @@
       <a id="try" href="play/#turn"><span>在线试练</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
       <button id="show" title="看短片" aria-label="看短片" aria-haspopup="dialog">
         <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22.8" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M20 17q0-2 2-1l11 7q1.4 1 0 2l-11 7q-2 1-2-1Z" fill="currentColor"/></svg>
-        <span aria-hidden="true">00:<span id="duration">33</span></span>
+        <span aria-hidden="true">00:27</span>
       </button>
     </div>
   </article>
@@ -131,16 +131,11 @@ document.querySelector('.close-demo').onclick=()=>{
  start.focus()
 }
 const compactFilm=matchMedia('(max-width:870px) and (orientation:portrait), (max-height:540px) and (pointer:coarse)')
-function updateDuration(){
- document.querySelector('#duration').textContent=compactFilm.matches?'20':'33'
-}
-compactFilm.onchange=updateDuration
-updateDuration()
 document.querySelector('#show').onclick=()=>{
  f.contentWindow?.setVisible?.(false)
  coach.pause()
  const vertical=compactFilm.matches
- const film=vertical?'film-portrait.mp4?v=fixed20':'film.mp4'
+ const film=vertical?'film-portrait.mp4?v=00b4bb7d':'film.mp4?v=00f12c77'
  if(v.getAttribute('src')!==film)v.src=film
  d.classList.toggle('vertical',vertical)
  d.showModal()
