@@ -1,0 +1,39 @@
+docs/design.md
+  s_d75e6adda1ebd5::t_55437a04463281 40-41
+sites/movebits/prepare.sh
+  s_d8fa048d0bc6a4::t_5f124b04ec16d6 10-30,34-35
+sites/movebits/public/play/coach/coast/coast.js
+  s_d8fa048d0bc6a4::t_ec3c0c407db888 12-13,25,30,33,51-56,58-72,81-83,92-93,97,103,116-117,137,144,148,155,167-268
+sites/movebits/public/play/device.js
+  s_d8fa048d0bc6a4::t_53a47b57095f18 4,22-92,94,99-100,102-124,129-132,134,138,140-143,148-159,161-168
+sites/movebits/public/play/index.html
+  s_d8fa048d0bc6a4::t_a01015c55a9ed2 105,267-301,384,386-389,403,422,744-748,763,923,947,951,967,976,1002,1061,1099-1102,1108,1115,1133,1135-1136
+sites/movebits/public/play/score.js
+  s_d8fa048d0bc6a4::t_90eb629dc8bd5d 2-17
+sites/movebits/public/play/stage.js
+  s_d8fa048d0bc6a4::t_222e46826c2f14 390-514,541-547
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "a8f760ca6c697838c3387d09aaa61ca610dd1144",
+  "prompts": {},
+  "sessions": {
+    "s_d75e6adda1ebd5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a639-73b7-7c70-b76e-1a9261bb3a6e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "tumars <9925509+tumars@users.noreply.github.com>"
+    },
+    "s_d8fa048d0bc6a4": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "bbb6f9be-aa2c-43d9-b86b-ea6dfc716331",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "tumars <9925509+tumars@users.noreply.github.com>"
+    }
+  }
+}
