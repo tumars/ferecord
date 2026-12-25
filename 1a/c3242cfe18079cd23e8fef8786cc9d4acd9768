@@ -1,0 +1,35 @@
+docs/design.md
+  s_5502782f20a7aa::t_dd2aa391346539 115
+  s_5502782f20a7aa::t_708ca0ba8a8150 116
+sites/blog/src/styles/global.css
+  s_5502782f20a7aa::t_708ca0ba8a8150 9-14,41
+sites/blog/src/styles/theme.css
+  s_5502782f20a7aa::t_708ca0ba8a8150 4,14,17-27,30,32-42
+sites/blog/src/layouts/Layout.astro
+  s_5502782f20a7aa::t_708ca0ba8a8150 116
+sites/blog/src/components/Card.astro
+  s_5502782f20a7aa::t_708ca0ba8a8150 18
+sites/blog/src/pages/search.astro
+  s_5502782f20a7aa::t_dd2aa391346539 163-168
+  s_5502782f20a7aa::t_708ca0ba8a8150 141
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "1ac3242cfe18079cd23e8fef8786cc9d4acd9768",
+  "prompts": {},
+  "sessions": {
+    "s_5502782f20a7aa": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a235ad-5baf-7973-b222-dc16f54ed07c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "tumars <9925509+tumars@users.noreply.github.com>"
+    }
+  },
+  "trace_turns": {
+    "t_708ca0ba8a8150": 6,
+    "t_dd2aa391346539": 6
+  }
+}
