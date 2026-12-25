@@ -1,6 +1,7 @@
 /* Register design tokens for Tailwind v4 */
 @theme inline {
   --color-background: var(--background);
+  --color-surface: var(--surface);
   --color-foreground: var(--foreground);
   --color-accent: var(--accent);
   --color-accent-foreground: var(--accent-foreground);
@@ -10,25 +11,33 @@
   --font-app: "Noto Sans SC Variable", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
 }
 
-/* Light theme values */
+/* ferecord 奶油白昼 */
 :root,
 [data-theme="light"] {
-  --background: #f8f9fb;
-  --foreground: #15161b;
-  --accent: #3f667a;
-  --accent-foreground: #ffffff;
-  --muted: #eeeff2;
-  --muted-foreground: #50535e;
-  --border: #dddfe5;
+  color-scheme: light;
+  --background: #f8f7f1;
+  --background-glow: #e6eeed;
+  --surface: #fffffb;
+  --foreground: #34494e;
+  --accent: #42686b;
+  --accent-foreground: #fffffb;
+  --muted: #edf1e9;
+  --muted-foreground: #526763;
+  --border: #d7ded5;
+  --gold: #b5945e;
 }
 
-/* Dark theme values */
+/* ferecord 星海蓝调 */
 [data-theme="dark"] {
-  --background: #11121a;
-  --foreground: #f4f5f8;
-  --accent: #b0dfff;
-  --accent-foreground: #11121a;
-  --muted: #20222c;
-  --muted-foreground: #b7bbc7;
-  --border: #343641;
+  color-scheme: dark;
+  --background: #142337;
+  --background-glow: #233c54;
+  --surface: #192b42;
+  --foreground: #ede8d8;
+  --accent: #b0d5d0;
+  --accent-foreground: #142337;
+  --muted: #22384b;
+  --muted-foreground: #b7c8c8;
+  --border: #3b5364;
+  --gold: #e4c88a;
 }

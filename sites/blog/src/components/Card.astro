@@ -15,7 +15,7 @@ const { title, description, heroImage, tags, featured, draft } = data;
 const href = getPostUrl(id, filePath, Astro.currentLocale);
 ---
 
-<li class="post-card border-border bg-background hover:bg-muted rounded-2xl border">
+<li class="post-card border-border bg-surface hover:bg-muted rounded-2xl border">
   {heroImage && (
     <Image src={heroImage.src} width={480} alt="" class="post-card-cover" />
   )}

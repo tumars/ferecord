@@ -6,6 +6,12 @@
 @custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
 
 @layer base {
+  body {
+    background-image: radial-gradient(ellipse at 50% 0, var(--background-glow), transparent 72%);
+    background-size: 100% 34rem;
+    background-repeat: no-repeat;
+  }
+
   * {
     @apply border-border outline-accent/75;
     scrollbar-width: auto;
@@ -32,6 +38,7 @@
 
 @utility active-nav {
   @apply rounded-md bg-muted text-accent;
+  box-shadow: inset 0 -2px var(--gold);
 }
 
 :target {
