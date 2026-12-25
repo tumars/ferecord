@@ -1,0 +1,72 @@
+sites/blog/package.json
+  s_5502782f20a7aa::t_4b22238fb158ef 22
+sites/blog/src/components/Header.astro
+  s_5502782f20a7aa::t_4761dec7cbe664 34,49,53,80
+sites/blog/public/licenses/noto-sans-sc-OFL.txt
+  s_5502782f20a7aa::t_18bd3f7b936b45 1-93
+sites/blog/src/pages/index.astro
+  s_5502782f20a7aa::t_ea66a3c67bcf48 13,18
+  s_5502782f20a7aa::t_f6baa57b1a18e6 4,6,9-12,16-17,19-20
+sites/blog/src/components/PostIndex.astro
+  s_5502782f20a7aa::t_f6baa57b1a18e6 1-2,4-21,23-32,36-55,60-67
+  s_5502782f20a7aa::t_ea66a3c67bcf48 3,22,33-35,56-59
+docs/design.md
+  s_5502782f20a7aa::t_334ef7c5ee992b 29
+  s_5502782f20a7aa::t_18bd3f7b936b45 96,98,100,102
+sites/blog/UPSTREAM.md
+  s_5502782f20a7aa::t_18bd3f7b936b45 1-14,20
+sites/blog/README.md
+  s_5502782f20a7aa::t_18bd3f7b936b45 5,40,44,66,68
+sites/blog/src/content/posts/artclue.md
+  s_5502782f20a7aa::t_4b22238fb158ef 8-11
+sites/blog/src/content.config.ts
+  s_5502782f20a7aa::t_4b22238fb158ef 21-25
+sites/blog/src/layouts/Layout.astro
+  s_5502782f20a7aa::t_4b22238fb158ef 7
+sites/blog/src/components/Footer.astro
+  s_5502782f20a7aa::t_4761dec7cbe664 23,25-30
+sites/blog/src/components/Datetime.astro
+  s_5502782f20a7aa::t_f6baa57b1a18e6 18,27,44-49
+sites/blog/LICENSE-PURE
+  s_5502782f20a7aa::t_18bd3f7b936b45 1-202
+sites/blog/src/styles/global.css
+  s_5502782f20a7aa::t_4b22238fb158ef 30,34
+sites/blog/src/pages/posts/[...slug]/index.astro
+  s_5502782f20a7aa::t_035954f560c093 151
+  s_5502782f20a7aa::t_ea66a3c67bcf48 81-83,150,187-191
+  s_5502782f20a7aa::t_493a0ad5585f68 2,7,70,80,91-92,123,125-149,152-157,159-164,166-177,179-186,192-193,195-201,207-225,229-250,288
+sites/blog/src/components/Card.astro
+  s_5502782f20a7aa::t_f6baa57b1a18e6 2,4,6,9,11,13-15,18-39,41-93
+sites/blog/src/components/Tag.astro
+  s_5502782f20a7aa::t_f6baa57b1a18e6 21-22,28
+sites/blog/src/styles/typography.css
+  s_5502782f20a7aa::t_4761dec7cbe664 7-8,29,45
+sites/blog/src/components/Main.astro
+  s_5502782f20a7aa::t_f6baa57b1a18e6 25
+sites/blog/src/pages/posts/[...slug]/_components/BackButton.astro
+  s_5502782f20a7aa::t_4761dec7cbe664 18,20
+sites/blog/src/pages/posts/[...page].astro
+  s_5502782f20a7aa::t_f6baa57b1a18e6 4,7,11-15,18,21,23
+sites/blog/src/components/PostToc.astro
+  s_5502782f20a7aa::t_493a0ad5585f68 1-27
+sites/blog/src/styles/theme.css
+  s_5502782f20a7aa::t_4b22238fb158ef 10,16-18,20-22,27-33
+sites/blog/package-lock.json
+  s_5502782f20a7aa::t_a7447c40defe6b 15,908-916
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "6e18ceaa55360a4a786c66bb3ae3c3b3a4500344",
+  "prompts": {},
+  "sessions": {
+    "s_5502782f20a7aa": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a235ad-5baf-7973-b222-dc16f54ed07c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "tumars <9925509+tumars@users.noreply.github.com>"
+    }
+  }
+}
