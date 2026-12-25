@@ -26,7 +26,7 @@ GitHub: ferecord / main
 
 ## 技术选择
 
-- 主站使用原生 HTML/CSS/JavaScript，并渐进加载 Three.js 动态背景；产品示例使用原生 HTML/CSS；博客使用 Astro + AstroPaper，均静态发布，不引入数据库或登录系统。
+- 主站使用原生 HTML/CSS/JavaScript，并渐进加载 Three.js 动态背景。产品示例使用原生 HTML/CSS，博客使用 Astro 和 Astro Theme Pure 的博客版式。各站点均静态发布。
 - 每个站点的 `edgeone.json` 记录 `installCommand`、`buildCommand` 和 `outputDirectory`。
 - 主站和产品示例安装和构建命令均为 `true`，直接发布 `public/`；博客安装依赖后构建 HTML 与本地搜索索引，发布 `dist/`。
 - Git 生产分支为 `main`，由 Makers 的 Git 集成执行部署，不另建 GitHub Actions 部署流程。
@@ -110,13 +110,13 @@ Tibi 产品页按「产品价值与真实界面 → 六步功能 → 应用截�
 
 ### 博客决策
 
-用户选择 Astro + AstroPaper，优先保持简洁、低成本和易维护。文章以 Markdown/MDX 存在 GitHub 仓库中，推送生产分支后由独立 Makers 项目自动构建。
+用户选择 Astro Theme Pure + Noto Sans SC。首页直接呈现文章列表，桌面右栏提供标签，手机端把标签放在列表下方。`/posts/` 使用同一版式，按页提供完整列表。
 
-博客名称为 `FErecord · Blog`，作者 `tumars`。当前采用 AstroPaper v7.0.0 源码，Astro 7.4.4，由 npm 锁文件固定解析版本；Node.js 使用 Makers 预装的 24.18.0，`.nvmrc` 保持一致。博客日期显示时区为 `Asia/Shanghai`，日期与文章目录使用中文。主站导航提供博客入口。
+文章页采用 Pure 的「可选封面 → 日期、标题和摘要 → 正文」布局。长文在桌面显示右侧目录，手机端在摘要下提供折叠目录。封面由文章通过 `heroImage` 选用，图注保留在封面下方；正文图片沿用原有放大交互。全站使用自托管的 Noto Sans SC 可变字体，按字符范围加载 WOFF2 子集，支持明暗主题。
 
-第一版包含中文导航、文章列表、标签、归档、文章目录、Pagefind 静态搜索、RSS、站点地图和关于页面。沿用 AstroPaper 的阅读布局，不加入评论系统、内容后台或运行时服务。系统字体与站内资源优先，避免访客依赖第三方字体和脚本服务。
+博客名称为 `FErecord · Blog`，作者 `tumars`。在已有 Astro 7.4.4 博客中移植 Pure 的列表、文章封面与目录，保留中文导航、归档、Pagefind 搜索、RSS、站点地图和关于页面。文章继续存为 Markdown/MDX，发布路径仍按文件名生成 `/posts/…/`。日期时区为 `Asia/Shanghai`。
 
-框架与主题版本固定，保留主题 MIT 许可；升级时验证构建、中文搜索、草稿排除和 RSS。未提供的作者信息与备案号不得虚构；写作模板默认草稿，不发布主题自带示例文章。
+依赖由 npm 锁文件固定。Makers 使用 Node.js 24.18.0 构建并发布 `dist/`。主题、原始站点代码与字体的许可证见 [上游来源](../sites/blog/UPSTREAM.md)。升级时验证构建、中文搜索、草稿排除和 RSS。
 
 开发模式允许查看草稿，正式构建统一排除草稿与未来文章。搜索索引仅在构建时生成；未来文章到达发布日期后仍需触发构建，不承诺后台定时发布。
 

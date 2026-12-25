@@ -7,28 +7,28 @@
   --color-muted: var(--muted);
   --color-muted-foreground: var(--muted-foreground);
   --color-border: var(--border);
-  --font-app: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-app: "Noto Sans SC Variable", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
 }
 
 /* Light theme values */
 :root,
 [data-theme="light"] {
-  --background: #f7f6f2;
-  --foreground: #26342c;
-  --accent: #35634c;
+  --background: #f8f9fb;
+  --foreground: #15161b;
+  --accent: #3f667a;
   --accent-foreground: #ffffff;
-  --muted: #e6e6e6;
-  --muted-foreground: #6b7280;
-  --border: #ece9e9;
+  --muted: #eeeff2;
+  --muted-foreground: #50535e;
+  --border: #dddfe5;
 }
 
 /* Dark theme values */
 [data-theme="dark"] {
-  --background: #1c2520;
-  --foreground: #eaedf3;
-  --accent: #a5d1b5;
-  --accent-foreground: #ffffff;
-  --muted: #303c34;
-  --muted-foreground: #afb9ca;
-  --border: #3d4d42;
+  --background: #11121a;
+  --foreground: #f4f5f8;
+  --accent: #b0dfff;
+  --accent-foreground: #11121a;
+  --muted: #20222c;
+  --muted-foreground: #b7bbc7;
+  --border: #343641;
 }

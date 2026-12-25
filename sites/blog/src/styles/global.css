@@ -27,11 +27,11 @@
 }
 
 @utility app-layout {
-  @apply max-w-app mx-auto w-full px-4;
+  @apply mx-auto w-full max-w-[70rem] px-4 sm:px-7 lg:px-10;
 }
 
 @utility active-nav {
-  @apply underline decoration-wavy decoration-2 underline-offset-8;
+  @apply rounded-md bg-muted text-accent;
 }
 
 :target {

@@ -6,15 +6,15 @@ modDatetime: 2026-12-23T17:35:00+08:00
 draft: false
 hideEditPost: true
 ogImage: ./assets/artclue-zh/cover.jpg
+heroImage:
+  src: ./assets/artclue-zh/cover.jpg
+  alt: 手持画海的手机，暖金色的画作悬浮在深蓝夜空中
+  caption: 题图由 ImageGen 生成，手机画面为示意。
 tags:
   - 画海
   - Artclue
   - 独立开发
 ---
-
-![手持画海的手机，暖金色的画作悬浮在深蓝夜空中](./assets/artclue-zh/cover.jpg)
-
-*题图由 ImageGen 生成，手机画面为示意。*
 
 **画海（英文名 Artclue）**是我独立开发的一款西方艺术史图鉴，有网页版，也有 iPhone App，支持中文、英语、日语在内的 9 种语言。
 

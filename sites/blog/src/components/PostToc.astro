@@ -1,0 +1,27 @@
+---
+import type { MarkdownHeading } from "astro";
+
+type Props = { headings: MarkdownHeading[] };
+
+const { headings } = Astro.props;
+---
+
+<nav aria-label="文章目录" class="post-toc">
+  <ul class="border-border border-s">
+    {headings.map(({ slug, text, depth }) => (
+      <li style={{ "--toc-indent": Math.max(depth - 2, 0) }}>
+        <a href={`#${slug}`} class="text-muted-foreground hover:bg-muted hover:text-accent block rounded-e-md py-1.5">
+          {text}
+        </a>
+      </li>
+    ))}
+  </ul>
+</nav>
+
+<style>
+  .post-toc a {
+    padding-inline: calc(.75rem + .75rem * var(--toc-indent)) .75rem;
+    overflow-wrap: anywhere;
+    line-height: 1.6;
+  }
+</style>

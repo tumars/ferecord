@@ -15,6 +15,7 @@ type Props = {
   pubDatetime: string | Date;
   timezone?: string;
   modDatetime?: string | Date | null;
+  showIcon?: boolean;
 };
 
 const {
@@ -23,6 +24,7 @@ const {
   size = "sm",
   class: className = "",
   timezone: postTimezone,
+  showIcon = true,
 } = Astro.props;
 
 const t = useTranslations(Astro.currentLocale);
@@ -39,12 +41,12 @@ const date = datetime.format("YYYY 年 M 月 D 日");
 <div
   class:list={["text-muted-foreground flex items-center gap-x-2", className]}
 >
-  <IconCalendar
-    class:list={[
-      "inline-block size-6 min-w-5.5",
-      { "scale-90": size === "sm" },
-    ]}
-  />
+  {showIcon && (
+    <IconCalendar
+      class:list={["inline-block size-6 min-w-5.5", { "scale-90": size === "sm" }]}
+      aria-hidden="true"
+    />
+  )}
   {
     isModified && (
       <span class:list={["text-sm", { "sm:text-base": size === "lg" }]}>

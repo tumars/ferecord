@@ -20,18 +20,14 @@ const currentYear = new Date().getFullYear();
   {...attrs}
 >
   <div
-    class="border-border flex flex-col items-center justify-between border-t py-6 sm:flex-row-reverse sm:py-4"
+    class="border-border text-muted-foreground flex flex-wrap items-center justify-between gap-3 border-t py-5 text-sm"
   >
-    <Socials />
-    <div class="my-2 flex flex-col items-center whitespace-nowrap sm:flex-row">
-      <span>{t.footer.copyright} &#169; {currentYear} {config.site.author}</span>
-      <span class="hidden sm:inline">&nbsp;|&nbsp;</span>
-      <span>{t.footer.allRightsReserved}</span>
+    <p>&#169; {currentYear} {config.site.author} · {t.footer.allRightsReserved}</p>
+    <div class="flex flex-wrap items-center gap-x-5 gap-y-2">
+      {config.socials.length > 0 && <Socials />}
+      <a href="https://www.ferecord.com/" class="hover:text-accent">ferecord 主站</a>
+      <a href="/rss.xml" class="hover:text-accent">RSS 订阅</a>
+      {ICP_RECORD && <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">{ICP_RECORD}</a>}
     </div>
-  </div>
-  <div class="text-muted-foreground mb-6 flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm">
-    <a href="https://www.ferecord.com/">ferecord 主站</a>
-    <a href="/rss.xml">RSS 订阅</a>
-    {ICP_RECORD && <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">{ICP_RECORD}</a>}
   </div>
 </footer>

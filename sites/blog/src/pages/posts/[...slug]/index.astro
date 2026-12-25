@@ -1,8 +1,10 @@
 ---
+import { Image } from "astro:assets";
 import { type CollectionEntry, getCollection, render } from "astro:content";
 import PostLayout from "@/layouts/PostLayout.astro";
 import Header from "@/components/Header.astro";
 import Footer from "@/components/Footer.astro";
+import PostToc from "@/components/PostToc.astro";
 import Datetime from "@/components/Datetime.astro";
 import Tag from "@/components/Tag.astro";
 import { getPostSlug, getPostUrl } from "@/utils/getPostPaths";
@@ -65,6 +67,7 @@ const {
   title,
   description,
   ogImage: initOgImage,
+  heroImage,
   canonicalURL,
   contentLanguage,
   pubDatetime,
@@ -74,7 +77,10 @@ const {
   hideEditPost,
 } = post.data;
 
-const { Content } = await render(post);
+const { Content, headings } = await render(post);
+const toc = headings.filter(
+  heading => heading.depth >= 2 && !/^(目录|table of contents)$/i.test(heading.text)
+);
 
 let ogImageUrl: string | undefined;
 
@@ -82,6 +88,8 @@ if (typeof initOgImage === "string") {
   ogImageUrl = initOgImage;
 } else if (initOgImage?.src) {
   ogImageUrl = initOgImage.src;
+} else if (heroImage) {
+  ogImageUrl = heroImage.src.src;
 }
 
 if (!ogImageUrl && config.features.dynamicOgImage) {
@@ -112,66 +120,133 @@ const ogImage = ogImageUrl
 
   <main
     id="main-content"
-    class:list={["app-layout", { "mt-8": !config.features.showBackButton }]}
-    data-pagefind-body
+    class="app-layout pt-4 pb-12"
   >
-    {post.data.draft && <p class="bg-muted mb-6 rounded p-3 text-sm">草稿 · 仅本地预览可见，正式构建不会发布。</p>}
-    <h1
-      style={{ viewTransitionName: toTransitionName(post.id) }}
-      class="text-accent inline-block text-2xl font-bold sm:text-3xl"
-    >
-      {title}
-    </h1>
+    <div class:list={["post-grid", { "has-toc": toc.length > 0 }]}>
+      <article id="article" lang={contentLanguage} class="min-w-0" data-pagefind-body>
+        <header>
+          {post.data.draft && (
+            <p class="bg-muted mb-5 rounded-lg p-3 text-sm">草稿 · 仅本地预览可见。</p>
+          )}
+          {heroImage && (
+            <figure class="post-cover mb-6">
+              <Image
+                src={heroImage.src}
+                alt={heroImage.alt}
+                widths={[400, 640, 800, 1120, 1440]}
+                sizes="(min-width: 70rem) 46rem, (min-width: 48rem) 68vw, 100vw"
+                loading="eager"
+                fetchpriority="high"
+              />
+              {heroImage.caption && (
+                <figcaption class="text-muted-foreground mt-2 text-xs">{heroImage.caption}</figcaption>
+              )}
+            </figure>
+          )}
+          <div class="flex flex-wrap items-center gap-x-3 gap-y-2">
+            <Datetime {pubDatetime} {modDatetime} {timezone} />
+            <EditPost {hideEditPost} {post} />
+          </div>
+          <h1
+            class="mt-4 text-2xl leading-[1.32] font-semibold text-pretty sm:text-3xl"
+            style={{ viewTransitionName: toTransitionName(post.id) }}
+          >
+            {title}
+          </h1>
+          <p class="text-muted-foreground mt-3 text-sm leading-relaxed sm:text-base">{description}</p>
+        </header>
 
-    <div class="my-2 flex items-center gap-2">
-      <Datetime {pubDatetime} {modDatetime} {timezone} size="lg" />
-      <span
-        aria-hidden="true"
-        class:list={[
-          "text-muted-foreground max-sm:hidden",
-          { hidden: !config.features.editPost?.enabled || hideEditPost },
-        ]}
-      >
-        |
-      </span>
-      <EditPost {hideEditPost} {post} class="max-sm:hidden" />
+        {toc.length > 0 && (
+          <details class="border-border bg-muted mt-5 rounded-lg border px-4 py-2 text-sm md:hidden" data-pagefind-ignore>
+            <summary class="py-1 font-medium">文章目录</summary>
+            <div class="py-2"><PostToc headings={toc} /></div>
+          </details>
+        )}
+
+        <div
+          id="post-content"
+          class:list={[
+            "app-prose max-w-none",
+            "mt-7 w-full",
+            "prose-pre:bg-(--shiki-light-bg) dark:prose-pre:bg-(--shiki-dark-bg)",
+            { "translated-post": contentLanguage },
+          ]}
+        >
+          <hr class="post-divider" />
+          <Content />
+        </div>
+
+        <footer class="border-border mt-9 border-t pt-5" data-pagefind-ignore>
+          <BackToTopButton />
+          {tags.length > 0 && (
+            <ul class="mt-4 flex flex-wrap gap-2">
+              {tags.map(tag => <Tag tag={slugifyStr(tag)} tagName={tag} size="sm" />)}
+            </ul>
+          )}
+          <ShareLinks />
+          {(prevPost || nextPost) && (
+            <div class="border-border mt-7 border-t pt-4">
+              <AdjacentPostNav {prevPost} {nextPost} />
+            </div>
+          )}
+        </footer>
+      </article>
+
+      {toc.length > 0 && (
+        <aside class="post-sidebar hidden text-sm md:block" data-pagefind-ignore>
+          <h2 class="mb-4 font-medium">文章目录</h2>
+          <PostToc headings={toc} />
+        </aside>
+      )}
     </div>
-
-    <article
-      id="article"
-      lang={contentLanguage}
-      class:list={[
-        { "translated-post": contentLanguage },
-        "mt-8 w-full",
-        "app-prose max-w-app",
-        "prose-pre:bg-(--shiki-light-bg) dark:prose-pre:bg-(--shiki-dark-bg)",
-      ]}
-    >
-      <Content />
-    </article>
-
-    <hr class="my-8 border-dashed" />
-
-    <EditPost class="sm:hidden" {hideEditPost} {post} />
-
-    <BackToTopButton />
-
-    <ul class="mt-4 mb-8 flex flex-wrap gap-4 sm:my-8">
-      {tags.map(tag => <Tag tag={slugifyStr(tag)} tagName={tag} size="sm" />)}
-    </ul>
-
-    <ShareLinks />
-
-    <hr class="my-8 border-dashed" />
-
-    <AdjacentPostNav {prevPost} {nextPost} />
   </main>
   <Footer />
 </PostLayout>
 
 <style>
+  .post-grid {
+    max-width: 48rem;
+  }
+
+  .post-cover :global(img) {
+    display: block;
+    width: 100%;
+    aspect-ratio: 2 / 1;
+    object-fit: cover;
+    object-position: center 45%;
+    border-radius: .875rem;
+    cursor: zoom-in;
+  }
+
+  .post-divider {
+    width: min(12rem, 40%);
+    margin: 0 0 1.7rem;
+  }
+
   .translated-post :global(td) {
     min-width: 8rem;
+  }
+
+  @media (min-width: 48rem) {
+    .post-grid.has-toc {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(11rem, 23%);
+      gap: 2.5rem;
+      max-width: none;
+      align-items: start;
+    }
+
+    .post-cover :global(img) {
+      aspect-ratio: 2.65 / 1;
+    }
+
+    .post-sidebar {
+      position: sticky;
+      top: 1.5rem;
+      max-height: calc(100dvh - 3rem);
+      overflow-y: auto;
+      scrollbar-width: thin;
+    }
   }
 </style>
 
@@ -210,7 +285,7 @@ const ogImage = ogImageUrl
 
   function addHeadingLinks() {
     const headings = Array.from(
-      document.querySelectorAll("h2, h3, h4, h5, h6")
+      document.querySelectorAll("#post-content :is(h2, h3, h4, h5, h6)[id]")
     );
     for (const heading of headings) {
       heading.classList.add("group");

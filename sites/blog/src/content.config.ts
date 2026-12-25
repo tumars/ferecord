@@ -18,6 +18,11 @@ const posts = defineCollection({
       draft: z.boolean().optional(),
       tags: z.array(z.string()).default(["others"]),
       ogImage: image().or(z.string()).optional(),
+      heroImage: z.object({
+        src: image(),
+        alt: z.string(),
+        caption: z.string().optional(),
+      }).optional(),
       description: z.string(),
       canonicalURL: z.string().optional(),
       hideEditPost: z.boolean().optional(),

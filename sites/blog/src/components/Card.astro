@@ -1,31 +1,93 @@
 ---
+import { Image } from "astro:assets";
 import type { CollectionEntry } from "astro:content";
+import IconArrowRight from "@/assets/icons/IconArrowRight.svg";
 import { getPostUrl } from "@/utils/getPostPaths";
+import { slugifyStr } from "@/utils/slugify";
 import { toTransitionName } from "@/utils/toTransitionName";
 import Datetime from "./Datetime.astro";
+import Tag from "./Tag.astro";
 
-type Props = {
-  variant?: "h2" | "h3";
-} & CollectionEntry<"posts">;
+type Props = CollectionEntry<"posts">;
 
-const { variant: Heading = "h2", id, data, filePath } = Astro.props;
-
-const { title, description, ...props } = data;
+const { id, data, filePath } = Astro.props;
+const { title, description, heroImage, tags, featured, draft } = data;
+const href = getPostUrl(id, filePath, Astro.currentLocale);
 ---
 
-<li class="my-6">
-  <a
-    href={getPostUrl(id, filePath, Astro.currentLocale)}
-    class:list={[
-      "text-accent inline-block text-lg font-medium",
-      "decoration-dashed underline-offset-4 hover:underline",
-      "focus-visible:no-underline focus-visible:underline-offset-0",
-    ]}
-  >
-    <Heading transition:name={toTransitionName(id)}>
-      {title}
-    </Heading>
-  </a>
-  <Datetime {...props} />
-  <p>{description}</p>
+<li class="post-card border-border bg-background hover:bg-muted rounded-2xl border">
+  {heroImage && (
+    <Image src={heroImage.src} width={480} alt="" class="post-card-cover" />
+  )}
+  <div class="post-card-content flex flex-col gap-1 px-4 py-4 sm:px-5 sm:py-5">
+    <Datetime {...data} showIcon={false} />
+    <h2 class="text-lg leading-snug font-medium" transition:name={toTransitionName(id)}>
+      <a href={href} class="post-card-link hover:text-accent">
+        {title}
+        <IconArrowRight class="text-muted-foreground size-4 shrink-0" aria-hidden="true" />
+      </a>
+    </h2>
+    {(featured || draft) && (
+      <p class="text-accent text-xs">{draft ? "草稿" : "置顶"}</p>
+    )}
+    <p class="text-muted-foreground text-sm leading-relaxed">{description}</p>
+    {tags.length > 0 && (
+      <ul class="mt-2 flex flex-wrap gap-2" aria-label="文章标签">
+        {tags.map(tag => <Tag tag={slugifyStr(tag)} tagName={tag} size="sm" />)}
+      </ul>
+    )}
+  </div>
 </li>
+
+<style>
+  .post-card {
+    position: relative;
+    isolation: isolate;
+    transition: background-color 180ms, border-color 180ms;
+  }
+
+  .post-card:hover {
+    border-color: color-mix(in srgb, var(--accent) 28%, var(--border));
+  }
+
+  .post-card + .post-card {
+    margin-top: 1rem;
+  }
+
+  .post-card-cover {
+    display: none;
+  }
+
+  .post-card-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+
+  .post-card-link::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+  }
+
+  .post-card-content :global(li a) {
+    position: relative;
+    z-index: 1;
+  }
+
+  @media (min-width: 48rem) {
+    .post-card-cover {
+      display: block;
+      position: absolute;
+      inset: 0 0 0 auto;
+      width: 46%;
+      height: 100%;
+      z-index: -1;
+      border-radius: inherit;
+      object-fit: cover;
+      mask-image: linear-gradient(to right, transparent, black 92%);
+      opacity: .24;
+    }
+  }
+</style>
