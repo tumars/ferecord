@@ -3,7 +3,6 @@ const motionToggle = document.querySelector('.motion-toggle');
 const themeToggle = document.querySelector('.theme-toggle');
 const starButton = document.querySelector('.curiosity-star');
 const notice = document.querySelector('.scene-notice');
-const caption = document.querySelector('.scene-caption-text');
 const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
 
 const chatGptSource = 'chatgpt.com';
@@ -19,17 +18,6 @@ let loading;
 let manuallyPaused = false;
 let theme = 'day';
 let focusedProject = null;
-let messageTimer;
-
-const captions = {
-  tibi: '好奇心，从这一页开始。',
-  huahai: '下一幅画，会遇见什么？',
-  movebits: '听，下一拍就开始。',
-};
-
-function updateCaption() {
-  caption.textContent = captions[focusedProject] ?? '保持好奇，慢慢创造';
-}
 
 function syncMotionControl() {
   const paused = manuallyPaused || motionPreference.matches;
@@ -82,12 +70,10 @@ themeToggle.addEventListener('click', () => {
 document.querySelectorAll('.work-card').forEach(card => {
   const project = card.dataset.project;
   const enter = () => {
-    clearTimeout(messageTimer);
     focusedProject = project;
     scene?.setFocus(project);
-    updateCaption();
   };
-  const leave = () => { focusedProject = null; scene?.setFocus(null); updateCaption(); };
+  const leave = () => { focusedProject = null; scene?.setFocus(null); };
   card.addEventListener('pointerenter', enter);
   card.addEventListener('pointerleave', leave);
   card.addEventListener('focusin', enter);
@@ -96,10 +82,7 @@ document.querySelectorAll('.work-card').forEach(card => {
 
 starButton.addEventListener('click', () => {
   scene?.spark();
-  caption.textContent = '好奇心，亮了一下。';
   notice.textContent = '你点亮了一颗好奇星。';
-  clearTimeout(messageTimer);
-  messageTimer = setTimeout(updateCaption, 2600);
 });
 
 motionPreference.addEventListener('change', syncMotionControl);
@@ -109,6 +92,5 @@ if ('requestIdleCallback' in window) requestIdleCallback(loadScene, { timeout: 1
 else setTimeout(loadScene, 200);
 
 window.addEventListener('pagehide', event => {
-  clearTimeout(messageTimer);
   if (!event.persisted) scene?.dispose();
 });

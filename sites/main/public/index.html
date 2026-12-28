@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#f7f5f1">
-    <meta name="description" content="ferecord 的小小作品宇宙。用 Tibi 读英文，在画海 Artclue 看画，跟 MoveBits 的水獭动一分钟。">
+    <meta name="description" content="ferecord 的小小作品宇宙。用 Tibi 提比读英文，在 Artclue 画海看画，跟 MoveBits 的水獭动一分钟。">
     <meta name="robots" content="noindex, nofollow">
     <meta property="og:title" content="ferecord · 好奇心的小小宇宙">
     <meta property="og:description" content="读一篇文章，遇见一幅画，跟着节拍动一分钟。">
@@ -14,8 +14,9 @@
     <title>ferecord · 好奇心的小小宇宙</title>
     <link rel="icon" href="/assets/favicon.svg?v=fe-refined" type="image/svg+xml">
     <link rel="preload" href="/assets/little-universe.webp" as="image" type="image/webp">
-    <link rel="stylesheet" href="/styles.css?v=fe-refined">
-    <script src="/home.js?v=warm-paper" defer></script>
+    <link rel="preload" href="/assets/noto-sans-sc.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/styles.css?v=nunito-sans">
+    <script src="/home.js?v=compact-works" defer></script>
     <script src="/assets/analytics.js" data-analytics-site="main" defer></script>
   </head>
   <body>
@@ -48,16 +49,11 @@
           <a class="nav-current" href="#works" aria-current="page">作品</a>
           <a href="https://blog.ferecord.com">随笔 <svg aria-hidden="true"><use href="#external"/></svg></a>
         </nav>
-        <span class="header-note">一个人的创造，和一些好奇心 <svg aria-hidden="true"><use href="#spark"/></svg></span>
       </header>
 
       <main id="works">
         <section class="work-universe" aria-labelledby="page-title">
-          <div class="intro">
-            <p class="eyebrow"><span></span> A LITTLE UNIVERSE OF MY OWN <span></span></p>
-            <h1 id="page-title">把好奇心，<br class="mobile-break">做成小世界<span class="title-period">。</span></h1>
-            <p class="intro-copy">读一篇文章，遇见一幅画，<br class="mobile-break">跟着节拍动一分钟。</p>
-          </div>
+          <h1 id="page-title">把好奇心，<br class="mobile-break"><strong>做成小世界。</strong></h1>
 
           <div class="work-stage">
             <div class="orbit" aria-hidden="true"></div>
@@ -65,96 +61,65 @@
               <img class="planet-art" src="/assets/little-universe.webp" width="1200" height="800" alt="" fetchpriority="high">
               <span class="planet-shadow"></span>
             </div>
-            <div class="scene-caption" aria-hidden="true"><svg><use href="#spark"/></svg><span class="scene-caption-text">保持好奇，慢慢创造</span></div>
 
             <article class="work-card tibi-card" data-project="tibi" aria-labelledby="tibi-title">
               <a class="card-link" href="https://tibi.ferecord.com" aria-labelledby="tibi-title tibi-tagline">
-                <div class="card-heading">
-                  <img class="app-icon" src="/assets/tibi-icon.webp" alt="" width="36" height="36">
-                  <div><h2 id="tibi-title">Tibi <span>提比</span></h2><p>英语阅读伴侣</p></div>
+                <img class="app-icon" src="/assets/tibi-icon.webp" alt="" width="64" height="64">
+                <div>
+                  <h2 id="tibi-title"><span lang="en">Tibi</span> 提比</h2>
+                  <p class="card-summary" id="tibi-tagline">读英文，随手查词</p>
                 </div>
-                <p class="card-summary" id="tibi-tagline">读你喜欢的，<br>学你用得上的。</p>
-                <div class="product-visual tibi-visual">
-                  <img src="/assets/tibi-reader.webp" alt="Tibi 阅读界面中的语境查词卡片" width="760" height="475">
-                </div>
-                <div class="card-footer">
-                  <span class="product-meta">macOS · 本地优先</span>
-                  <span class="card-action">认识 Tibi<span class="arrow-circle"><svg aria-hidden="true"><use href="#arrow"/></svg></span></span>
-                </div>
+                <svg class="card-arrow" aria-hidden="true"><use href="#arrow"/></svg>
               </a>
             </article>
 
             <article class="work-card huahai-card" data-project="huahai" aria-labelledby="huahai-title">
               <a class="card-link" href="https://artclue.ferecord.com/" aria-labelledby="huahai-title huahai-tagline">
-                <div class="card-heading">
-                  <img class="app-icon" src="/assets/huahai-icon.webp?v=20261127" alt="" width="36" height="36">
-                  <div><h2 id="huahai-title">画海 <span lang="en">Artclue</span></h2><p>西方艺术漫游</p></div>
+                <img class="app-icon" src="/assets/huahai-icon.webp?v=20261127" alt="" width="64" height="64">
+                <div>
+                  <h2 id="huahai-title"><span lang="en">Artclue</span> 画海</h2>
+                  <p class="card-summary" id="huahai-tagline">跟着名画读艺术史</p>
                 </div>
-                <p class="card-summary" id="huahai-tagline">从一幅画，<br>走进一整个时代。</p>
-                <div class="product-visual huahai-visual">
-                  <img src="/assets/huahai-gallery.webp" alt="画海中漂浮的艺术作品" width="760" height="475">
-                </div>
-                <div class="card-footer">
-                  <span class="product-meta">Web · 艺术探索</span>
-                  <span class="card-action">走进画海<span class="arrow-circle"><svg aria-hidden="true"><use href="#arrow"/></svg></span></span>
-                </div>
+                <svg class="card-arrow" aria-hidden="true"><use href="#arrow"/></svg>
               </a>
             </article>
 
             <article class="work-card movebits-card" data-project="movebits" aria-labelledby="movebits-title">
               <a class="card-link" href="https://movebits.ferecord.com/" aria-labelledby="movebits-title movebits-tagline">
-                <div class="card-heading">
-                  <img class="app-icon" src="/assets/movebits-icon.webp" alt="" width="36" height="36">
-                  <div><h2 id="movebits-title">MoveBits</h2><p>工位节拍练习</p></div>
+                <img class="app-icon" src="/assets/movebits-icon.webp" alt="" width="64" height="64">
+                <div>
+                  <h2 id="movebits-title"><span lang="en">MoveBits</span></h2>
+                  <p class="card-summary" id="movebits-tagline">跟水獭动一分钟</p>
                 </div>
-                <p class="card-summary" id="movebits-tagline">坐久了？<br>跟水獭动一分钟。</p>
-                <div class="product-visual movebits-visual">
-                  <img src="/assets/movebits-coach.webp" alt="戴着橙色发带的水獭在海边挥手" width="768" height="768">
-                </div>
-                <div class="card-footer">
-                  <span class="product-meta">Web · macOS</span>
-                  <span class="card-action">在线试练<span class="arrow-circle"><svg aria-hidden="true"><use href="#arrow"/></svg></span></span>
-                </div>
+                <svg class="card-arrow" aria-hidden="true"><use href="#arrow"/></svg>
               </a>
             </article>
           </div>
         </section>
-
-        <aside class="maker-note" aria-label="创作手记">
-          <span class="note-label"><svg aria-hidden="true"><use href="#spark"/></svg> 一点创作手记</span>
-          <p>从自己的需要出发，做一些也许你也会喜欢的东西。</p>
-          <a href="https://blog.ferecord.com">去随笔里坐坐 <svg aria-hidden="true"><use href="#external"/></svg></a>
-        </aside>
       </main>
 
       <button class="curiosity-star" type="button" aria-label="点亮好奇星" hidden></button>
       <span class="sr-only scene-notice" role="status" aria-live="polite"></span>
       <footer class="site-footer">
-        <div class="footer-contact">
-          <span class="contact-heading">来打个招呼 <svg aria-hidden="true"><use href="#spark"/></svg></span>
-          <address class="contact-links" aria-label="联系我">
-            <a href="https://x.com/Tumars" target="_blank" rel="noopener noreferrer" aria-label="X：@Tumars（新窗口打开）">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 4 11 16h3L8 4H5Zm14 0L5 20"/></svg>
-              <span>X <span class="contact-detail">@Tumars</span></span>
-            </a>
-            <a href="mailto:menghui9898@hotmail.com" aria-label="邮箱：menghui9898@hotmail.com">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>
-              <span>menghui9898@hotmail.com</span>
-            </a>
-            <a href="https://github.com/tumars" target="_blank" rel="noopener noreferrer" aria-label="GitHub：tumars（新窗口打开）">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="5" r="2.2"/><circle cx="17" cy="6" r="2.2"/><circle cx="6" cy="19" r="2.2"/><path d="M6 7.2v9.6M17 8.2V10c0 3-3 4-7 4H6"/></svg>
-              <span>GitHub <span class="contact-detail">/ tumars</span></span>
-            </a>
-          </address>
-        </div>
+        <p>© 2026 FErecord</p>
+        <address class="contact-links" aria-label="联系我">
+          <a href="https://x.com/Tumars" target="_blank" rel="noopener noreferrer" aria-label="X：@Tumars（新窗口打开）">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 4 11 16h3L8 4H5Zm14 0L5 20"/></svg>
+            <span>@Tumars</span>
+          </a>
+          <a href="https://github.com/tumars" target="_blank" rel="noopener noreferrer" aria-label="GitHub：tumars（新窗口打开）">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="5" r="2.2"/><circle cx="17" cy="6" r="2.2"/><circle cx="6" cy="19" r="2.2"/><path d="M6 7.2v9.6M17 8.2V10c0 3-3 4-7 4H6"/></svg>
+            <span>GitHub</span>
+          </a>
+          <a href="mailto:menghui9898@hotmail.com" aria-label="邮箱：menghui9898@hotmail.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>
+            <span>menghui9898@hotmail.com</span>
+          </a>
+        </address>
         <!-- 真实 ICP 备案号待提供后填写，并链接至 https://beian.miit.gov.cn/；此前保留 noindex。 -->
-        <div class="footer-bottom">
-          <p>© <span>2026</span> ferecord <span class="footer-divider">/</span> Made with curiosity.</p>
-          <div class="scene-controls">
-            <button class="theme-toggle" type="button" aria-pressed="false" aria-label="切换为深色模式" hidden><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M15.5 12.8A6.7 6.7 0 0 1 7.2 4.5a6.8 6.8 0 1 0 8.3 8.3Z" fill="none" stroke="currentColor" stroke-width="1.2"/></svg><span class="theme-label">深色模式</span></button>
-            <button class="motion-toggle" type="button" aria-pressed="false" hidden><span class="motion-indicator" aria-hidden="true"></span><span class="motion-label">暂停漂浮</span></button>
-          </div>
-          <span class="footer-note">小小作品，持续生长 <svg aria-hidden="true"><use href="#spark"/></svg></span>
+        <div class="scene-controls">
+          <button class="theme-toggle" type="button" aria-pressed="false" aria-label="切换为深色模式" hidden><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M15.5 12.8A6.7 6.7 0 0 1 7.2 4.5a6.8 6.8 0 1 0 8.3 8.3Z" fill="none" stroke="currentColor" stroke-width="1.2"/></svg><span class="theme-label">深色模式</span></button>
+          <button class="motion-toggle" type="button" aria-pressed="false" hidden><span class="motion-indicator" aria-hidden="true"></span><span class="motion-label">暂停漂浮</span></button>
         </div>
       </footer>
     </div>
