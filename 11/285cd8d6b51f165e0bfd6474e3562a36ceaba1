@@ -1,0 +1,19 @@
+docs/design.md
+  s_6537fe0c3ab268::t_d19e728e1a1e23 5,52,54,58,60,62-69
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "11285cd8d6b51f165e0bfd6474e3562a36ceaba1",
+  "prompts": {},
+  "sessions": {
+    "s_6537fe0c3ab268": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bb99-0fa5-7660-adde-6bb51425de4f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "tumars <9925509+tumars@users.noreply.github.com>"
+    }
+  }
+}
