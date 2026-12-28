@@ -1,8 +1,10 @@
-// Keep predefined AI search attribution across Artclue static pages and atlas links.
+// Keep predefined source attribution across Artclue static pages and atlas links.
 (() => {
   const ALLOWED_PREFIXES = ['/guides/', '/de/', '/ja/', '/zh/', '/periods/', '/readings/', '/museums/', '/artists/', '/works/', '/videos/'];
   const HOST_TO_UTM = new Map([
     ['chatgpt.com', 'chatgpt.com'],
+    ['x', 'x'], ['x.com', 'x'], ['t.co', 'x'],
+    ['youtube', 'youtube'], ['www.youtube.com', 'youtube'], ['youtube.com', 'youtube'], ['youtu.be', 'youtube'],
     ['chat.openai.com', 'chatgpt.com'],
     ['perplexity.ai', 'perplexity.ai'],
     ['www.perplexity.ai', 'perplexity.ai'],
