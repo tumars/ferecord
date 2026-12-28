@@ -1,7 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
-  <rect width="48" height="48" rx="12" fill="#f5f5ee"/>
-  <g transform="translate(4 4)" fill="none">
-    <path d="m14 9-10 11 10 11m8-22h13M22 20h10M22 31h4" stroke="#34494e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="35" cy="31" r="2.5" fill="#b5945e"/>
+  <title>FErecord</title>
+  <style>
+    :root { color: #384c77; }
+    @media (prefers-color-scheme: dark) { :root { color: #bac9f3; } }
+  </style>
+  <g fill="currentColor">
+    <path d="M9 4h14a1 1 0 0 1 1 1v4.5a1 1 0 0 1-1 1H12a1.5 1.5 0 0 0-1.5 1.5v8.75H20a1 1 0 0 1 1 1v4.5a1 1 0 0 1-1 1h-9.5V43a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V9a5 5 0 0 1 5-5z"/>
+    <path d="M29 4h10a5 5 0 0 1 5 5v30a5 5 0 0 1-5 5H25a1 1 0 0 1-1-1v-4.5a1 1 0 0 1 1-1h11a1.5 1.5 0 0 0 1.5-1.5v-8.75H31a1 1 0 0 1-1-1v-4.5a1 1 0 0 1 1-1h6.5V12a1.5 1.5 0 0 0-1.5-1.5h-7a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1z"/>
   </g>
 </svg>

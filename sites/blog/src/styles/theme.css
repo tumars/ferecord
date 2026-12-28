@@ -11,33 +11,29 @@
   --font-app: "Noto Sans SC Variable", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
 }
 
-/* ferecord 奶油白昼 */
+/* ferecord 暖白与墨蓝 */
 :root,
 [data-theme="light"] {
   color-scheme: light;
-  --background: #f8f7f1;
-  --background-glow: #e6eeed;
-  --surface: #fffffb;
-  --foreground: #34494e;
-  --accent: #42686b;
-  --accent-foreground: #fffffb;
-  --muted: #edf1e9;
-  --muted-foreground: #526763;
-  --border: #d7ded5;
-  --gold: #b5945e;
+  --background: #f7f5f1;
+  --surface: #fffdf9;
+  --foreground: #23201d;
+  --accent: #384c77;
+  --accent-foreground: #fffdf9;
+  --muted: #eee8e1;
+  --muted-foreground: #645b54;
+  --border: #ddd5ce;
 }
 
-/* ferecord 星海蓝调 */
+/* ferecord 深色模式 */
 [data-theme="dark"] {
   color-scheme: dark;
-  --background: #142337;
-  --background-glow: #233c54;
-  --surface: #192b42;
-  --foreground: #ede8d8;
-  --accent: #b0d5d0;
-  --accent-foreground: #142337;
-  --muted: #22384b;
-  --muted-foreground: #b7c8c8;
-  --border: #3b5364;
-  --gold: #e4c88a;
+  --background: #1f1b18;
+  --surface: #2a2420;
+  --foreground: #f3eae1;
+  --accent: #bac9f3;
+  --accent-foreground: #1f1b18;
+  --muted: #38302a;
+  --muted-foreground: #c8b9ac;
+  --border: #54463d;
 }

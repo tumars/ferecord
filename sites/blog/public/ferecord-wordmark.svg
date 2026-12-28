@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 251 53">
+  <title>FErecord</title>
+  <style>
+    :root { color: #23201d; --prefix: #384c77; }
+    @media (prefers-color-scheme: dark) {
+      :root { color: #f3eae1; --prefix: #bac9f3; }
+    }
+  </style>
+  <defs>
+    <path id="fer-cut-e" d="M29 34H8v4l4 4h11l5-5v8l-4 4H9L0 40V27l9-9h13l7 7zm-21-6h13v-1l-3-3h-6z"/>
+    <path id="fer-cut-r" d="M0 18h8v5l5-5h12v7H15l-7 7v17H0z"/>
+  </defs>
+  <path fill="var(--prefix)" d="M2 12l6-6h22v7H12l-3 3v8h16v7H9v18H2zM33 12l6-6h22v7H43l-3 3v8h17v7H40v8l3 3h18v7H39l-6-6z"/>
+  <g fill="currentColor" fill-rule="evenodd">
+    <use href="#fer-cut-r" x="64"/>
+    <use href="#fer-cut-e" x="88"/>
+    <path transform="translate(123)" d="M29 22l-5 5-3-3h-9l-4 4v10l4 4h9l3-3 5 5-5 5H9L0 40V27l9-9h16z"/>
+    <path transform="translate(155)" d="M9 18h14l9 9v13l-9 9H9l-9-9V27zm3 7-4 4v9l4 4h8l4-4v-9l-4-4z"/>
+    <use href="#fer-cut-r" x="193"/>
+    <path transform="translate(218)" d="M24 5h8v44h-8v-4l-4 4H9l-9-9V27l9-9h11l4 4zm0 25-5-5h-7l-4 4v9l4 4h7l5-5z"/>
+  </g>
+</svg>

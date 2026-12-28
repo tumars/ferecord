@@ -10,7 +10,7 @@
 python3 -m http.server 4173 --bind 127.0.0.1 --directory sites/main/public
 ```
 
-打开 <http://127.0.0.1:4173/>。默认白昼，页脚可切换蓝调和暂停漂浮。
+打开 <http://127.0.0.1:4173/>。默认浅色模式，页脚可切换到深色模式，也可以暂停漂浮。
 
 ## 修改背景
 
@@ -24,7 +24,7 @@ npm run check
 
 - `src/universe-scene.js`：真实 3D 道具、星轨、鼠标视差、场景联动、渲染生命周期。
 - `public/home.js`：懒加载背景、主题、统一暂停、作品卡交互与星星反馈。
-- `public/styles.css`：静态首页、白昼/蓝调、响应式布局、低动态样式。
+- `public/styles.css`：静态首页、明暗配色、响应式布局、低动态样式。
 - `public/assets/universe-scene.js`：esbuild 打包的浏览器模块，修改源文件后一起更新。
 
 依赖由锁文件固定：Three.js 0.187.0、esbuild 0.28.2。无需 React、Vite 或运行时 CDN。Makers 仍只发布已有静态产物，不要求在服务器上安装 Blender。

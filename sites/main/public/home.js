@@ -72,8 +72,10 @@ themeToggle.addEventListener('click', () => {
   theme = theme === 'day' ? 'dusk' : 'day';
   root.dataset.theme = theme;
   themeToggle.setAttribute('aria-pressed', String(theme === 'dusk'));
-  themeToggle.setAttribute('aria-label', theme === 'dusk' ? '切换为奶油白昼' : '切换为星海蓝调');
-  themeToggle.querySelector('.theme-label').textContent = theme === 'dusk' ? '奶油白昼' : '星海蓝调';
+  const themeLabel = theme === 'dusk' ? '浅色模式' : '深色模式';
+  themeToggle.setAttribute('aria-label', '切换为' + themeLabel);
+  themeToggle.querySelector('.theme-label').textContent = themeLabel;
+  document.querySelector('meta[name="theme-color"]').content = theme === 'dusk' ? '#1f1b18' : '#f7f5f1';
   scene?.setTheme(theme);
 });
 
