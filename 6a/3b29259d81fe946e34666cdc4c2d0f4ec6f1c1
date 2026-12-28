@@ -1,0 +1,100 @@
+sites/main/public/home.js
+  s_5502782f20a7aa::t_a60aadc4d6b13c 75-78
+sites/main/public/index.html
+  s_5502782f20a7aa::t_a60aadc4d6b13c 6,18,154
+  s_5502782f20a7aa::t_0bb7cff3300200 45
+  s_5502782f20a7aa::t_2775e05b2ed670 43
+  s_5502782f20a7aa::t_daed457bd92e27 17
+  s_5502782f20a7aa::t_7672842ae590e9 44
+sites/blog/src/styles/theme.css
+  s_5502782f20a7aa::t_fd38fdf3c49ab0 14,21,34
+  s_5502782f20a7aa::t_a60aadc4d6b13c 18-20,22-25,28,31-33,35-38
+sites/main/README.md
+  s_5502782f20a7aa::t_a60aadc4d6b13c 13,27
+docs/design.md
+  s_5502782f20a7aa::t_1bac814749f106 121
+  s_5502782f20a7aa::t_7a251f7c64402e 54-56
+  s_5502782f20a7aa::t_4ae77b89ef5783 8
+  s_5502782f20a7aa::t_1aa9a1182da42f 89
+  s_5502782f20a7aa::t_011e4885c5251a 6
+  s_5502782f20a7aa::t_b0e467e209498a 65
+  s_5502782f20a7aa::t_0bb7cff3300200 9
+  s_5502782f20a7aa::t_97982dd8ce7222 7
+  s_5502782f20a7aa::t_1c46c6592f5a33 5
+sites/blog/src/pages/search.astro
+  s_5502782f20a7aa::t_a60aadc4d6b13c 165
+sites/main/public/assets/favicon.svg
+  s_5502782f20a7aa::t_011e4885c5251a 3,6
+  s_5502782f20a7aa::t_97982dd8ce7222 2
+  s_5502782f20a7aa::t_fd38fdf3c49ab0 4-5
+  s_5502782f20a7aa::t_0bb7cff3300200 7
+  s_5502782f20a7aa::t_85446f88f26ace 8-9
+sites/blog/public/favicon.svg
+  s_5502782f20a7aa::t_fd38fdf3c49ab0 4-5
+  s_5502782f20a7aa::t_97982dd8ce7222 1-2
+  s_5502782f20a7aa::t_011e4885c5251a 3,6,11
+  s_5502782f20a7aa::t_0bb7cff3300200 7,10
+  s_5502782f20a7aa::t_5762c4e5323d7e 8-9
+sites/blog/public/ferecord-wordmark.svg
+  s_5502782f20a7aa::t_2775e05b2ed670 2,5,7,13,15
+  s_5502782f20a7aa::t_fd38fdf3c49ab0 4,6
+  s_5502782f20a7aa::t_4ae77b89ef5783 1,10-11,14,16-20
+  s_5502782f20a7aa::t_82970cac36e4cf 3,8-9,12,21-22
+sites/blog/src/components/Header.astro
+  s_5502782f20a7aa::t_011e4885c5251a 10,14,50
+  s_5502782f20a7aa::t_2775e05b2ed670 55
+  s_5502782f20a7aa::t_364f14a0ad7931 18
+  s_5502782f20a7aa::t_fd38fdf3c49ab0 59
+  s_5502782f20a7aa::t_0bb7cff3300200 54
+  s_5502782f20a7aa::t_b191c425159d18 57-58
+sites/blog/src/styles/global.css
+  s_5502782f20a7aa::t_1bac814749f106 34
+sites/main/public/styles.css
+  s_5502782f20a7aa::t_011e4885c5251a 39-41,44,48
+  s_5502782f20a7aa::t_fd38fdf3c49ab0 9,61,88,157,211,227
+  s_5502782f20a7aa::t_b0e467e209498a 23,27-36
+  s_5502782f20a7aa::t_97982dd8ce7222 43
+  s_5502782f20a7aa::t_0bb7cff3300200 42,45
+  s_5502782f20a7aa::t_7cf69f0a2ae46c 4-5,7-8,10-12,22,25,50-51,53-56,59-60,62,68-70,72-74,76,80,84-87,89,96-98,100,102,107,111-116,119,121-122,124,126-128,130,132-135,145,148,151-156,158-161,189,231
+  s_5502782f20a7aa::t_6028b873e21491 46-47
+sites/main/public/assets/ferecord-wordmark.svg
+  s_5502782f20a7aa::t_4ae77b89ef5783 1,10-11,14,16-20
+  s_5502782f20a7aa::t_fd38fdf3c49ab0 4,6
+  s_5502782f20a7aa::t_2775e05b2ed670 2,5,7,13,15
+  s_5502782f20a7aa::t_82970cac36e4cf 3,8-9,12,21-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "6a3b29259d81fe946e34666cdc4c2d0f4ec6f1c1",
+  "prompts": {},
+  "sessions": {
+    "s_5502782f20a7aa": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a235ad-5baf-7973-b222-dc16f54ed07c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "tumars <9925509+tumars@users.noreply.github.com>"
+    }
+  },
+  "trace_turns": {
+    "t_011e4885c5251a": 10,
+    "t_0bb7cff3300200": 19,
+    "t_1aa9a1182da42f": 8,
+    "t_1bac814749f106": 9,
+    "t_2775e05b2ed670": 14,
+    "t_364f14a0ad7931": 10,
+    "t_4ae77b89ef5783": 12,
+    "t_726fa2c66de0ae": 17,
+    "t_7a251f7c64402e": 16,
+    "t_7cf69f0a2ae46c": 8,
+    "t_82970cac36e4cf": 11,
+    "t_97982dd8ce7222": 15,
+    "t_a5154ab8e368a0": 18,
+    "t_a60aadc4d6b13c": 8,
+    "t_b0e467e209498a": 8,
+    "t_cde929eea14a74": 13,
+    "t_fd38fdf3c49ab0": 16
+  }
+}
