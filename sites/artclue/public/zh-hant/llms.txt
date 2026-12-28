@@ -1,0 +1,57 @@
+# 畫海 · 西洋藝術史年表
+
+> 從名畫認識西洋藝術史，按畫家與年代找作品，查詢美術館館藏。
+
+## [西洋藝術史年表](https://artclue.ferecord.com/zh-hant/periods/)
+
+[蒙娜麗莎](https://artclue.ferecord.com/zh-hant/works/mona-lisa/) — 達文西約在 1503 年開始畫這幅肖像，當時正值明代。試著比較人物的輪廓和遠方的山景，哪一處最先消失在薄霧裡？ [巴黎盧浮宮](https://collections.louvre.fr/ark:/53355/cl010062370)
+
+[夜巡](https://artclue.ferecord.com/zh-hant/works/night-watch/) — 1642 年，距明朝結束還有兩年。林布蘭讓隊長向前跨步，原本該排成一列的團體肖像有了行進的方向。 [阿姆斯特丹國立博物館](https://www.rijksmuseum.nl/en/collection/object/The-Night-Watch-Militia-Company-of-District-II-under-the-Command-of-Captain-Frans-Banninck-Cocq--3137deb45cd7765f9a76084a16c99544)
+
+[星月夜](https://artclue.ferecord.com/zh-hant/works/starry-night/) — 1889 年，清朝光緒年間。把視線從村莊移到天空，短促的筆觸如何連成一股旋轉的力量？ [紐約現代藝術博物館](https://www.moma.org/collection/works/79802)
+
+### [西洋藝術史從哪裡開始學？](https://artclue.ferecord.com/zh-hant/periods/#faq)
+
+先選一幅認得的畫，在年表找出它的年代。再選同時期另一位畫家，比較兩人如何畫光。
+
+### [如何查詢館藏？](https://artclue.ferecord.com/zh-hant/periods/#faq)
+
+在作品圖錄中查看收藏地。作品可能外借或輪替，出發前請查閱館方公告。
+
+## [西洋名畫與雕塑圖錄](https://artclue.ferecord.com/zh-hant/works/)
+
+- [史前藝術 · 約西元前30000 – 前2000](https://artclue.ferecord.com/zh-hant/works/#prehistory) — 文字和城邦還沒出現時，人們已經舉著火把鑽進幽暗洞穴，在冰冷岩壁上畫下奔跑的野牛與手印。那些圖像不像屋裡的擺設，更像是祈願、儀式和部族代代相傳的記憶。
+
+- [古埃及 · 約西元前3100 – 前30](https://artclue.ferecord.com/zh-hant/works/#egypt) — 古埃及人畫下一個人，多半不是為了留念，而是為了幫靈魂在來世認出自己。壁畫常把側臉、正眼、正肩和側腳拼在同一個身體上，法老畫得比隨從高出一大截，這套講究沿用了近三千年。
+
+- [古希臘 · 約西元前3000 – 前31](https://artclue.ferecord.com/zh-hant/works/#greece) — 希臘人相信人體裡藏著像數學一樣勻稱的比例。從端直站立的青年石像，到一腿承重、微微扭腰的運動員，冰冷的大理石在他們手裡慢慢學會了呼吸。
+
+- [古羅馬 · 約西元前509 – 西元476](https://artclue.ferecord.com/zh-hant/works/#rome) — 希臘人愛造完美的神，羅馬人更愛刻真實的老人和裝得下幾萬人的大建築。皺紋和禿頂照實雕刻，拱券與混凝土撐起了橫跨地中海的帝國門面。
+
+- [早期基督教與拜占庭 · 約4 – 15世紀](https://artclue.ferecord.com/zh-hant/works/#byzantine) — 畫得像不像真人不再要緊，要緊的是讓人一抬頭就相信天國就在眼前。滿牆流淌的金色馬賽克、修長失重的聖人、直直望過來的眼睛，都在把人帶出塵世。
+
+- [羅馬式與哥特式 · 約11 – 15世紀](https://artclue.ferecord.com/zh-hant/works/#gothic) — 中世紀的大教堂一座比一座往高處建。羅馬式靠厚牆圓拱守住沉靜，哥特式用尖拱和牆外的飛扶壁分走屋頂重量，把厚重石牆換成了整片彩色玻璃。
+
+- [文藝復興早期 · 約14 – 15世紀](https://artclue.ferecord.com/zh-hant/works/#early-ren) — 人重新走回畫面中央，線性透視讓一面實心磚牆看起來像一扇可以邁進去的窗戶。
+
+- [盛期文藝復興三傑 · 約1490 – 1580](https://artclue.ferecord.com/zh-hant/works/#high-ren) — 十五世紀末到十六世紀初的二三十年間，從美第奇與米蘭宮廷到羅馬教廷的宏大委託，把達·芬奇、米開朗基羅與拉斐爾接連推上巔峰。他們將古典比例、解剖與空間推到極致的均衡，隨後而來的動盪則催生了更具張力的矯飾主義。
+
+- [威尼斯畫派 · 約15 – 16世紀](https://artclue.ferecord.com/zh-hant/works/#venice) — 佛羅倫薩講究先打嚴謹的素描底稿，威尼斯偏愛直接用飽滿的油彩、絲絨光澤與落日金光，把畫畫得暖洋洋、看得人心頭柔軟。
+
+- [北方文藝復興 · 約15 – 16世紀](https://artclue.ferecord.com/zh-hant/works/#north-ren) — 義大利人迷戀古希臘雕像和宏大構圖，阿爾卑斯山以北的畫家像戴著放大鏡看世界。一根睫毛、銅吊燈上的微光、桌上的日常器物，都藏著細密手藝與時代暗語。
+
+- [巴洛克 · 約1600 – 1750](https://artclue.ferecord.com/zh-hant/works/#baroque) — 濃黑陰影裡劈下一束強光，人物在動作最緊繃的那一秒定格。巴洛克不要你站得遠遠欣賞，它要一把拉你入戲，讓你心頭一震。
+
+- [洛可可 · 約1720 – 1780](https://artclue.ferecord.com/zh-hant/works/#rococo) — 粉彩、水藍、貝殼般的捲曲線條，加上花園裡藏不住笑意的遊園與調情。英雄與聖徒暫時退場，畫布成了法國貴族的私人客廳。
+
+- [新古典主義 · 約1760 – 1830](https://artclue.ferecord.com/zh-hant/works/#neoclassic) — 收起甜膩和調情，回到古希臘羅馬的冷峻與莊重。輪廓清楚得像大理石浮雕，畫英雄的誓言與犧牲，替大革命和帝國大聲說話。
+
+- [浪漫主義 · 約1800 – 1850](https://artclue.ferecord.com/zh-hant/works/#romantic) — 冰冷的尺子量不出風暴、孤獨與恐懼。海難、起義、孤立山巔的背影和滾燙的色彩湧進畫布，浪漫主義相信唯有強烈的情感才能觸碰真實。
+
+- [現實主義 · 約1840 – 1880](https://artclue.ferecord.com/zh-hant/works/#realism) — 不畫仙女，不畫凱撒，也不給農夫套上田園濾鏡。庫爾貝和米勒把敲碎石的苦工與鄉間葬禮畫得跟帝王加冕一樣巨大，逼著傲慢的巴黎沙龍直視人間日常。
+
+- [印象派 · 約1867 – 1886](https://artclue.ferecord.com/zh-hant/works/#impression) — 陽光照在河面和屋簷上，過十分鐘顏色就不一樣了。這群不滿官方沙龍種種框架的畫家決定自立門戶辦展，把短促筆觸、帶色陰影、火車站白煙和週末舞會一併收進畫框。
+
+- [後印象派 · 約1886 – 1905](https://artclue.ferecord.com/zh-hant/works/#post-impression) — 「後印象派」不是一個畫派，而是事後硬湊在一起的四位孤勇者。塞尚拆解蘋果和山巒的骨架，梵高用顫動筆觸燃燒悲喜，高更奔向色塊與夢境，修拉則像光學家一樣把畫面點成細密色粒。
+
+- [現代藝術 · 約1905 – 1960s](https://artclue.ferecord.com/zh-hant/works/#modern) — 一百年裡，舊規矩接連被拆了個乾淨。綠鼻子塗上美人臉，吉他拆成多個側面同時攤平，純色線條甩開現實物體，最後連一件陶瓷小便池都被簽上假名送進了展廳。

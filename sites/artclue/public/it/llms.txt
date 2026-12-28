@@ -1,0 +1,57 @@
+# Artclue · Linea del tempo della storia dell’arte
+
+> Con Artclue puoi cercare un’opera, risalire all’artista e al periodo e scoprire in quale museo è conservata.
+
+## [Linea del tempo della storia dell’arte](https://artclue.ferecord.com/it/periods/)
+
+[La Gioconda](https://artclue.ferecord.com/it/works/mona-lisa/) — Intorno al 1503 Leonardo inizia il ritratto mentre Michelangelo lavora al David. Osserva come la torsione del busto basta a suggerire un movimento. [Museo del Louvre, Parigi](https://collections.louvre.fr/ark:/53355/cl010062370)
+
+[La ronda di notte](https://artclue.ferecord.com/it/works/night-watch/) — Nel 1642 Rembrandt trasforma il ritratto di una compagnia di Amsterdam in una scena in movimento. Segui la mano del capitano e la sua ombra sull’abito del luogotenente. [Rijksmuseum, Amsterdam](https://www.rijksmuseum.nl/en/collection/object/The-Night-Watch-Militia-Company-of-District-II-under-the-Command-of-Captain-Frans-Banninck-Cocq--3137deb45cd7765f9a76084a16c99544)
+
+[La notte stellata](https://artclue.ferecord.com/it/works/starry-night/) — Nel 1889 Van Gogh dipinge il cielo di Saint-Rémy. Le pennellate girano intorno alle stelle, mentre le case del paese sembrano immobili. [Museum of Modern Art, New York](https://www.moma.org/collection/works/79802)
+
+### [Da dove iniziare a studiare la storia dell’arte?](https://artclue.ferecord.com/it/periods/#faq)
+
+Scegli un dipinto familiare e cerca la sua epoca. Confrontalo con un’opera successiva e osserva come cambia il modo di rappresentare il movimento.
+
+### [Come preparare una visita al museo?](https://artclue.ferecord.com/it/periods/#faq)
+
+Il catalogo indica la collezione che conserva l’opera. Prima della visita verifica sul sito del museo se è esposta.
+
+## [Dipinti e sculture per epoca](https://artclue.ferecord.com/it/works/)
+
+- [Arte preistorica · Circa 30.000–2.000 a.C.](https://artclue.ferecord.com/it/works/#prehistory) — Molto prima della scrittura e delle città, gli uomini si addentravano con le torce nel buio delle caverne per tracciare sulla fredda roccia bisonti in corsa e impronte di mani. Non erano ornamenti domestici, bensì invocazioni, riti e memoria tramandata di generazione in generazione.
+
+- [Antico Egitto · Circa 3100–30 a.C.](https://artclue.ferecord.com/it/works/#egypt) — Quando gli antichi Egizi raffiguravano una persona, non lo facevano di norma per ricordo, ma affinché l'anima potesse riconoscere sé stessa nell'aldilà. Sulla parete, volto di profilo, occhio frontale, spalle aperte e piedi di fianco si ricompongono sullo stesso corpo, mentre il faraone sovrasta di gran lunga i seguaci: un codice rispettato per quasi tremila anni.
+
+- [Antica Grecia · Circa 3000–31 a.C.](https://artclue.ferecord.com/it/works/#greece) — I Greci credevano che nel corpo umano fosse celata un'armonia di rapporti simile a quella matematica. Dai giovani stanti e composti dell'età arcaica all'atleta che poggia su una gamba e accenna una torsione del busto, il marmo imparò lentamente a respirare.
+
+- [Antica Roma · Circa 509 a.C.–476 d.C.](https://artclue.ferecord.com/it/works/#rome) — I Greci scolpivano dèi perfetti; i Romani preferivano volti anziani scavati dal vero ed edifici capaci di accogliere decine di migliaia di spettatori. Rughe e calvizie restavano senza sconti nel marmo, mentre archi e calcestruzzo reggevano la facciata monumentale di un impero esteso su tutto il Mediterraneo.
+
+- [Cristianesimo delle origini e Bisanzio · Circa IV–XV secolo](https://artclue.ferecord.com/it/works/#byzantine) — Non importa più che una figura somigli a un corpo terreno; importa che basti alzare lo sguardo per sentire il Regno dei Cieli presente. Pareti colanti d'oro musivo, santi affusolati e privi di peso, occhi sbarrati e frontali conducono fuori dal mondo sensibile.
+
+- [Romanico e gotico · Circa XI–XV secolo](https://artclue.ferecord.com/it/works/#gothic) — Le cattedrali medievali si slanciano sempre più in alto. Il Romanico custodisce il raccoglimento con mura possenti e archi a tutto sesto; il Gotico devia il peso delle volte con archi a sesto acuto e archi rampanti esterni, sostituendo la massa lapidea con pareti di vetro colorato.
+
+- [Primo Rinascimento · Circa XIV–XV secolo](https://artclue.ferecord.com/it/works/#early-ren) — L'uomo torna al centro della composizione, e la prospettiva lineare trasforma una solida parete in una finestra attraverso cui sembra possibile varcare la soglia.
+
+- [I tre grandi maestri del Rinascimento maturo · Circa 1490–1580](https://artclue.ferecord.com/it/works/#high-ren) — Nei due o tre decenni a cavallo tra la fine del Quattrocento e i primi del Cinquecento, dalle corti dei Medici e di Milano alle grandi imprese papali di Roma, Leonardo, Michelangelo e Raffaello giungono al culmine della loro stagione. Portano proporzione classica, anatomia ed equilibrio spaziale a una pienezza irripetibile, prima che le crisi del secolo aprano la strada alla tensione del Manierismo.
+
+- [Scuola veneziana · Circa XV–XVI secolo](https://artclue.ferecord.com/it/works/#venice) — Firenze fonda l'opera su un disegno rigoroso; Venezia preferisce affondare subito il pennello in impasti generosi, lucentezze di velluto e bagliori di tramonto, accendendo tele calde che parlano direttamente ai sensi.
+
+- [Rinascimento del Nord · Circa XV–XVI secolo](https://artclue.ferecord.com/it/works/#north-ren) — Mentre l'Italia si innamora della statuaria antica e delle grandi architetture compositive, a nord delle Alpi i pittori guardano il mondo come attraverso una lente. Un singolo ciglio, il riflesso su un lampadario d'ottone, gli oggetti sparsi su una tavola celano insieme maestria minuziosa e messaggi nascosti.
+
+- [Barocco · Circa 1600–1750](https://artclue.ferecord.com/it/works/#baroque) — Una lama di luce taglia l'oscurità fitta e ferma le figure al culmine della tensione. Il Barocco non ti lascia a distanza di sicurezza: ti trascina dentro la scena e ti colpisce al petto.
+
+- [Rococò · Circa 1720–1780](https://artclue.ferecord.com/it/works/#rococo) — Pastelli cipria, celesti acquosi, riccioli di conchiglia e sospiri malcelati fra le fronde di un giardino. Eroi e martiri restano dietro le quinte: la tela diventa il salotto intimo della nobiltà francese.
+
+- [Neoclassicismo · Circa 1760–1830](https://artclue.ferecord.com/it/works/#neoclassic) — Via le leziosità e i capricci galanti: si torna alla severità composta dell'antichità greco-romana. Contorni nitidi come rilievi in marmo, giuramenti eroici e sacrifici civili danno voce alla Rivoluzione e poi all'Impero.
+
+- [Romanticismo · Circa 1800–1850](https://artclue.ferecord.com/it/works/#romantic) — Nessun compasso può misurare la tempesta, la solitudine o il terrore. Naufragi, barricate, figure solitarie di spalle sulla vetta e colori incandescenti invadono la tela: per il Romanticismo solo la forza del sentire tocca il vero.
+
+- [Realismo · Circa 1840–1880](https://artclue.ferecord.com/it/works/#realism) — Niente ninfe, niente Cesari, nessuna patina idilliaca sui campi. Courbet e Millet danno agli spaccapietre e a un funerale di paese la scala monumentale delle incoronazioni imperiali, costringendo l'altezzoso Salon di Parigi a guardare in faccia la vita quotidiana.
+
+- [Impressionismo · Circa 1867–1886](https://artclue.ferecord.com/it/works/#impression) — Sull'acqua e sui tetti il sole cambia tinta nel giro di dieci minuti. Stanchi dei vincoli del Salon ufficiale, questi pittori espongono in proprio e portano in cornice tocchi rapidi, ombre colorate, sbuffi di vapore in stazione e balli domenicali.
+
+- [Postimpressionismo · Circa 1886–1905](https://artclue.ferecord.com/it/works/#post-impression) — Il «Postimpressionismo» non fu un movimento unitario, bensì il raggruppamento a posteriori di quattro solitari ostinati. Cézanne scarnifica l'ossatura delle mele e delle montagne, Van Gogh arde di gioia e tormento in pennellate vibranti, Gauguin insegue campiture piatte e visioni, Seurat scompone l'immagine in minutissimi punti di colore come un ottico.
+
+- [Arte moderna · Circa 1905–anni Sessanta](https://artclue.ferecord.com/it/works/#modern) — Nel giro di un secolo ogni vecchia regola salta. Una striscia verde taglia il volto di una donna, una chitarra si spezza in più vedute simultanee sulla stessa tela, linee e campiture pure congedano gli oggetti reali, finché persino un orinatoio in porcellana, firmato con uno pseudonimo, fa il suo ingresso in galleria.

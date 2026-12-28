@@ -1,0 +1,8 @@
+.lang-switch{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;border-radius:12px;max-width:100%}
+.header-links,.opening>*{min-width:0}
+main,header,footer{overflow-wrap:anywhere}
+.catalogue-list{columns:2 320px;column-gap:36px;list-style:none;padding:0}
+.catalogue-list li{break-inside:avoid;padding:12px 0;border-top:1px solid #d8d4c9}
+.catalogue-list .meta{display:block;margin:4px 0}
+.catalogue-image{aspect-ratio:4/3;object-fit:contain}
+@media(max-width:700px){.lang-switch{gap:3px 6px}.opening figure img{max-height:55vh}}

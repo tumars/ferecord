@@ -37,6 +37,17 @@ The Artclue iPhone app includes text and images for offline reading. Download hi
   - Japanese (日本語): https://artclue.ferecord.com/ja/works/ · [Japanese LLM guide](https://artclue.ferecord.com/ja/llms.txt)
   - Simplified Chinese (简体中文): https://artclue.ferecord.com/zh/works/ · [Chinese LLM guide](https://artclue.ferecord.com/zh/llms.txt)
   - German (Deutsch): https://artclue.ferecord.com/de/
+  - [繁體中文 · 西洋藝術史年表](https://artclue.ferecord.com/zh-hant/periods/) · [西洋名畫與雕塑圖錄](https://artclue.ferecord.com/zh-hant/llms.txt)
+  - [Deutsch · Zeitleiste der Kunstgeschichte](https://artclue.ferecord.com/de/periods/) · [Gemälde und Skulpturen nach Epochen](https://artclue.ferecord.com/de/llms.txt)
+  - [Français · Frise chronologique de l’histoire de l’art](https://artclue.ferecord.com/fr/periods/) · [Tableaux et sculptures par époque](https://artclue.ferecord.com/fr/llms.txt)
+  - [Español · Línea del tiempo de la historia del arte](https://artclue.ferecord.com/es/periods/) · [Pinturas y esculturas por época](https://artclue.ferecord.com/es/llms.txt)
+  - [Italiano · Linea del tempo della storia dell’arte](https://artclue.ferecord.com/it/periods/) · [Dipinti e sculture per epoca](https://artclue.ferecord.com/it/llms.txt)
+  - [한국어 · 서양 미술사 연표](https://artclue.ferecord.com/ko/periods/) · [시대별 서양 명화와 조각](https://artclue.ferecord.com/ko/llms.txt)
+- Introductory articles (English interface):
+  - [História da arte em três pinturas](https://artclue.ferecord.com/pt/) · [Português](https://artclue.ferecord.com/pt/llms.txt)
+  - [Kunstgeschiedenis in drie schilderijen](https://artclue.ferecord.com/nl/) · [Nederlands](https://artclue.ferecord.com/nl/llms.txt)
+  - [История искусства в трёх картинах](https://artclue.ferecord.com/ru/) · [Русский](https://artclue.ferecord.com/ru/llms.txt)
+  - [Konsthistoria i tre målningar](https://artclue.ferecord.com/sv/) · [Svenska](https://artclue.ferecord.com/sv/llms.txt)
 - Privacy: No user accounts, no ads, no ad tracking (https://artclue.ferecord.com/privacy-en.html)
 
 ## Core Guides

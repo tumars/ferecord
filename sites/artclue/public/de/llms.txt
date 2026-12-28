@@ -1,0 +1,57 @@
+# Artclue · Zeitleiste der Kunstgeschichte
+
+> Mit Artclue kannst du Werke nach Künstler und Epoche finden und vor dem Museumsbesuch nachsehen, zu welcher Sammlung sie gehören.
+
+## [Zeitleiste der Kunstgeschichte](https://artclue.ferecord.com/de/periods/)
+
+[Mona Lisa](https://artclue.ferecord.com/de/works/mona-lisa/) — Um 1503 beginnt Leonardo das Porträt. Auch Albrecht Dürer ist damals als Maler tätig. Wo genau geht der Schatten am Mund der Mona Lisa in die Haut über? [Musée du Louvre, Paris](https://collections.louvre.fr/ark:/53355/cl010062370)
+
+[Die Nachtwache](https://artclue.ferecord.com/de/works/night-watch/) — 1642 malt Rembrandt die Amsterdamer Bürgerwehr. Das Licht auf dem gelben Rock des Leutnants verrät, wohin sich die Gruppe bewegt. [Rijksmuseum, Amsterdam](https://www.rijksmuseum.nl/en/collection/object/The-Night-Watch-Militia-Company-of-District-II-under-the-Command-of-Captain-Frans-Banninck-Cocq--3137deb45cd7765f9a76084a16c99544)
+
+[Sternennacht](https://artclue.ferecord.com/de/works/starry-night/) — 1889 malt Van Gogh den Himmel über der Provence. Verfolge die Striche um die Sterne und vergleiche sie mit den geraden Linien der Häuser. [Museum of Modern Art, New York](https://www.moma.org/collection/works/79802)
+
+### [Wie lerne ich die Kunstepochen kennen?](https://artclue.ferecord.com/de/periods/#faq)
+
+Beginne mit einem vertrauten Bild. Suche seine Epoche auf der Zeitleiste und vergleiche es mit einem Bild aus der nächsten Epoche. Was hat sich am Licht verändert?
+
+### [Welche Werke kann ich im Museum sehen?](https://artclue.ferecord.com/de/periods/#faq)
+
+Im Verzeichnis steht, zu welcher Sammlung ein Werk gehört. Ob es gerade ausgestellt ist, erfährst du beim Museum.
+
+## [Gemälde und Skulpturen nach Epochen](https://artclue.ferecord.com/de/works/)
+
+- [Prähistorische Kunst · Etwa 30.000–2.000 v. Chr.](https://artclue.ferecord.com/de/works/#prehistory) — Bevor es Schrift oder Städte gab, stiegen Menschen mit Fackeln in dunkle Höhlen hinab und malten jagende Bisons und Handabdrücke auf kalten Fels. Diese Bilder schmückten keine Wohnräume – sie waren Anrufung, Ritual und über Generationen weitergegebenes Stammesgedächtnis.
+
+- [Das Alte Ägypten · Etwa 3.100–30 v. Chr.](https://artclue.ferecord.com/de/works/#egypt) — Wenn die alten Ägypter einen Menschen malten, wollten sie kein flüchtiges Abbild, sondern ein Erkennungszeichen für die Seele im Jenseits. Profilkopf, Frontalauge, breite Schultern und seitliche Füße fügen sich zu einem einzigen Körper; der Pharao überragt sein Gefolge um ein Vielfaches – ein Gesetz, das fast dreitausend Jahre hielt.
+
+- [Das Alte Griechenland · Etwa 3.000–31 v. Chr.](https://artclue.ferecord.com/de/works/#greece) — Die Griechen glaubten, im menschlichen Körper schlummerten mathematisch reine Proportionen. Von steif aufgerichteten Jünglingsstatuen bis zum Athleten, der sein Gewicht auf ein Bein verlagert und leicht die Hüfte dreht, lernte der kühle Marmor unter ihren Händen zu atmen.
+
+- [Das Alte Rom · Etwa 509 v. Chr.–476 n. Chr.](https://artclue.ferecord.com/de/works/#rome) — Die Griechen bildeten makellose Götter, die Römer meißelten lieber echte Greise und Bauten für Zehntausende. Falten und Glatzen blieben ungeschönt, während Bögen und Beton die Schauseite eines Weltreichs rund ums Mittelmeer trugen.
+
+- [Frühes Christentum und Byzanz · Etwa 4.–15. Jahrhundert](https://artclue.ferecord.com/de/works/#byzantine) — Lebensnah zu malen zählte nicht mehr; entscheidend war, dass der Blick nach oben den Himmel sofort für greifbar hielt. Fließendes Goldmosaik an allen Wänden, schlanke, schwerelose Heilige und Augen, die geradewegs herüberschauen, rücken den Betrachter aus der irdischen Welt.
+
+- [Romanik und Gotik · Etwa 11.–15. Jahrhundert](https://artclue.ferecord.com/de/works/#gothic) — Die Kathedralen des Mittelalters wuchsen immer kühner gen Himmel. Die Romanik ruhte in schweren Mauern und Rundbögen; die Gotik verteilte die Dachlast über Spitzbögen und äußere Strebebögen – und ersetzte den Stein durch leuchtendes Buntglas.
+
+- [Frührenaissance · Etwa 14.–15. Jahrhundert](https://artclue.ferecord.com/de/works/#early-ren) — Der Mensch kehrt in die Mitte des Bildes zurück – und die Zentralperspektive verwandelt eine massive Ziegelwand in ein Fenster, durch das man meint hindurchgehen zu können.
+
+- [Die drei Meister der Hochrenaissance · Etwa 1490–1580](https://artclue.ferecord.com/de/works/#high-ren) — In knapp drei Jahrzehnten um 1500 trieben große Aufträge – von den Medici und dem Mailänder Hof bis zum Papst in Rom – Leonardo da Vinci, Michelangelo und Raffael nacheinander auf den Gipfel. Klassische Proportion, Anatomie und Raum fanden zur höchsten Balance; in den Wirren danach schlug diese Vollkommenheit in die gespannte Kunst des Manierismus um.
+
+- [Venezianische Schule · Etwa 15.–16. Jahrhundert](https://artclue.ferecord.com/de/works/#venice) — Florenz schwörte auf die strenge Vorzeichnung, Venedig griff lieber gleich zu satter Ölfarbe, samtigem Glanz und spätem Goldlicht – und malte Bilder von bezwingender Wärme.
+
+- [Nordische Renaissance · Etwa 15.–16. Jahrhundert](https://artclue.ferecord.com/de/works/#north-ren) — Während Italien sich für antike Statuen und große Bühnenräume begeisterte, blickten die Maler nördlich der Alpen wie durch eine Lupe auf die Welt. Jede Wimper, jeder Lichtfunken auf einem Messingleuchter und jedes Alltagsding auf dem Tisch barg höchste Handwerkskunst und versteckten Sinn.
+
+- [Barock · Etwa 1600–1750](https://artclue.ferecord.com/de/works/#baroque) — Aus pechschwarzem Schatten bricht ein scharfer Lichtstrahl, eine Bewegung erstarrt im angespanntesten Augenblick. Der Barock will keine kühle Distanz – er zieht dich mitten ins Geschehen.
+
+- [Rokoko · Etwa 1720–1780](https://artclue.ferecord.com/de/works/#rococo) — Pastelltöne, Wasserblau, muschelförmige Schnörkel – und in den Gärten ein Flirt, der sein Kichern kaum verbirgt. Helden und Heilige machen Pause; die Leinwand wird zum privaten Salon des französischen Adels.
+
+- [Neoklassizismus · Etwa 1760–1830](https://artclue.ferecord.com/de/works/#neoclassic) — Schluss mit Zuckerguss und Geplänkel – zurück zur kühlen Würde Griechenlands und Roms. Konturen so scharf wie antike Reliefs, Schwüre und Opfer heroischer Bürger: eine Kunst, die der Revolution und dem Kaiserreich laut ihre Stimme leiht.
+
+- [Romantik · Etwa 1800–1850](https://artclue.ferecord.com/de/works/#romantic) — Kein kaltes Lineal vermisst Sturm, Einsamkeit und Grauen. Schiffbrüche, Barrikaden, eine einsame Rückenfigur hoch über den Wolken und glühende Farben drängen auf die Leinwand – die Romantik vertraut allein dem unbändigen Gefühl als Zugang zur Wahrheit.
+
+- [Realismus · Etwa 1840–1880](https://artclue.ferecord.com/de/works/#realism) — Keine Nymphen, kein Cäsar, kein idyllischer Weichzeichner für Bauern. Courbet und Millet malen Steinklopfer und ein Dorfbegräbnis so riesig wie eine Kaiserkrönung – und zwingen den hochmütigen Pariser Salon, dem Alltag ins Gesicht zu sehen.
+
+- [Impressionismus · Etwa 1867–1886](https://artclue.ferecord.com/de/works/#impression) — Sonnenlicht auf Fluss und Dächern verändert schon nach zehn Minuten jede Farbe. Eine Gruppe Maler, der das Reglement des Salons zu eng wurde, gründete ihre eigene Ausstellung – und holte rasche Pinselstriche, farbige Schatten, Dampfwolken am Bahnhof und Sonntagsbälle ins Bild.
+
+- [Postimpressionismus · Etwa 1886–1905](https://artclue.ferecord.com/de/works/#post-impression) — „Postimpressionismus“ war keine geschlossene Bewegung, sondern ein nachträgliches Etikett für vier Einzelgänger. Cézanne zerlegte Äpfel und Berge in feste Bauformen, van Gogh entlud Freude und Qual in zuckenden Pinselzügen, Gauguin floh in flache Farbflächen und Traumwelten, und Seurat setzte seine Bilder Punkt für Punkt wie ein Optiker zusammen.
+
+- [Moderne Kunst · Etwa 1905 bis in die 1960er Jahre](https://artclue.ferecord.com/de/works/#modern) — In hundert Jahren fiel eine Gewissheit nach der anderen. Ein grüner Streifen zog sich über ein schönes Gesicht, Gitarren klappten gleichzeitig mehrere Ansichten auf die Fläche, reine Linien und Farben kündigten der Wirklichkeit – und am Ende stellte jemand ein signiertes Porzellan-Urinal unter falschem Namen in die Ausstellung.

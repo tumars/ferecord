@@ -1,0 +1,57 @@
+# Artclue · Frise chronologique de l’histoire de l’art
+
+> Artclue permet de retrouver une œuvre, son auteur et le musée qui la conserve, puis de la situer dans l’histoire de l’art occidental.
+
+## [Frise chronologique de l’histoire de l’art](https://artclue.ferecord.com/fr/periods/)
+
+[La Joconde](https://artclue.ferecord.com/fr/works/mona-lisa/) — Vers 1503, Léonard commence ce portrait aujourd’hui au Louvre. Regardez les coins de la bouche. Où finit le sourire et où commence l’ombre ? [Musée du Louvre, Paris](https://collections.louvre.fr/ark:/53355/cl010062370)
+
+[La Ronde de nuit](https://artclue.ferecord.com/fr/works/night-watch/) — En 1642, Rembrandt peint une compagnie de miliciens à Amsterdam. La lumière fait surgir deux hommes au premier plan avant que le regard ne découvre la foule. [Rijksmuseum, Amsterdam](https://www.rijksmuseum.nl/en/collection/object/The-Night-Watch-Militia-Company-of-District-II-under-the-Command-of-Captain-Frans-Banninck-Cocq--3137deb45cd7765f9a76084a16c99544)
+
+[La Nuit étoilée](https://artclue.ferecord.com/fr/works/starry-night/) — En 1889, à Saint-Rémy-de-Provence, Van Gogh peint un ciel traversé de courbes. Comparez ce mouvement aux lignes des toits du village. [Museum of Modern Art, New York](https://www.moma.org/collection/works/79802)
+
+### [Comment débuter en histoire de l’art ?](https://artclue.ferecord.com/fr/periods/#faq)
+
+Choisissez un tableau connu. Repérez sa date sur la frise, puis comparez le traitement de la lumière avec celui d’un autre peintre de la même époque.
+
+### [Comment préparer une visite au musée ?](https://artclue.ferecord.com/fr/periods/#faq)
+
+Le catalogue indique où les œuvres sont conservées. Vérifiez sur le site du musée lesquelles sont exposées le jour de votre visite.
+
+## [Tableaux et sculptures par époque](https://artclue.ferecord.com/fr/works/)
+
+- [Art préhistorique · Vers 30 000 – 2 000 av. J.-C.](https://artclue.ferecord.com/fr/works/#prehistory) — Bien avant l’écriture et les cités, des hommes s’enfonçaient à la lueur des torches dans des grottes obscures pour peindre sur la roche froide des bisons en fuite et l’empreinte de leurs mains. Loin d’un simple décor, ces images tenaient de l’invocation, du rite et de la mémoire du clan transmise d’âge en âge.
+
+- [Égypte ancienne · Vers 3 100 – 30 av. J.-C.](https://artclue.ferecord.com/fr/works/#egypt) — Représenter une personne en Égypte ancienne ne visait pas le souvenir, mais devait permettre à son âme de se reconnaître dans l’au-delà. Visage de profil, œil et épaules de face, pieds de profil sur un même corps, pharaon surplombant ses serviteurs : ces conventions durèrent près de trois millénaires.
+
+- [Grèce antique · Vers 3 000 – 31 av. J.-C.](https://artclue.ferecord.com/fr/works/#greece) — Les Grecs voyaient dans le corps humain une harmonie aussi juste que les mathématiques. Du jeune homme figé droit comme un fût à l’athlète en appui sur une hanche, le marbre froid a peu à peu appris à respirer entre leurs mains.
+
+- [Rome antique · Vers 509 av. J.-C. – 476 apr. J.-C.](https://artclue.ferecord.com/fr/works/#rome) — Là où la Grèce sculptait des dieux parfaits, Rome préfère le visage ridé d’un ancien et les monuments capables d’accueillir des dizaines de milliers de spectateurs. Calvitie et traits creusés sont rendus sans fard, tandis que l’arc et le béton assoient le prestige impérial tout autour de la Méditerranée.
+
+- [Christianisme primitif et art byzantin · Du IVe au XVe siècle environ](https://artclue.ferecord.com/fr/works/#byzantine) — La ressemblance charnelle importe moins que la certitude, au premier regard levé, d’avoir le ciel sous les yeux. Ruissellement de mosaïques d’or, saints élancés et impondérables, regards frontaux : tout arrache l’âme au monde terrestre.
+
+- [Art roman et gothique · Du XIe au XVe siècle environ](https://artclue.ferecord.com/fr/works/#gothic) — Au Moyen Âge, les cathédrales grimpent toujours plus haut. L’art roman s’ancre dans le calme de ses murs épais et voûtes en plein cintre ; le gothique déporte la poussée des voûtes vers l’arc brisé et les arcs-boutants extérieurs, troquant la pierre massive contre d’immenses verrières colorées.
+
+- [Première Renaissance · Du XIVe au XVe siècle environ](https://artclue.ferecord.com/fr/works/#early-ren) — L’être humain reprend place au cœur de l’image, tandis que la perspective linéaire ouvre dans un mur de brique plein l’illusion d’une fenêtre que l’on pourrait franchir.
+
+- [Les trois maîtres de la Haute Renaissance · Vers 1490 – 1580](https://artclue.ferecord.com/fr/works/#high-ren) — Entre la fin du XVe siècle et le début du XVIe, en deux ou trois décennies à peine, les grands chantiers des Médicis, de Milan puis de la papauté romaine portent au sommet Léonard de Vinci, Michel-Ange et Raphaël. Ils portent proportions classiques, anatomie et espace à un équilibre suprême, avant que les troubles du siècle n’engendrent les tensions du maniérisme.
+
+- [École vénitienne · Du XVe au XVIe siècle environ](https://artclue.ferecord.com/fr/works/#venice) — Florence pose d’abord l’armature stricte du dessin ; Venise lui préfère la pâte généreuse de l’huile, l’éclat des velours et l’or du couchant, pour une peinture voluptueuse qui réchauffe le regard.
+
+- [Renaissance du Nord · Du XVe au XVIe siècle environ](https://artclue.ferecord.com/fr/works/#north-ren) — Quand l’Italie se passionne pour la statuaire antique et les vastes compositions, le Nord observe le monde comme à la loupe : un cil, un reflet sur un lustre de laiton ou les objets d’une table recèlent un savoir-faire minutieux autant que les signes secrets d’une époque.
+
+- [Baroque · Vers 1600 – 1750](https://artclue.ferecord.com/fr/works/#baroque) — Une lame de lumière fend des ténèbres épaisses ; les corps se figent à la seconde de tension extrême. Le baroque refuse la distance polie : il vous happe dans le drame et vous saisit au cœur.
+
+- [Rococo · Vers 1720 – 1780](https://artclue.ferecord.com/fr/works/#rococo) — Tons pastel, bleu céladon, courbes en coquille, badinages et sourires furtifs sous les frondaisons : héros et saints prennent congé, laissant la toile aux salons privés de l’aristocratie française.
+
+- [Néoclassicisme · Vers 1760 – 1830](https://artclue.ferecord.com/fr/works/#neoclassic) — Fini les mièvreries galantes : place à la sévérité noble de l’Antiquité gréco-romaine. Des contours nets comme des bas-reliefs de marbre célèbrent serments héroïques et sacrifices, prêtant leur voix à la Révolution puis à l’Empire.
+
+- [Romantisme · Vers 1800 – 1850](https://artclue.ferecord.com/fr/works/#romantic) — Aucun compas ne saurait mesurer la tempête, la solitude ou l’effroi. Naufrages, barricades, silhouettes solitaires face aux cimes et couleurs incandescentes envahissent la toile : pour les romantiques, seule l’émotion brute touche à la vérité.
+
+- [Réalisme · Vers 1840 – 1880](https://artclue.ferecord.com/fr/works/#realism) — Ni nymphes, ni Césars, ni paysans idéalisés. Courbet et Millet offrent aux casseurs de pierres et aux enterrements villageois le format monumental des sacres impériaux, contraignant l’orgueilleux Salon parisien à regarder la vie ordinaire en face.
+
+- [Impressionnisme · Vers 1867 – 1886](https://artclue.ferecord.com/fr/works/#impression) — Sur l’eau et les toits, la couleur change en dix minutes. Lassés des oukases du Salon officiel, ces peintres exposent en marge et capturent par touches brèves ombres colorées, panaches des gares et bals du dimanche.
+
+- [Postimpressionnisme · Vers 1886 – 1905](https://artclue.ferecord.com/fr/works/#post-impression) — Le « postimpressionnisme » n’est pas une école unie, mais le regroupement tardif de quatre solitaires : Cézanne met à nu la charpente des pommes et des montagnes ; Van Gogh consume joies et tourments en touches vibrantes ; Gauguin gagne les aplats et le songe ; Seurat décompose la vision en points lumineux à la manière d’un opticien.
+
+- [Art moderne · Vers 1905 – années 1960](https://artclue.ferecord.com/fr/works/#modern) — En un siècle, tous les vieux canons volent en éclats : un trait vert barre un visage, une guitare se déploie sous tous ses angles à la fois, couleurs pures et lignes s’affranchissent du réel, jusqu’au jour où un urinoir en faïence signé d’un pseudonyme entre en galerie.

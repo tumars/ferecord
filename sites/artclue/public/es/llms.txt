@@ -1,0 +1,57 @@
+# Artclue · Línea del tiempo de la historia del arte
+
+> Con Artclue puedes buscar obras por artista y época, consultar a qué museo pertenecen y preparar una visita.
+
+## [Línea del tiempo de la historia del arte](https://artclue.ferecord.com/es/periods/)
+
+[La Gioconda](https://artclue.ferecord.com/es/works/mona-lisa/) — Hacia 1503, Leonardo empieza este retrato. La mujer gira el cuerpo hacia un lado, pero mira de frente. ¿Desde qué posición parece mirarte? [Museo del Louvre, París](https://collections.louvre.fr/ark:/53355/cl010062370)
+
+[La ronda de noche](https://artclue.ferecord.com/es/works/night-watch/) — En 1642, Rembrandt pinta una compañía de milicianos en marcha. Catorce años después, Velázquez pinta Las meninas. Compara el lugar del espectador en las dos escenas. [Rijksmuseum, Ámsterdam](https://www.rijksmuseum.nl/en/collection/object/The-Night-Watch-Militia-Company-of-District-II-under-the-Command-of-Captain-Frans-Banninck-Cocq--3137deb45cd7765f9a76084a16c99544)
+
+[La noche estrellada](https://artclue.ferecord.com/es/works/starry-night/) — En 1889, Van Gogh pinta este cielo en el sur de Francia. El campanario del pueblo y el ciprés conducen la mirada desde las casas hasta las estrellas. [Museo de Arte Moderno, Nueva York](https://www.moma.org/collection/works/79802)
+
+### [¿Cómo empezar a estudiar historia del arte?](https://artclue.ferecord.com/es/periods/#faq)
+
+Busca una pintura conocida en la línea del tiempo y compárala con otra del mismo período. Fíjate en cómo se distribuyen las figuras y hacia dónde miran.
+
+### [¿Dónde se puede ver una obra?](https://artclue.ferecord.com/es/periods/#faq)
+
+El catálogo indica la colección a la que pertenece. Antes de ir, consulta en la web del museo si la obra está expuesta.
+
+## [Pinturas y esculturas por época](https://artclue.ferecord.com/es/works/)
+
+- [Arte prehistórico · Hacia 30.000–2.000 a. C.](https://artclue.ferecord.com/es/works/#prehistory) — Cuando aún no existían la escritura ni las ciudades, hubo quien se adentró con antorchas en cuevas sombrías para pintar bisontes a la carrera y huellas de manos en la roca helada. Más que adornos domésticos, aquellas imágenes parecen plegarias, ritos y memoria compartida de la tribu.
+
+- [Antiguo Egipto · Hacia 3100–30 a. C.](https://artclue.ferecord.com/es/works/#egypt) — Cuando un egipcio antiguo retrataba a una persona, casi nunca buscaba un recuerdo sentimental, sino ayudar al alma a reconocerse en el más allá. Las pinturas combinaban rostro de perfil, ojo y hombros de frente y pies de lado en un mismo cuerpo, y el faraón superaba con creces en estatura a su séquito: una norma mantenida durante casi tres mil años.
+
+- [Antigua Grecia · Hacia 3000–31 a. C.](https://artclue.ferecord.com/es/works/#greece) — Los griegos creían que el cuerpo humano encerraba proporciones tan armónicas como las matemáticas. De los jóvenes rígidos de piedra a los atletas que apoyan el peso en una pierna y giran levemente la cintura, el mármol frío aprendió poco a poco a respirar.
+
+- [Antigua Roma · Hacia 509 a. C.–476 d. C.](https://artclue.ferecord.com/es/works/#rome) — Si los griegos esculpían dioses perfectos, los romanos preferían retratar ancianos reales y erigir edificios capaces de albergar a decenas de miles de personas. Arrugas y calvicies quedaban tal cual en la piedra, mientras arcos y hormigón sostenían la fachada de un imperio mediterráneo.
+
+- [Cristianismo primitivo y Bizancio · Hacia los siglos IV–XV](https://artclue.ferecord.com/es/works/#byzantine) — Parecerse a un cuerpo de carne y hueso dejó de importar; lo decisivo era que, al alzar la vista, el fiel sintiera el cielo allí mismo. Muros bañados de mosaico dorado, santos alargados e ingrávidos y ojos clavados al frente sacaban al creyente del mundo terrenal.
+
+- [Románico y gótico · Hacia los siglos XI–XV](https://artclue.ferecord.com/es/works/#gothic) — Las catedrales medievales fueron trepando cada vez más alto. El románico resguardó el recogimiento tras muros recios y arcos de medio punto; el gótico desvió el peso de la bóveda con arcos apuntados y arbotantes exteriores, y trocó la piedra maciza por paños enteros de vidrio de color.
+
+- [Primer Renacimiento · Hacia los siglos XIV–XV](https://artclue.ferecord.com/es/works/#early-ren) — La figura humana vuelve al centro de la escena y la perspectiva lineal convierte un muro sólido en una ventana a la que parece poderse entrar.
+
+- [Los tres maestros del Alto Renacimiento · Hacia 1490–1580](https://artclue.ferecord.com/es/works/#high-ren) — En apenas dos o tres décadas entre finales del siglo XV y comienzos del XVI, los encargos de los Médici, la corte de Milán y sobre todo el papado romano llevaron a la cima a Leonardo, Miguel Ángel y Rafael. Juntos llevaron la proporción clásica, la anatomía y el espacio a un equilibrio supremo, hasta que la crisis posterior abrió paso a un manierismo más tenso.
+
+- [Escuela veneciana · Hacia los siglos XV–XVI](https://artclue.ferecord.com/es/works/#venice) — Frente al dibujo previo y riguroso de Florencia, Venecia prefirió construir directamente con óleo denso, brillos de terciopelo y luz de atardecer, logrando cuadros cálidos que envuelven al ojo sin dureza.
+
+- [Renacimiento nórdico · Hacia los siglos XV–XVI](https://artclue.ferecord.com/es/works/#north-ren) — Mientras Italia admiraba las estatuas antiguas y las grandes composiciones, al norte de los Alpes pintaban como con lupa: una pestaña, el destello en una lámpara de latón o los enseres de una mesa guardaban a la vez un oficio prodigioso y mensajes cifrados de su tiempo.
+
+- [Barroco · Hacia 1600–1750](https://artclue.ferecord.com/es/works/#baroque) — Un haz de luz violenta rasga la sombra espesa y congela a los personajes en el instante más tenso de la acción. El barroco no admite que mires desde lejos: te atrapa y te mete dentro del drama.
+
+- [Rococó · Hacia 1720–1780](https://artclue.ferecord.com/es/works/#rococo) — Tonos pastel, azul agua, curvas nacaradas de concha y fiestas galantes en jardines donde asoma la picardía. Santos y héroes ceden el sitio y el lienzo se vuelve salón íntimo de la aristocracia francesa.
+
+- [Neoclasicismo · Hacia 1760–1830](https://artclue.ferecord.com/es/works/#neoclassic) — Se acabó la coquetería empolvada: regreso a la severidad y el aplomo de Grecia y Roma. Contornos nítidos como relieves en mármol para proclamar juramentos, sacrificios heroicos y el pulso de la Revolución y el Imperio.
+
+- [Romanticismo · Hacia 1800–1850](https://artclue.ferecord.com/es/works/#romantic) — Ninguna escuadra mide la tormenta, la soledad ni el espanto. Naufragios, barricadas, figuras de espalda ante cumbres solitarias y colores incandescentes irrumpieron en el lienzo: el romanticismo creía que solo la emoción extrema rozaba la verdad.
+
+- [Realismo · Hacia 1840–1880](https://artclue.ferecord.com/es/works/#realism) — Ni ninfas, ni césares, ni campesinos endulzados por la pastoral. Courbet y Millet dieron a unos picapedreros y a un entierro rural el formato monumental de una coronación imperial, obligando al altivo Salón de París a mirar la vida común.
+
+- [Impresionismo · Hacia 1867–1886](https://artclue.ferecord.com/es/works/#impression) — La luz sobre el río y los tejados cambia de color en diez minutos. Hartos del corsé del Salón oficial, estos pintores montaron su propia exposición y metieron en el cuadro pinceladas sueltas, sombras teñidas, humo de estaciones y bailes de domingo.
+
+- [Posimpresionismo · Hacia 1886–1905](https://artclue.ferecord.com/es/works/#post-impression) — El «posimpresionismo» no fue un grupo unido, sino cuatro solitarios agrupados a posteriori: Cézanne buscó la armazón de manzanas y montañas, Van Gogh incendió penas y alegrías con pinceladas vibrantes, Gauguin marchó hacia planos puros y ensueños, y Seurat descompuso la vista en motas de color como un óptico.
+
+- [Arte moderno · Hacia 1905–década de 1960](https://artclue.ferecord.com/es/works/#modern) — En un siglo las viejas reglas saltaron por los aires: una nariz verde cruzó un rostro bello, una guitarra se desplegó en varios planos a la vez, la línea y el color puro se soltaron del objeto y hasta un urinario de porcelana entró en una sala firmado con seudónimo.
