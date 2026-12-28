@@ -7,6 +7,38 @@
 
 ---
 
+> Artclue (画海) is a guide to Western art history for independent learners and museum visitors. Find paintings by artist, period or collection and compare their dates with world history.
+
+## [Western art history timeline](https://artclue.ferecord.com/periods/)
+
+- [Mona Lisa](https://artclue.ferecord.com/works/mona-lisa/) — Leonardo began this portrait around 1503, during the Ming dynasty in China and the Muromachi period in Japan. [Louvre, Paris](https://collections.louvre.fr/ark:/53355/cl010062370)
+- [The Night Watch](https://artclue.ferecord.com/works/night-watch/) — In 1642, as Rembrandt painted a civic guard company in Amsterdam, Japan was in the Edo period and China was near the end of the Ming dynasty. [Rijksmuseum, Amsterdam](https://www.rijksmuseum.nl/en/collection/object/The-Night-Watch-Militia-Company-of-District-II-under-the-Command-of-Captain-Frans-Banninck-Cocq--3137deb45cd7765f9a76084a16c99544)
+- [The Starry Night](https://artclue.ferecord.com/works/starry-night/) — Van Gogh painted the night sky in 1889, during the Meiji era in Japan and the late Qing dynasty in China. [Museum of Modern Art, New York](https://www.moma.org/collection/works/79802)
+
+## [Using the art history timeline](https://artclue.ferecord.com/periods/#faq)
+
+### Where should I start learning Western art history?
+
+Choose a painting you know. Read about its artist, open the period it belongs to, then compare it with a work from the next period. Look for one change in the way the artists use light or arrange people.
+
+### How can I compare paintings with world history?
+
+Open the interactive timeline and use Historical context to add China, Japan, France, Britain or the United States. Move to the year of the painting to see the two histories side by side.
+
+### Why do art periods overlap?
+
+Artists in different places changed how they painted at different times. The dates here are approximate. A painter could keep working in an older style while others tried something new.
+
+### Can I look up a painting before visiting a museum?
+
+Choose the museum in the collection directory, then open a work for its artist, date and commentary. Check the museum’s own website for current displays.
+
+### What can I read offline?
+
+The Artclue iPhone app includes text and images for offline reading. Download high-resolution images before you leave. The interactive website requires a connection.
+
+---
+
 ## 18 Western Art History Periods
 
 ### Prehistoric Art (About 30,000 BC – 2000 BC)

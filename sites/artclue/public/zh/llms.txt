@@ -1,6 +1,34 @@
 # 画海 Artclue（中文·西方艺术史图谱）
 
-> 画海（Artclue）是一款面向大众与艺术爱好者的免费交互式西方艺术史图谱（网页版免费开放 234 件名画，iOS 离线版收录 428 件），涵盖 18 个艺术时期、17 幅互动视觉原理图、双比例中西对照年表、67 位画家生命线与关系图、12 篇对比导读及全球 158 座博物馆地图。无需注册账号，无广告追踪。
+> 画海（Artclue）是给自学者和看展观众的西方艺术史图谱。按画家和时代找名画，对照中国历史读年表，也能在出发前查美术馆馆藏。
+
+## [西方艺术史年表](https://artclue.ferecord.com/zh/periods/)
+
+- [蒙娜丽莎](https://artclue.ferecord.com/zh/works/mona-lisa/) — 约 1503 年，达·芬奇开始画这幅肖像。那时中国正值明代。 [巴黎卢浮宫](https://collections.louvre.fr/ark:/53355/cl010062370)
+- [夜巡](https://artclue.ferecord.com/zh/works/night-watch/) — 1642 年，伦勃朗画下阿姆斯特丹的一支市民卫队。这一年距明朝覆亡还有两年。 [阿姆斯特丹国立博物馆](https://www.rijksmuseum.nl/en/collection/object/The-Night-Watch-Militia-Company-of-District-II-under-the-Command-of-Captain-Frans-Banninck-Cocq--3137deb45cd7765f9a76084a16c99544)
+- [星月夜](https://artclue.ferecord.com/zh/works/starry-night/) — 1889 年，梵高在法国南部画下这片夜空。在中国，那是清朝光绪十五年。 [纽约现代艺术博物馆](https://www.moma.org/collection/works/79802)
+
+## [怎么用年表学西方艺术史](https://artclue.ferecord.com/zh/periods/#faq)
+
+### 自学西方艺术史，从哪里开始？
+
+先选一幅熟悉的画，找到画家和作品所属的时期。再选下一个时期的一幅画，比一比人物怎么站、光从哪里来。带着差别回去读两个时期的介绍，会更容易记住。
+
+### 怎么把西方艺术史和中国历史放在一起看？
+
+打开互动年表，在“对照历史”里选中国，把时间移到作品的创作年份，就能看到对应的朝代。也可以选择日本、法国、英国或美国。
+
+### 为什么不同艺术时期的年份会重叠？
+
+同一种画法传到各地有先有后。有人在尝试新画法时，另一些画家仍在沿用旧传统。这里的起止年份用来帮助定位，并非统一的分界线。
+
+### 去美术馆之前，怎么查想看的画？
+
+从美术馆目录选一家馆，打开作品就能查看画家、创作年代、馆藏和解说。馆藏作品可能外借或轮换，出发前请到馆方网站确认。
+
+### 哪些内容可以离线看？
+
+画海 iPhone 版随附的图片和文字可以离线阅读。想看高清原图，请提前联网下载。
 
 - 官方网站（简体中文）: https://artclue.ferecord.com/?lang=zh-Hans
 - 中国大陆 App Store: https://apps.apple.com/cn/app/id6832430652
