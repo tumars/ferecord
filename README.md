@@ -2,7 +2,7 @@
 
 产品介绍网站仓库：一个 Git 仓库管理多个站点，每个站点使用独立的 EdgeOne Makers 项目和域名。
 
-当前包含主站作品墙、博客和 Tibi、Artclue 产品站。主站用 3D 童话插画和悬浮卡片介绍 Tibi 提比和画海 Artclue。 [主站](https://www.ferecord.com/) · [博客](https://blog.ferecord.com/) · [Tibi](https://tibi.ferecord.com/)
+当前包含主站作品墙、博客和 Tibi、Artclue 产品站。主站用纸黏土星球、分层星空和交互式作品列表介绍 Tibi 提比、Artclue 画海和 MoveBits。 [主站](https://www.ferecord.com/) · [博客](https://blog.ferecord.com/) · [Tibi](https://tibi.ferecord.com/)
 
 [Artclue（画海，亦称 Huahai）](https://artclue.ferecord.com/) 是一部交互式西方艺术史图谱，按作品、人物、时代和馆藏地点组织内容，提供英文自学和看展导读。网站源码独立维护，发布目录为 `sites/artclue/public/`。 [官网导读](https://artclue.ferecord.com/guides/) · [部署说明](docs/deployment.md#artclue-官网)
 
@@ -33,7 +33,7 @@ docs/
 
 ## 本地预览
 
-主站采用原生 HTML/CSS/JavaScript，动态环境由 Three.js 与 Blender GLB 素材组成。仓库保留可直接发布的打包产物，普通预览不需要安装依赖。首页使用站点根路径加载独立资源，请通过本地 HTTP 服务预览。
+主站采用原生 HTML/CSS/JavaScript，动态环境由 Three.js 叠加在纸雕星空与原版星球插画上。仓库保留可直接发布的打包产物，普通预览不需要安装依赖。首页使用站点根路径加载独立资源，请通过本地 HTTP 服务预览。
 
 在仓库根目录运行（需要 Python 3）：
 
@@ -43,7 +43,7 @@ python3 -m http.server 4173 --bind 127.0.0.1 --directory sites/main/public
 
 打开 `http://127.0.0.1:4173`。预览产品示例时，将目录改为 `sites/product-example/public`；并行预览请使用不同端口。
 
-修改主站动态场景源码后，在 `sites/main/` 中运行 `npm ci && npm run build:scene && npm run check`，并提交更新后的 `public/assets/universe-scene.js`。云团的 Blender 重建方法与场景维护说明见 [主站说明](sites/main/README.md)，设计依据见 [动态首页方案](docs/homepage-3d-2026-11-17.md)。
+修改主站动态场景源码后，在 `sites/main/` 中运行 `npm ci && npm run build:scene && npm run check`，并提交更新后的 `public/assets/universe-scene.js`。场景维护说明见 [主站说明](sites/main/README.md)，设计依据见 [星空作品墙](docs/homepage-paper-sky.md)。
 
 ## 在 Makers 中关联仓库
 

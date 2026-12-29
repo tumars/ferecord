@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#f7f5f1">
+    <meta name="theme-color" content="#111e2c">
     <meta name="description" content="ferecord 的小小作品宇宙。用 Tibi 提比读英文，在 Artclue 画海看画，跟 MoveBits 的水獭动一分钟。">
     <meta name="robots" content="noindex, nofollow">
     <meta property="og:title" content="ferecord · 好奇心的小小宇宙">
@@ -15,31 +15,19 @@
     <link rel="icon" href="/assets/favicon.svg?v=fe-refined" type="image/svg+xml">
     <link rel="preload" href="/assets/little-universe.webp" as="image" type="image/webp">
     <link rel="preload" href="/assets/noto-sans-sc.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="/styles.css?v=nunito-sans">
-    <script src="/home.js?v=compact-works" defer></script>
+    <link rel="stylesheet" href="/styles.css?v=relief">
+    <script src="/home.js?v=relief2" defer></script>
     <script src="/assets/analytics.js" data-analytics-site="main" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#works">跳到作品</a>
     <svg class="svg-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
       <defs>
-        <symbol id="spark" viewBox="0 0 24 24"><path d="m12 1 2.8 8.2L23 12l-8.2 2.8L12 23l-2.8-8.2L1 12l8.2-2.8Z" fill="currentColor"/></symbol>
-        <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
         <symbol id="external" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
       </defs>
     </svg>
 
-    <div class="universe" data-theme="day" data-scene-state="poster">
-      <div class="scene-backdrop" aria-hidden="true"></div>
-      <div class="sky" aria-hidden="true">
-        <span class="sky-dot dot-one"></span><span class="sky-dot dot-two"></span><span class="sky-dot dot-three"></span>
-        <svg class="sky-star star-one"><use href="#spark"/></svg>
-        <svg class="sky-star star-two"><use href="#spark"/></svg>
-        <svg class="sky-star star-three"><use href="#spark"/></svg>
-        <svg class="sky-star star-four"><use href="#spark"/></svg>
-        <span class="distant-planet"></span>
-      </div>
-
+    <div class="universe" data-theme="stars" data-scene-state="poster">
       <header class="site-header">
         <a class="brand" href="/" aria-label="FErecord · 首页">
           <img src="/assets/favicon.svg?v=fe-refined" width="32" height="32" alt="">
@@ -49,19 +37,30 @@
           <a class="nav-current" href="#works" aria-current="page">作品</a>
           <a href="https://blog.ferecord.com">随笔 <svg aria-hidden="true"><use href="#external"/></svg></a>
         </nav>
+        <div class="scene-controls">
+          <button class="theme-toggle" type="button" aria-pressed="false" title="切换到深夜" aria-label="切换到深夜" hidden>
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path class="moon" d="M20.6 14A9 9 0 0 1 10 3.4 9 9 0 1 0 20.6 14Z"/><path class="sun" d="M17 12a5 5 0 1 1-10 0 5 5 0 0 1 10 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20m0-16-1.5 1.5m-13 13L4 20"/></svg>
+          </button>
+          <button class="motion-toggle" type="button" aria-pressed="false" aria-label="暂停动画" title="暂停动画" hidden>
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path class="pause" d="M8 5v14M16 5v14"/><path class="play" d="M7 4v16l12-8Z"/></svg>
+          </button>
+        </div>
       </header>
 
       <main id="works">
         <section class="work-universe" aria-labelledby="page-title">
-          <h1 id="page-title">把好奇心，<br class="mobile-break"><strong>做成小世界。</strong></h1>
+          <h1 id="page-title">把好奇心，<br><strong>做成小世界。</strong></h1>
 
-          <div class="work-stage">
-            <div class="orbit" aria-hidden="true"></div>
-            <div class="planet-scene" aria-hidden="true">
-              <img class="planet-art" src="/assets/little-universe.webp" width="1200" height="800" alt="" fetchpriority="high">
-              <span class="planet-shadow"></span>
+          <div class="vista">
+            <div class="sky" aria-hidden="true"></div>
+            <div class="planet">
+              <img src="/assets/little-universe.webp" width="1200" height="800" alt="星空里，少年和戴花的藏狐坐在小星球上一起读书，旁边立着一幅海景画" fetchpriority="high">
+              <button class="curiosity-star" type="button" aria-label="点亮好奇星" title="点亮好奇星" hidden></button>
             </div>
-
+            <div class="scene-backdrop" aria-hidden="true"></div>
+            <span class="sr-only scene-notice" role="status" aria-live="polite"></span>
+          </div>
+          <div class="work-stage">
             <article class="work-card tibi-card" data-project="tibi" aria-labelledby="tibi-title">
               <a class="card-link" href="https://tibi.ferecord.com" aria-labelledby="tibi-title tibi-tagline">
                 <img class="app-icon" src="/assets/tibi-icon.webp" alt="" width="64" height="64">
@@ -69,7 +68,6 @@
                   <h2 id="tibi-title"><span lang="en">Tibi</span> 提比</h2>
                   <p class="card-summary" id="tibi-tagline">读英文，随手查词</p>
                 </div>
-                <svg class="card-arrow" aria-hidden="true"><use href="#arrow"/></svg>
               </a>
             </article>
 
@@ -80,7 +78,6 @@
                   <h2 id="huahai-title"><span lang="en">Artclue</span> 画海</h2>
                   <p class="card-summary" id="huahai-tagline">跟着名画读艺术史</p>
                 </div>
-                <svg class="card-arrow" aria-hidden="true"><use href="#arrow"/></svg>
               </a>
             </article>
 
@@ -91,15 +88,12 @@
                   <h2 id="movebits-title"><span lang="en">MoveBits</span></h2>
                   <p class="card-summary" id="movebits-tagline">跟水獭动一分钟</p>
                 </div>
-                <svg class="card-arrow" aria-hidden="true"><use href="#arrow"/></svg>
               </a>
             </article>
           </div>
         </section>
       </main>
 
-      <button class="curiosity-star" type="button" aria-label="点亮好奇星" hidden></button>
-      <span class="sr-only scene-notice" role="status" aria-live="polite"></span>
       <footer class="site-footer">
         <p>© 2026 FErecord</p>
         <address class="contact-links" aria-label="联系我">
@@ -117,10 +111,6 @@
           </a>
         </address>
         <!-- 真实 ICP 备案号待提供后填写，并链接至 https://beian.miit.gov.cn/；此前保留 noindex。 -->
-        <div class="scene-controls">
-          <button class="theme-toggle" type="button" aria-pressed="false" aria-label="切换为深色模式" hidden><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M15.5 12.8A6.7 6.7 0 0 1 7.2 4.5a6.8 6.8 0 1 0 8.3 8.3Z" fill="none" stroke="currentColor" stroke-width="1.2"/></svg><span class="theme-label">深色模式</span></button>
-          <button class="motion-toggle" type="button" aria-pressed="false" hidden><span class="motion-indicator" aria-hidden="true"></span><span class="motion-label">暂停漂浮</span></button>
-        </div>
       </footer>
     </div>
   </body>

@@ -16,34 +16,37 @@ if (new URLSearchParams(location.search).get('utm_source') === chatGptSource) {
 let scene;
 let loading;
 let manuallyPaused = false;
-let theme = 'day';
+let theme = 'stars';
 let focusedProject = null;
 
 function syncMotionControl() {
   const paused = manuallyPaused || motionPreference.matches;
-  motionToggle.hidden = motionPreference.matches;
+  motionToggle.hidden = motionPreference.matches || root.dataset.sceneState !== 'ready';
   motionToggle.setAttribute('aria-pressed', String(paused));
-  motionToggle.querySelector('.motion-label').textContent = paused ? '继续漂浮' : '暂停漂浮';
+  motionToggle.title = paused ? '继续动画' : '暂停动画';
+  motionToggle.setAttribute('aria-label', motionToggle.title);
+  starButton.hidden = paused || root.dataset.sceneState !== 'ready';
   document.body.classList.toggle('motion-paused', paused);
-  scene?.setPaused(paused, motionPreference.matches);
+  scene?.setPaused(paused);
   if (!motionPreference.matches) loadScene();
 }
 
 async function loadScene() {
   if (scene || loading || motionPreference.matches) return;
   root.dataset.sceneState = 'loading';
-  loading = import('./assets/universe-scene.js').then(({ createUniverse }) => {
+  loading = import('./assets/universe-scene.js?v=relief2').then(({ createUniverse }) => {
     scene = createUniverse({
       root,
       paused: manuallyPaused,
-      reduced: motionPreference.matches,
-      onReady() { starButton.hidden = false; },
-      onStarPosition(x, y) { starButton.style.left = x.toFixed(1) + 'px'; starButton.style.top = y.toFixed(1) + 'px'; },
-      onError() { starButton.hidden = true; },
+      onReady() {
+        motionToggle.hidden = motionPreference.matches;
+        starButton.hidden = manuallyPaused || motionPreference.matches;
+      },
+      onError() { motionToggle.hidden = starButton.hidden = true; },
     });
     scene.setTheme(theme);
     scene.setFocus(focusedProject);
-    scene.setPaused(manuallyPaused || motionPreference.matches, motionPreference.matches);
+    scene.setPaused(manuallyPaused || motionPreference.matches);
   }).catch(() => {
     root.dataset.sceneState = 'fallback';
     starButton.hidden = true;
@@ -57,36 +60,54 @@ motionToggle.addEventListener('click', () => {
 
 themeToggle.hidden = false;
 themeToggle.addEventListener('click', () => {
-  theme = theme === 'day' ? 'dusk' : 'day';
+  theme = theme === 'stars' ? 'midnight' : 'stars';
   root.dataset.theme = theme;
-  themeToggle.setAttribute('aria-pressed', String(theme === 'dusk'));
-  const themeLabel = theme === 'dusk' ? '浅色模式' : '深色模式';
-  themeToggle.setAttribute('aria-label', '切换为' + themeLabel);
-  themeToggle.querySelector('.theme-label').textContent = themeLabel;
-  document.querySelector('meta[name="theme-color"]').content = theme === 'dusk' ? '#1f1b18' : '#f7f5f1';
+  themeToggle.setAttribute('aria-pressed', String(theme === 'midnight'));
+  themeToggle.title = theme === 'midnight' ? '切换到星空' : '切换到深夜';
+  themeToggle.setAttribute('aria-label', themeToggle.title);
+  document.querySelector('meta[name="theme-color"]').content = theme === 'midnight' ? '#0a101b' : '#111e2c';
   scene?.setTheme(theme);
 });
 
+function focusProject(project) {
+  focusedProject = project;
+  scene?.setFocus(project);
+}
+
 document.querySelectorAll('.work-card').forEach(card => {
   const project = card.dataset.project;
-  const enter = () => {
-    focusedProject = project;
-    scene?.setFocus(project);
-  };
-  const leave = () => { focusedProject = null; scene?.setFocus(null); };
-  card.addEventListener('pointerenter', enter);
-  card.addEventListener('pointerleave', leave);
-  card.addEventListener('focusin', enter);
-  card.addEventListener('focusout', leave);
+  card.addEventListener('pointerenter', () => focusProject(project));
+  card.addEventListener('pointermove', event => {
+    if (event.pointerType === 'touch' || manuallyPaused || motionPreference.matches) return;
+    const rect = card.getBoundingClientRect();
+    const x = (event.clientX - rect.left) / rect.width;
+    const y = (event.clientY - rect.top) / rect.height;
+    card.style.setProperty('--x', x * 100 + '%');
+    card.style.setProperty('--rx', (0.5 - y) * 5 + 'deg');
+    card.style.setProperty('--ry', (x - 0.5) * 7 + 'deg');
+  });
+  card.addEventListener('pointerleave', () => {
+    for (const key of ['--x', '--rx', '--ry']) card.style.removeProperty(key);
+    focusProject(document.querySelector('.card-link:focus-visible')?.closest('.work-card').dataset.project ?? null);
+  });
+  card.addEventListener('focusin', () => focusProject(project));
+  card.addEventListener('focusout', () => focusProject(null));
 });
 
-starButton.addEventListener('click', () => {
-  scene?.spark();
-  notice.textContent = '你点亮了一颗好奇星。';
+// 点按天空放出星尘；整张作品卡始终一次点击直达官网。
+root.querySelector('.vista').addEventListener('click', event => {
+  if (!scene || manuallyPaused || motionPreference.matches) return;
+  const bounds = event.currentTarget.getBoundingClientRect();
+  if (starButton.contains(event.target)) {
+    const star = starButton.getBoundingClientRect();
+    scene.spark(star.left + star.width / 2 - bounds.left, star.top + star.height / 2 - bounds.top);
+    notice.textContent = '你点亮了一颗好奇星。';
+  } else {
+    scene.spark(event.clientX - bounds.left, event.clientY - bounds.top);
+  }
 });
 
 motionPreference.addEventListener('change', syncMotionControl);
-motionToggle.hidden = motionPreference.matches;
 if (motionPreference.matches) document.body.classList.add('motion-paused');
 if ('requestIdleCallback' in window) requestIdleCallback(loadScene, { timeout: 1400 });
 else setTimeout(loadScene, 200);
