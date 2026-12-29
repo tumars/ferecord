@@ -422,8 +422,9 @@ body > footer { display: flex; justify-content: space-between; gap: 16px; flex-w
 .site-nav { display: flex; align-items: center; gap: 4px }
 .site-nav a { padding: 8px 12px; border-radius: var(--radius-sm); color: #cbc9c5 }
 .site-bar a[aria-current], .site-nav a:hover, .site-menu summary:hover, .site-menu[open] summary { color: var(--hero-gold); background: rgb(217 182 106 / .14) }
-.store-badge { display: grid; align-items: center; height: 60px }
-.store-badge img { display: block; width: auto; height: 40px }
+/* Keep the store link usable while its localized badge loads or if images are blocked. */
+.store-badge { display: flex; align-items: center; justify-content: center; position: relative; flex: none; width: 130px; height: 60px }
+.store-badge span { position: absolute; inset: 0; background: center / auto 40px no-repeat }
 .store-badge:hover { opacity: .88 }
 .site-menu { margin: 0; padding: 0; border: none }
 .site-menu summary { list-style: none; padding: 0 8px; border-radius: var(--radius-sm); color: inherit; display: flex; gap: 12px; min-width: 44px; min-height: 44px; align-items: center; justify-content: center; font-weight: 400 }
