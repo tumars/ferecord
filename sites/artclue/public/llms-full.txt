@@ -43,7 +43,6 @@ The Artclue iPhone app includes text and images for offline reading. Download hi
 
 ### Prehistoric Art (About 30,000 BC – 2000 BC)
 URL: https://artclue.ferecord.com/periods/prehistory/
-Interactive atlas: https://artclue.ferecord.com/?lang=en#p-prehistory
 
 A painted cave wall, a figure small enough to hold and stones tall enough to walk between. These four examples of prehistoric art span thousands of years in Europe. How does the scale of each work change the way you see it?
 
@@ -53,7 +52,6 @@ A painted cave wall, a figure small enough to hold and stones tall enough to wal
 
 ### Ancient Egypt (About 3100 BC – 30 BC)
 URL: https://artclue.ferecord.com/periods/egypt/
-Interactive atlas: https://artclue.ferecord.com/?lang=en#p-egypt
 
 When ancient Egyptians depicted a person, it was rarely for a keepsake—it was to help the soul recognise itself in the afterlife. Wall paintings splice profile face, frontal eye, frontal shoulders, and profile feet onto one body, while pharaohs tower above attendants in a canon that held for nearly three millennia.
 
@@ -65,7 +63,6 @@ Interactive visual diagram — Why splice front and side views onto a single bod
 
 ### Ancient Greece (About 3000 BC – 31 BC)
 URL: https://artclue.ferecord.com/periods/greece/
-Interactive atlas: https://artclue.ferecord.com/?lang=en#p-greece
 
 The Greeks believed mathematical harmony hid inside the human body. From stiffly upright marble youths to athletes shifting their weight and twisting at the waist, cold stone gradually learned to breathe.
 
@@ -78,7 +75,6 @@ Interactive visual diagram — How does shifting weight onto one leg bring a sta
 
 ### Ancient Rome (About 509 BC – 476 AD)
 URL: https://artclue.ferecord.com/periods/rome/
-Interactive atlas: https://artclue.ferecord.com/?lang=en#p-rome
 
 Where Greeks carved flawless gods, Romans preferred weathered elders and arenas built for tens of thousands. Wrinkles and balding pates went unsoftened, while arches and concrete raised the architectural face of a Mediterranean empire.
 
@@ -90,7 +86,6 @@ Interactive visual diagram — Stone snaps under tension—so how can an arch sp
 
 ### Early Christianity and Byzantium (c. 4th – 15th century)
 URL: https://artclue.ferecord.com/periods/byzantine/
-Interactive atlas: https://artclue.ferecord.com/?lang=en#p-byzantine
 
 Lifelike likeness no longer mattered; what mattered was making anyone who looked up believe heaven stood right before them. Walls streaming with gold mosaic, weightless elongated saints, and direct, unblinking eyes draw the viewer out of the earthly world.
 
@@ -102,7 +97,6 @@ Interactive visual diagram — Why do golden church mosaics seem to shimmer on t
 
 ### Romanesque and Gothic (Circa 11th – 15th century)
 URL: https://artclue.ferecord.com/periods/gothic/
-Interactive atlas: https://artclue.ferecord.com/?lang=en#p-gothic
 
 Medieval cathedrals climbed higher with every generation. Romanesque churches held fast with thick walls and round arches; Gothic builders used pointed arches and exterior flying buttresses to carry the roof’s weight, trading heavy masonry for walls of stained glass.
 
@@ -114,7 +108,6 @@ Interactive visual diagram — Carve out the walls for huge windows, and what ke
 
 ### Early Renaissance (Circa 14th – 15th century)
 URL: https://artclue.ferecord.com/periods/early-ren/
-Interactive atlas: https://artclue.ferecord.com/?lang=en#p-early-ren
 
 Humanity stepped back to centre stage, and linear perspective turned a solid brick wall into a window you felt you could walk straight into.
 
@@ -126,7 +119,6 @@ Interactive visual diagram — How do parallel floor tiles end up converging in 
 
 ### Masters of the High Renaissance (c. 1490–1580)
 URL: https://artclue.ferecord.com/periods/high-ren/
-Interactive atlas: https://artclue.ferecord.com/?lang=en#p-high-ren
 
 Across two or three decades at the turn of the sixteenth century, grand commissions from Medici and Milanese courts to the Roman papacy propelled Leonardo da Vinci, Michelangelo Buonarroti, and Raphael to the summit. They brought classical proportion, anatomy, and space to supreme equilibrium—before political upheaval sparked the tauter tensions of Mannerism.
 
@@ -139,7 +131,6 @@ Interactive visual diagram — Soften the hard edges around eyes and mouth—why
 
 ### Venetian School (Circa 15th – 16th century)
 URL: https://artclue.ferecord.com/periods/venice/
-Interactive atlas: https://artclue.ferecord.com/?lang=en#p-venice
 
 Florence insisted on rigorous preliminary drawing; Venice preferred to build directly with rich oil pigment, velvet sheen, and sunset gold, warming the canvas until it felt soft to the touch.
 
@@ -151,7 +142,6 @@ Interactive visual diagram — Line versus colour mass: how does each build thre
 
 ### Northern Renaissance (Circa 15th – 16th century)
 URL: https://artclue.ferecord.com/periods/north-ren/
-Interactive atlas: https://artclue.ferecord.com/?lang=en#p-north-ren
 
 While Italians chased classical sculpture and monumental design, painters north of the Alps looked at the world as if through a magnifying glass. Every eyelash, glint on a brass chandelier, and household object carried exquisite craft and coded meaning.
 
@@ -163,7 +153,6 @@ Interactive visual diagram — Layer transparent oil glazes—why does the panel
 
 ### Baroque (About 1600 – 1750)
 URL: https://artclue.ferecord.com/periods/baroque/
-Interactive atlas: https://artclue.ferecord.com/?lang=en#p-baroque
 
 A blade of light slices through pitch-black shadow, freezing bodies at peak tension. Baroque art refuses polite distance—it hauls you into the drama and jolts the pulse.
 
@@ -175,7 +164,6 @@ Interactive visual diagram — Why does a single diagonal beam in a dark room se
 
 ### Rococo (About 1720 – 1780)
 URL: https://artclue.ferecord.com/periods/rococo/
-Interactive atlas: https://artclue.ferecord.com/?lang=en#p-rococo
 
 Pastels, powder blue, shell-scroll curves, and barely stifled giggles amid garden flirtations. Saints and heroes stepped out for a breather while the canvas became a French aristocrat’s private drawing room.
 
@@ -187,7 +175,6 @@ Interactive visual diagram — Baroque intensity vs. Rococo lightness: where do 
 
 ### Neoclassicism (About 1760 – 1830)
 URL: https://artclue.ferecord.com/periods/neoclassic/
-Interactive atlas: https://artclue.ferecord.com/?lang=en#p-neoclassic
 
 Away with sugar and flirtation; back to the chill gravity of Greece and Rome. Outlines crisp as carved marble reliefs, oaths of civic sacrifice, and stern rhetoric tailored for revolution and empire.
 
@@ -199,7 +186,6 @@ Interactive visual diagram — How does The Oath of the Horatii lock your eyes o
 
 ### Romanticism (About 1800 – 1850)
 URL: https://artclue.ferecord.com/periods/romantic/
-Interactive atlas: https://artclue.ferecord.com/?lang=en#p-romantic
 
 No cold ruler can measure a gale, solitude, or terror. Shipwrecks, street uprisings, lone figures perched above fog-choked peaks, and molten colour flooded the canvas: Romanticism held that only fierce emotion touches truth.
 
@@ -211,7 +197,6 @@ Interactive visual diagram — How does The Raft of the Medusa pull despair upwa
 
 ### Realism (About 1840 – 1880)
 URL: https://artclue.ferecord.com/periods/realism/
-Interactive atlas: https://artclue.ferecord.com/?lang=en#p-realism
 
 No nymphs, no Caesars, and no pastoral sugar-coating over peasant toil. Gustave Courbet and Jean-François Millet painted stonebreakers and country funerals on the monumental scale of royal coronations, forcing a haughty Paris Salon to look ordinary life in the eye.
 
@@ -223,7 +208,6 @@ Interactive visual diagram — Why paint an ordinary country funeral more than s
 
 ### Impressionism (Circa 1867 – 1886)
 URL: https://artclue.ferecord.com/periods/impression/
-Interactive atlas: https://artclue.ferecord.com/?lang=en#p-impression
 
 Sunlight hits river water and rooftops, and ten minutes later the colour has already slipped away. Fed up with official Salon rules, these painters staged their own shows—packing hurried brushstrokes, tinted shadows, railway steam, and weekend dances into the frame.
 
@@ -235,7 +219,6 @@ Interactive visual diagram — The same grainstacks—why do they turn blue one 
 
 ### Post-Impressionism (Circa 1886 – 1905)
 URL: https://artclue.ferecord.com/periods/post-impression/
-Interactive atlas: https://artclue.ferecord.com/?lang=en#p-post-impression
 
 Impressionists often painted how light changes a scene. Post-Impressionism brings together artists who took those experiments in different directions, from Cézanne’s search for solid form to van Gogh’s expressive brushwork.
 
@@ -247,7 +230,6 @@ Interactive visual diagram — Four ways to build a picture with colour: Cézann
 
 ### Modern Art (About 1905 – 1960s)
 URL: https://artclue.ferecord.com/periods/modern/
-Interactive atlas: https://artclue.ferecord.com/?lang=en#p-modern
 
 In a single century, the old rules were dismantled piece by piece. A green stripe sliced down a woman’s nose, guitars splintered into multiple angles flattened side by side, pure lines and hues cast off real objects—and finally a porcelain urinal signed with a pseudonym marched into the gallery.
 

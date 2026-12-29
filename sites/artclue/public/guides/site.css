@@ -405,10 +405,10 @@ a:hover { color: var(--accent-primary-hover) }
 :focus-visible { outline: 3px solid var(--accent-primary); outline-offset: 4px }
 .skip { position: fixed; inset: 10px auto auto 12px; transform: translateY(-160%); padding: 8px; background: var(--surface-elevated); z-index: 50 }
 .skip:focus { transform: none }
-main, body > footer { width: min(1152px, 100% - 2 * var(--gutter)); margin: auto }
+main, :is(body, #catalogue-document) > footer { width: min(1152px, 100% - 2 * var(--gutter)); margin: auto }
 main { padding: 44px 0 16px }
 main:has(.pathbar) { padding-top: 0 }
-body > footer { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding: 16px 0 40px; font-size: 13px; color: var(--muted) }
+:is(body, #catalogue-document) > footer { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding: 16px 0 40px; font-size: 13px; color: var(--muted) }
 
 /* Navigation stays short even with nine languages. */
 .site-bar {
@@ -454,7 +454,7 @@ body > footer { display: flex; justify-content: space-between; gap: 16px; flex-w
 .app-line img { border-radius: var(--radius-md) }
 .app-line p { margin: 0; color: var(--muted) }
 .app-download { margin-left: auto }
-body > footer time { white-space: nowrap }
+:is(body, #catalogue-document) > footer time { white-space: nowrap }
 .app-line a { display: inline-flex; gap: 8px; align-items: center; min-height: 44px; text-decoration: none; font-weight: 550; padding-block: 8px }
 .store-hint { display: block; flex-basis: 100%; color: var(--muted); font-size: 13px }
 .app-line a:hover { text-decoration: underline }
@@ -584,7 +584,7 @@ blockquote.quote footer { padding-top: 8px; font: 14px/1.6 var(--font-body); col
 }
 @media print {
   body { background: white; color: black; font-size: 11pt; line-height: 1.4 }
-  main,body > footer { width: 100%; padding: 16px 0 }
+  main,:is(body, #catalogue-document) > footer { width: 100%; padding: 16px 0 }
   h1 { font-size: 28pt; margin: 8px 0 20px }
   h2 { font-size: 18pt }
   figure img, .art-stage .art-wall img { max-height: 260px }
@@ -596,4 +596,20 @@ blockquote.quote footer { padding-top: 8px; font: 14px/1.6 var(--font-body); col
   footer { font-size: 8pt }
   a { color: inherit }
   details > p { display: block }
+}
+
+/* Pre-rendered place, before the atlas has mounted or when scripting is off. */
+#catalogue-document main:has(.place-opening) { padding-top: 16px; }
+#catalogue-document .place-hero { position: relative; height: clamp(240px,36vw,440px); border-radius: var(--radius-2xl); overflow: hidden; background: #171613; color: white; }
+#catalogue-document .place-hero img { object-fit: cover; width: 100%; height: 100%; position: absolute; inset: 0; }
+#catalogue-document .place-hero-cap { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: end; padding: 24px; font: 14px/1.5 var(--font-body); background: linear-gradient(transparent,rgba(14,12,10,.84)); }
+#catalogue-document .place-hero h1 { margin: 4px 0; font-size: clamp(26px,3vw,44px); color: inherit; }
+.place-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.place-links a { flex: auto; text-align: center; padding: 12px 8px; border-radius: var(--radius-lg); border: 1px solid var(--border-default); font: 500 14px/1.5 var(--font-body); text-decoration: none; color: inherit; }
+#catalogue-document main > details { margin: 24px 0; padding: 12px 0; border-block: 1px solid var(--border-default); }
+#catalogue-document main > details summary { cursor: pointer; font-weight: 600; }
+@media (max-width: 700px) {
+  #catalogue-document main:has(.place-opening) { width: calc(100% - 32px); padding-top: 8px; }
+  #catalogue-document .place-hero { height: min(30vh,256px); }
+  #catalogue-document .place-hero-cap { padding: 16px 20px; font-size: 12px; }
 }
