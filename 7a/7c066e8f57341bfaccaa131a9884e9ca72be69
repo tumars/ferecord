@@ -1,0 +1,78 @@
+sites/blog/src/content/posts/artclue.md
+  s_6537fe0c3ab268::t_471ab30753585e 19
+sites/blog/src/components/Datetime.astro
+  s_6537fe0c3ab268::t_471ab30753585e 53
+sites/blog/README.md
+  s_6537fe0c3ab268::t_bdaf85b9ab5c47 44
+  s_6537fe0c3ab268::t_b1a1351b56d30c 5
+sites/blog/package.json
+  s_6537fe0c3ab268::t_e5663fddf8e285 23
+sites/blog/src/pages/posts/[...slug]/_components/BackButton.astro
+  s_6537fe0c3ab268::t_8bb765ebd49e21 18
+sites/blog/src/styles/typography.css
+  s_6537fe0c3ab268::t_8bb765ebd49e21 7-11,13-16,18,105-108
+  s_6537fe0c3ab268::t_b1a1351b56d30c 12
+  s_6537fe0c3ab268::t_6671a7dfecd83a 17
+sites/blog/src/components/Header.astro
+  s_6537fe0c3ab268::t_6671a7dfecd83a 125,155
+  s_6537fe0c3ab268::t_471ab30753585e 18,47-48,51,54-56,60,64,76,114,129,153-154,156-161
+sites/blog/src/components/Main.astro
+  s_6537fe0c3ab268::t_b1a1351b56d30c 24
+docs/design.md
+  s_6537fe0c3ab268::t_b77b7ce0b1b13c 125
+  s_6537fe0c3ab268::t_aaf8795f858c05 5,56,123,128-129
+  s_6537fe0c3ab268::t_fc32d0a94d10b9 127
+sites/blog/src/styles/theme.css
+  s_6537fe0c3ab268::t_471ab30753585e 11,18,20,24-25,31-38
+sites/blog/src/components/Footer.astro
+  s_6537fe0c3ab268::t_471ab30753585e 28
+sites/blog/UPSTREAM.md
+  s_6537fe0c3ab268::t_30fce8d99aabcf 9-13
+sites/blog/src/components/PostTitle.astro
+  s_6537fe0c3ab268::t_60f06e0b688aac 1-8
+sites/blog/src/pages/posts/[...slug]/index.astro
+  s_6537fe0c3ab268::t_b1a1351b56d30c 152
+  s_6537fe0c3ab268::t_6671a7dfecd83a 7,155,157,176
+  s_6537fe0c3ab268::t_8bb765ebd49e21 133,143,148,161,183,197-198,218,235
+sites/blog/public/licenses/nunito-OFL.txt
+  s_6537fe0c3ab268::t_3f30603a2dbea5 1-93
+sites/blog/src/layouts/Layout.astro
+  s_6537fe0c3ab268::t_471ab30753585e 7
+sites/blog/src/components/Card.astro
+  s_6537fe0c3ab268::t_6671a7dfecd83a 8
+  s_6537fe0c3ab268::t_b1a1351b56d30c 25
+  s_6537fe0c3ab268::t_bdaf85b9ab5c47 27,34
+sites/blog/package-lock.json
+  s_6537fe0c3ab268::t_5a178e709ad837 16,918-926
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "7a7c066e8f57341bfaccaa131a9884e9ca72be69",
+  "prompts": {},
+  "sessions": {
+    "s_6537fe0c3ab268": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bb99-0fa5-7660-adde-6bb51425de4f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "tumars <9925509+tumars@users.noreply.github.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2bb14e7cced6f0": 19,
+    "t_30fce8d99aabcf": 18,
+    "t_3f30603a2dbea5": 18,
+    "t_471ab30753585e": 18,
+    "t_60f06e0b688aac": 18,
+    "t_6671a7dfecd83a": 18,
+    "t_8bb765ebd49e21": 18,
+    "t_aaf8795f858c05": 18,
+    "t_b1a1351b56d30c": 20,
+    "t_b77b7ce0b1b13c": 19,
+    "t_bdaf85b9ab5c47": 19,
+    "t_e5663fddf8e285": 18,
+    "t_fc32d0a94d10b9": 20
+  }
+}
