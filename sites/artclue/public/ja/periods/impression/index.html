@@ -26,7 +26,10 @@
   <meta name="twitter:description" content="印象派 (1867年頃～1886年): 川面や屋根に差し込む陽光は、10分も経てば別の色に変わります。官設サロンの枠組みに飽き足らない画家たちは自ら展覧会を開き、短い筆触と色づいた影、駅の白い煙や週末のダンスホールをそのまま画面…">
   <meta name="twitter:image" content="https://artclue.ferecord.com/images/optimized/impression-sunrise-060fd102c61d.display.webp">
   <link rel="icon" type="image/png" href="/favicon.png">
-  <link rel="stylesheet" href="/de/guide.css">
+  <meta name="theme-color" content="#07090d">
+  <script>try{const t=JSON.parse(localStorage.getItem("aha.theme"));if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch{}</script>
+  <link rel="stylesheet" href="/guides/site.css">
+  <script defer src="/guides/menu.js"></script>
   
   
   <script src="/guides/referral.js" defer></script>
@@ -34,22 +37,26 @@
 </head>
 <body>
   <a class="skip" href="#main">本文へスキップ</a>
-  <header>
-    <a class="brand" href="/?lang=ja">Artclue</a>
-    <div class="header-links">
-      <a href="/guides/">英語ガイド</a>
-      <a href="/ja/periods/">18の時代</a>
-      <a href="/ja/readings/">12の比較読み物</a>
-      <a href="/ja/museums/">美術館</a>
-      <a href="/ja/artists/">画家</a>
-      <a href="/ja/works/">名画一覧</a>
-      <a href="/ja/videos/">解説動画</a>
-      <span class="lang-switch" aria-label="Language"><a href="/periods/impression/" hreflang="en">EN</a> · <strong aria-current="true">日本語</strong> · <a href="/zh/periods/impression/" hreflang="zh-Hans">简体中文</a></span>
-      <a href="/?lang=ja">図鑑を開く ↗</a>
+  <header class="site-bar">
+    <div class="site-row">
+      <a class="brand" href="/?lang=ja">Artclue</a>
+      <nav class="site-nav"><a href="/ja/works/">作品</a><a href="/ja/periods/" aria-current="true">年表</a><a href="/ja/artists/">芸術家</a><a href="/ja/museums/">美術館</a><a href="/ja/readings/">読み比べ</a><a href="/ja/videos/">動画</a></nav>
+      <a class="store-badge" href="https://apps.apple.com/jp/app/apple-store/id6832430652?ppid=75db608a-8ef6-4310-a022-f19bdc173839&amp;pt=129738547&amp;ct=geo-ja-timeline&amp;mt=8"><img src="/guides/app-store/ja.svg" height="40" alt="App Store からダウンロード"></a>
+      <details class="site-menu">
+        <summary aria-label="メニュー"><span>日本語</span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></summary>
+        <div class="site-panel">
+          <nav><a href="/ja/works/">作品</a><a href="/ja/periods/" aria-current="true">年表</a><a href="/ja/artists/">芸術家</a><a href="/ja/museums/">美術館</a><a href="/ja/readings/">読み比べ</a><a href="/ja/videos/">動画</a></nav>
+          
+          <div class="lang-switch"><a href="/periods/impression/" lang="en" hreflang="en">English</a><strong aria-current="true" lang="ja">日本語</strong><a href="/zh/periods/impression/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></div>
+        </div>
+      </details>
     </div>
   </header>
   <main id="main">
-    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/?lang=ja">Artclue</a> / <a href="/ja/periods/">18の時代区分</a> / <span>印象派</span></nav>
+    <div class="pathbar">
+      <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/?lang=ja">Artclue</a><a href="/ja/periods/">18の時代区分</a></nav>
+      <a class="atlas-link" href="/?lang=ja#p-impression">図鑑で見る <span aria-hidden="true">↗</span></a>
+    </div>
     
           <p class="eyebrow">全18時代中の第16期 · 1867年頃～1886年</p>
           <h1>印象派</h1>
@@ -60,17 +67,19 @@
                   </figure>
             <div>
               <p class="lead">川面や屋根に差し込む陽光は、10分も経てば別の色に変わります。官設サロンの枠組みに飽き足らない画家たちは自ら展覧会を開き、短い筆触と色づいた影、駅の白い煙や週末のダンスホールをそのまま画面に封じ込めました。</p>
+              
               <ul class="tags"><li>光と色</li><li>戸外制作</li><li>筆触</li><li>一瞬</li></ul>
               <div class="actions">
-                <a class="button" href="/?lang=ja#p-impression">図鑑で「印象派」を見る</a>
-                <a class="button secondary" href="/?lang=ja#chronology">年表で時代を確認</a>
-                <a class="button secondary" href="https://apps.apple.com/jp/app/apple-store/id6832430652?ppid=75db608a-8ef6-4310-a022-f19bdc173839&amp;pt=129738547&amp;ct=geo-ja-timeline&amp;mt=8">iPhone版を見る</a>
-              </div>
+      <a class="button" href="/?lang=ja#p-impression">図鑑で「印象派」を見る</a>
+      <a class="button secondary" href="/?lang=ja#chronology">年表で時代を確認</a>
+    </div>
             </div>
           </div>
           <section class="reading">
             <h2>光が数分ごとにすり抜けていくなかで、画家たちは移ろう空気と陽光をどうやってカンヴァスに留めたのでしょうか？</h2>
             <ul><li>1874年にパリで開いた初の自主グループ展で、辛口の批評家がモネの《印象・日の出》を引き合いに出して「印象派」と揶揄しました。ドガらがその呼称を嫌ったにもかかわらず、名前はかえって定着しました。</li><li>チューブ入り絵具とパリ郊外へ伸びる鉄道のおかげで、イーゼルを携えた戸外制作はずっと手軽になりました。もっとも戸外の観察は出発点にすぎず、多くの作品はアトリエへ持ち帰って入念に仕上げられました。</li><li>彼らは影が決して濁った黒や灰色ではなく、空や周囲の反射光を映していることに気づきました。1890年代、モネは同じ積みわら（《積みわら》連作）を前に、四季と晴れ雪を跨いで20点以上を描き連ねています。</li></ul>
+            
+            
             <h2>視覚のしくみ：同じ積みわらなのに、なぜある時は青く、ある時は燃えるように赤く見えるのでしょうか？</h2>
                    <p>物体の色は決して固定されたものではありません。夕暮れの橙色の光も、晴天の青い反射光も、日向だけでなく影の奥まで入り込みます。1890年から1891年にかけてモネがジヴェルニーの畑で積みわらを繰り返し描いたのは、まさに四季や霜雪、朝夕に揺らぐ空気の色を捉えるためでした。一日じゅう定点観測のように描き続けたわけではなく、光の変化に応じて何枚ものカンヴァスを取り替え、アトリエで幾度も手を加えて完成させています。</p>
                    <p><em>Artclueのインタラクティブ図解：</em> 光の時間帯と影の描き方を切り替え、物体は動いていないのにどの色の関係が入れ替わるか観察してみましょう。 <a href="/?lang=ja#p-impression">図解を動かして体験する →</a></p>
@@ -171,6 +180,11 @@
             <a href="/ja/periods/">18の時代一覧</a>
             <a href="/ja/periods/post-impression/">次の時代：ポスト印象派 →</a>
           </nav>
+    <aside class="app-line">
+    <img src="/apple-touch-icon.png" alt="" width="48" height="48" loading="lazy">
+    <div><strong>Artclue · iPhone</strong><p>好きな作品を保存して、オフラインでも鑑賞できます。</p></div>
+    <div class="app-download"><a href="https://apps.apple.com/jp/app/apple-store/id6832430652?ppid=75db608a-8ef6-4310-a022-f19bdc173839&amp;pt=129738547&amp;ct=geo-ja-timeline&amp;mt=8">App Store からダウンロード <span aria-hidden="true">↗</span></a><small class="store-hint">App Store で「Artclue」と検索することもできます。</small></div>
+  </aside>
     <nav aria-label="Explore Artclue">
       <a href="/guides/">西洋美術史ガイド (EN)</a>
       <a href="/ja/periods/">18の時代区分</a>
@@ -181,7 +195,6 @@
       <a href="/ja/videos/">名画ミステリー解説動画</a>
       <a href="/?lang=ja">インタラクティブ図鑑</a>
     </nav>
-    
   </main>
   <footer><span>Artclue · 名画と西洋美術史のインタラクティブ図鑑 · <time datetime="2026-12-29">2026-12-29</time></span><a href="/privacy-en.html">プライバシー・お問い合わせ</a></footer>
 </body>

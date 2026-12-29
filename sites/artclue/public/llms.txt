@@ -63,7 +63,7 @@ The Artclue iPhone app includes text and images for offline reading. Download hi
 ## 18 Western Art Periods
 
 - [All 18 Western Art History Periods](https://artclue.ferecord.com/periods/): Full chronological index.
-- [Prehistoric Art (About 30,000 BC – 2000 BC)](https://artclue.ferecord.com/periods/prehistory/): Long before writing or cities existed, people carried torches into dark caves to paint charging bison and press handprints onto cold stone. Those images were never room ornaments; they were prayers, rituals, and tribal memory passed across generations.
+- [Prehistoric Art (About 30,000 BC – 2000 BC)](https://artclue.ferecord.com/periods/prehistory/): A painted cave wall, a figure small enough to hold and stones tall enough to walk between. These four examples of prehistoric art span thousands of years in Europe. How does the scale of each work change the way you see it?
 - [Ancient Egypt (About 3100 BC – 30 BC)](https://artclue.ferecord.com/periods/egypt/): When ancient Egyptians depicted a person, it was rarely for a keepsake—it was to help the soul recognise itself in the afterlife. Wall paintings splice profile face, frontal eye, frontal shoulders, and profile feet onto one body, while pharaohs tower above attendants in a canon that held for nearly three millennia.
 - [Ancient Greece (About 3000 BC – 31 BC)](https://artclue.ferecord.com/periods/greece/): The Greeks believed mathematical harmony hid inside the human body. From stiffly upright marble youths to athletes shifting their weight and twisting at the waist, cold stone gradually learned to breathe.
 - [Ancient Rome (About 509 BC – 476 AD)](https://artclue.ferecord.com/periods/rome/): Where Greeks carved flawless gods, Romans preferred weathered elders and arenas built for tens of thousands. Wrinkles and balding pates went unsoftened, while arches and concrete raised the architectural face of a Mediterranean empire.
@@ -79,7 +79,7 @@ The Artclue iPhone app includes text and images for offline reading. Download hi
 - [Romanticism (About 1800 – 1850)](https://artclue.ferecord.com/periods/romantic/): No cold ruler can measure a gale, solitude, or terror. Shipwrecks, street uprisings, lone figures perched above fog-choked peaks, and molten colour flooded the canvas: Romanticism held that only fierce emotion touches truth.
 - [Realism (About 1840 – 1880)](https://artclue.ferecord.com/periods/realism/): No nymphs, no Caesars, and no pastoral sugar-coating over peasant toil. Gustave Courbet and Jean-François Millet painted stonebreakers and country funerals on the monumental scale of royal coronations, forcing a haughty Paris Salon to look ordinary life in the eye.
 - [Impressionism (Circa 1867 – 1886)](https://artclue.ferecord.com/periods/impression/): Sunlight hits river water and rooftops, and ten minutes later the colour has already slipped away. Fed up with official Salon rules, these painters staged their own shows—packing hurried brushstrokes, tinted shadows, railway steam, and weekend dances into the frame.
-- [Post-Impressionism (Circa 1886 – 1905)](https://artclue.ferecord.com/periods/post-impression/): “Post-Impressionism” was never a unified club—it was a label stitched around four solitary trailblazers after the fact. Paul Cézanne dismantled apples and mountains to their bones, Vincent van Gogh burned grief and joy into trembling strokes, Paul Gauguin chased flat colour and dream, and Georges Seurat dotted light like an optical scientist.
+- [Post-Impressionism (Circa 1886 – 1905)](https://artclue.ferecord.com/periods/post-impression/): Impressionists often painted how light changes a scene. Post-Impressionism brings together artists who took those experiments in different directions, from Cézanne’s search for solid form to van Gogh’s expressive brushwork.
 - [Modern Art (About 1905 – 1960s)](https://artclue.ferecord.com/periods/modern/): In a single century, the old rules were dismantled piece by piece. A green stripe sliced down a woman’s nose, guitars splintered into multiple angles flattened side by side, pure lines and hues cast off real objects—and finally a porcelain urinal signed with a pseudonym marched into the gallery.
 
 ## 12 Comparative Close-Reading Essays
@@ -120,5 +120,5 @@ The Artclue iPhone app includes text and images for offline reading. Download hi
 ## Reference Directories
 
 - [67 Major Western Artists](https://artclue.ferecord.com/artists/): Lifespans, schools, relationships, historical quotations, and works.
-- [234 Free Western Artworks](https://artclue.ferecord.com/works/): Complete free web catalog with primary museum citations and close-looking notes.
+- [234 Free Western Artworks](https://artclue.ferecord.com/works/): Free web catalog with close-looking notes and links to available collection records.
 - [Complete Knowledge Digest (llms-full.txt)](https://artclue.ferecord.com/llms-full.txt): Full clean Markdown text of all free periods, readings, museums, artists, and artworks.

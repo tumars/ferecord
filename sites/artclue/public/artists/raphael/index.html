@@ -26,7 +26,10 @@
   <meta name="twitter:description" content="Raphael (1483–1520): He fused Leonardo’s softness with Michelangelo’s force into a style of lucid harmony, before dying at just thirty-seven.">
   <meta name="twitter:image" content="https://artclue.ferecord.com/images/optimized/school-of-athens-4c1310fa8f27.display.webp">
   <link rel="icon" type="image/png" href="/favicon.png">
-  <link rel="stylesheet" href="/de/guide.css">
+  <meta name="theme-color" content="#07090d">
+  <script>try{const t=JSON.parse(localStorage.getItem("aha.theme"));if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch{}</script>
+  <link rel="stylesheet" href="/guides/site.css">
+  <script defer src="/guides/menu.js"></script>
   
   
   <script src="/guides/referral.js" defer></script>
@@ -34,22 +37,26 @@
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header>
-    <a class="brand" href="/?lang=en">Artclue</a>
-    <div class="header-links">
-      <a href="/guides/">Guides</a>
-      <a href="/periods/">18 Periods</a>
-      <a href="/readings/">12 Readings</a>
-      <a href="/museums/">Museums</a>
-      <a href="/artists/">Artists</a>
-      <a href="/works/">Works</a>
-      <a href="/videos/">Videos</a>
-      <span class="lang-switch" aria-label="Language"><strong aria-current="true">EN</strong> · <a href="/ja/artists/raphael/" hreflang="ja">日本語</a> · <a href="/zh/artists/raphael/" hreflang="zh-Hans">简体中文</a></span>
-      <a href="/?lang=en">Open Atlas ↗</a>
+  <header class="site-bar">
+    <div class="site-row">
+      <a class="brand" href="/?lang=en">Artclue</a>
+      <nav class="site-nav"><a href="/works/">Works</a><a href="/periods/">Timeline</a><a href="/artists/" aria-current="true">Artists</a><a href="/museums/">Museums</a><a href="/readings/">Readings</a><a href="/videos/">Videos</a><a href="/guides/">Guides</a></nav>
+      <a class="store-badge" href="https://apps.apple.com/app/apple-store/id6832430652?ppid=2ce76946-3c04-49e2-b69b-827f4e38e420&amp;pt=129738547&amp;ct=geo-artists&amp;mt=8"><img src="/guides/app-store/en.svg" height="40" alt="Download on the App Store"></a>
+      <details class="site-menu">
+        <summary aria-label="Menu"><span>English</span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></summary>
+        <div class="site-panel">
+          <nav><a href="/works/">Works</a><a href="/periods/">Timeline</a><a href="/artists/" aria-current="true">Artists</a><a href="/museums/">Museums</a><a href="/readings/">Readings</a><a href="/videos/">Videos</a><a href="/guides/">Guides</a></nav>
+          
+          <div class="lang-switch"><strong aria-current="true" lang="en">English</strong><a href="/ja/artists/raphael/" lang="ja" hreflang="ja">日本語</a><a href="/zh/artists/raphael/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></div>
+        </div>
+      </details>
     </div>
   </header>
   <main id="main">
-    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/?lang=en">Artclue</a> / <a href="/artists/">67 Artists</a> / <span>Raphael</span></nav>
+    <div class="pathbar">
+      <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/?lang=en">Artclue</a><a href="/artists/">67 Artists</a></nav>
+      <a class="atlas-link" href="/?lang=en#who-raphael">Artist connections <span aria-hidden="true">↗</span></a>
+    </div>
     
           <p class="eyebrow">Painter · Architect · 1483–1520</p>
           <h1>Raphael</h1>
@@ -58,7 +65,6 @@
           <div class="actions">
             <a class="button" href="/?lang=en#who-raphael">Open Raphael in the relationship graph</a>
             <a class="button secondary" href="/periods/high-ren/">Period: Masters of the High Renaissance</a>
-            <a class="button secondary" href="https://apps.apple.com/app/apple-store/id6832430652?ppid=2ce76946-3c04-49e2-b69b-827f4e38e420&amp;pt=129738547&amp;ct=geo-artists&amp;mt=8">Offline iOS App</a>
           </div>
           <div class="table-wrap">
             <table class="facts-table">
@@ -103,6 +109,11 @@
                         </article>
                   </div>
                 </section>
+    <aside class="app-line">
+    <img src="/apple-touch-icon.png" alt="" width="48" height="48" loading="lazy">
+    <div><strong>Artclue · iPhone</strong><p>Save your favourite works and browse offline.</p></div>
+    <div class="app-download"><a href="https://apps.apple.com/app/apple-store/id6832430652?ppid=2ce76946-3c04-49e2-b69b-827f4e38e420&amp;pt=129738547&amp;ct=geo-artists&amp;mt=8">Download on the App Store <span aria-hidden="true">↗</span></a><small class="store-hint">Or search the App Store for “Artclue”.</small></div>
+  </aside>
     <nav aria-label="Explore Artclue">
       <a href="/guides/">Art History Guides</a>
       <a href="/periods/">18 Art Periods</a>
@@ -113,7 +124,6 @@
       <a href="/videos/">Video Breakdowns</a>
       <a href="/?lang=en">Interactive Atlas</a>
     </nav>
-    
   </main>
   <footer><span>Artclue · Interactive Western Art History Atlas · <time datetime="2026-12-29">2026-12-29</time></span><a href="/privacy-en.html">Privacy &amp; contact</a></footer>
 </body>

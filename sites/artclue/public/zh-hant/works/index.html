@@ -38,7 +38,10 @@
   <meta name="twitter:description" content="從名畫認識西洋藝術史，按畫家與年代找作品，查詢美術館館藏。">
   <meta name="twitter:image" content="https://artclue.ferecord.com/og-artclue.jpg">
   <link rel="icon" type="image/png" href="/favicon.png">
-  <link rel="stylesheet" href="/de/guide.css">
+  <meta name="theme-color" content="#07090d">
+  <script>try{const t=JSON.parse(localStorage.getItem("aha.theme"));if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch{}</script>
+  <link rel="stylesheet" href="/guides/site.css">
+  <script defer src="/guides/menu.js"></script>
   <link rel="stylesheet" href="/guides/catalogue.css">
   
   <script src="/guides/referral.js" defer></script>
@@ -46,14 +49,26 @@
 </head>
 <body>
   <a class="skip" href="#main">跳至正文</a>
-  <header><a class="brand" href="/?lang=zh-Hant">畫海</a>
-    <div class="header-links"><a href="/zh-hant/periods/">西洋藝術史年表</a>
-    <a href="/zh-hant/works/">西洋名畫與雕塑圖錄</a>
-    
-    <a href="/?lang=zh-Hant">在畫海中開啟</a></div>
+  <header class="site-bar">
+    <div class="site-row">
+      <a class="brand" href="/?lang=zh-Hant">畫海</a>
+      <nav class="site-nav"><a href="/zh-hant/works/" aria-current="true">作品</a><a href="/zh-hant/periods/">年表</a></nav>
+      <a class="store-badge" href="https://apps.apple.com/app/apple-store/id6832430652?pt=129738547&amp;ct=geo-zh-hant-works&amp;mt=8"><img src="/guides/app-store/zh-Hant.svg" height="40" alt="在 App Store 下載"></a>
+      <details class="site-menu">
+        <summary aria-label="選單"><span>繁體中文</span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></summary>
+        <div class="site-panel">
+          <nav><a href="/zh-hant/works/" aria-current="true">作品</a><a href="/zh-hant/periods/">年表</a></nav>
+          
+          <div class="lang-switch"><a href="/works/" lang="en" hreflang="en">English</a><a href="/ja/works/" lang="ja" hreflang="ja">日本語</a><a href="/zh/works/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><strong aria-current="true" lang="zh-Hant">繁體中文</strong><a href="/de/works/" lang="de" hreflang="de">Deutsch</a><a href="/fr/works/" lang="fr" hreflang="fr">Français</a><a href="/es/works/" lang="es" hreflang="es">Español</a><a href="/it/works/" lang="it" hreflang="it">Italiano</a><a href="/ko/works/" lang="ko" hreflang="ko">한국어</a></div>
+        </div>
+      </details>
+    </div>
   </header>
   <main id="main">
-    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/?lang=zh-Hant">畫海</a> / <span>西洋名畫與雕塑圖錄</span></nav>
+    <div class="pathbar">
+      <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/?lang=zh-Hant">畫海</a></nav>
+      <a class="atlas-link" href="/?lang=zh-Hant">進入互動圖譜 <span aria-hidden="true">↗</span></a>
+    </div>
     
     <h1>西洋名畫與雕塑圖錄</h1><p class="lead">從名畫認識西洋藝術史，按畫家與年代找作品，查詢美術館館藏。</p>
     <nav><a href="#prehistory">史前</a><a href="#egypt">埃及</a><a href="#greece">希臘</a><a href="#rome">羅馬</a><a href="#byzantine">拜占庭</a><a href="#gothic">哥特</a><a href="#early-ren">早期文復</a><a href="#high-ren">盛期文復</a><a href="#venice">威尼斯</a><a href="#north-ren">北方文復</a><a href="#baroque">巴洛克</a><a href="#rococo">洛可可</a><a href="#neoclassic">新古典</a><a href="#romantic">浪漫</a><a href="#realism">現實</a><a href="#impression">印象</a><a href="#post-impression">後印象</a><a href="#modern">現代</a></nav>
@@ -344,13 +359,17 @@
         <span class="meta">羅伯特·德勞內 · 1912年<br>倫敦泰特現代美術館</span></li><li><a href="/zh-hant/works/marc-the-fate-of-the-animals/">動物的命運</a>
         <span class="meta">弗朗茨·馬爾克 · 1913年<br>巴塞爾美術館</span></li><li><a href="/zh-hant/works/klee-red-balloon/">紅氣球</a>
         <span class="meta">保羅·克利 · 1922年<br>紐約古根海姆博物館</span></li><li><a href="/zh-hant/works/klimt-the-kiss/">吻</a>
-        <span class="meta">古斯塔夫·克里姆特 · 1907–1908年<br>維也納美景宮</span></li></ul>
+        <span class="meta">古斯塔夫·克里姆特 · 約1907–1909年<br>維也納美景宮</span></li></ul>
     </section>
+    <aside class="app-line">
+    <img src="/apple-touch-icon.png" alt="" width="48" height="48" loading="lazy">
+    <div><strong>畫海 · iPhone</strong><p>收藏喜愛的作品，離線也能看畫。</p></div>
+    <div class="app-download"><a href="https://apps.apple.com/app/apple-store/id6832430652?pt=129738547&amp;ct=geo-zh-hant-works&amp;mt=8">在 App Store 下載 <span aria-hidden="true">↗</span></a><small class="store-hint">也可在 App Store 搜尋「畫海」。</small></div>
+  </aside>
     <nav><a href="/zh-hant/periods/">西洋藝術史年表</a>
     <a href="/zh-hant/works/">西洋名畫與雕塑圖錄</a>
     
     <a href="/?lang=zh-Hant">在畫海中開啟</a></nav>
-    <nav><span class="lang-switch" aria-label="Language"><a href="/works/" hreflang="en">EN</a> · <a href="/ja/works/" hreflang="ja">日本語</a> · <a href="/zh/works/" hreflang="zh-Hans">简体中文</a> · <strong aria-current="true">繁體中文</strong> · <a href="/de/works/" hreflang="de">Deutsch</a> · <a href="/fr/works/" hreflang="fr">Français</a> · <a href="/es/works/" hreflang="es">Español</a> · <a href="/it/works/" hreflang="it">Italiano</a> · <a href="/ko/works/" hreflang="ko">한국어</a></span></nav>
   </main>
   <footer><span>畫海 · <time datetime="2026-12-29">2026-12-29</time></span><a href="/privacy-zh-Hant.html">隱私權</a></footer>
 </body>

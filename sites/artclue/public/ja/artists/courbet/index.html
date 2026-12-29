@@ -26,7 +26,10 @@
   <meta name="twitter:description" content="ギュスターヴ・クールベ (1819–1877): 気骨あふれる写実主義の旗手です。見たことがないから天使は描けない、と堂々と言い放ちました。">
   <meta name="twitter:image" content="https://artclue.ferecord.com/images/optimized/burial-at-ornans-53a0e5446f6c.display.webp">
   <link rel="icon" type="image/png" href="/favicon.png">
-  <link rel="stylesheet" href="/de/guide.css">
+  <meta name="theme-color" content="#07090d">
+  <script>try{const t=JSON.parse(localStorage.getItem("aha.theme"));if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch{}</script>
+  <link rel="stylesheet" href="/guides/site.css">
+  <script defer src="/guides/menu.js"></script>
   
   
   <script src="/guides/referral.js" defer></script>
@@ -34,22 +37,26 @@
 </head>
 <body>
   <a class="skip" href="#main">本文へスキップ</a>
-  <header>
-    <a class="brand" href="/?lang=ja">Artclue</a>
-    <div class="header-links">
-      <a href="/guides/">英語ガイド</a>
-      <a href="/ja/periods/">18の時代</a>
-      <a href="/ja/readings/">12の比較読み物</a>
-      <a href="/ja/museums/">美術館</a>
-      <a href="/ja/artists/">画家</a>
-      <a href="/ja/works/">名画一覧</a>
-      <a href="/ja/videos/">解説動画</a>
-      <span class="lang-switch" aria-label="Language"><a href="/artists/courbet/" hreflang="en">EN</a> · <strong aria-current="true">日本語</strong> · <a href="/zh/artists/courbet/" hreflang="zh-Hans">简体中文</a></span>
-      <a href="/?lang=ja">図鑑を開く ↗</a>
+  <header class="site-bar">
+    <div class="site-row">
+      <a class="brand" href="/?lang=ja">Artclue</a>
+      <nav class="site-nav"><a href="/ja/works/">作品</a><a href="/ja/periods/">年表</a><a href="/ja/artists/" aria-current="true">芸術家</a><a href="/ja/museums/">美術館</a><a href="/ja/readings/">読み比べ</a><a href="/ja/videos/">動画</a></nav>
+      <a class="store-badge" href="https://apps.apple.com/jp/app/apple-store/id6832430652?ppid=2ce76946-3c04-49e2-b69b-827f4e38e420&amp;pt=129738547&amp;ct=geo-ja-artists&amp;mt=8"><img src="/guides/app-store/ja.svg" height="40" alt="App Store からダウンロード"></a>
+      <details class="site-menu">
+        <summary aria-label="メニュー"><span>日本語</span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></summary>
+        <div class="site-panel">
+          <nav><a href="/ja/works/">作品</a><a href="/ja/periods/">年表</a><a href="/ja/artists/" aria-current="true">芸術家</a><a href="/ja/museums/">美術館</a><a href="/ja/readings/">読み比べ</a><a href="/ja/videos/">動画</a></nav>
+          
+          <div class="lang-switch"><a href="/artists/courbet/" lang="en" hreflang="en">English</a><strong aria-current="true" lang="ja">日本語</strong><a href="/zh/artists/courbet/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></div>
+        </div>
+      </details>
     </div>
   </header>
   <main id="main">
-    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/?lang=ja">Artclue</a> / <a href="/ja/artists/">67人の画家</a> / <span>ギュスターヴ・クールベ</span></nav>
+    <div class="pathbar">
+      <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/?lang=ja">Artclue</a><a href="/ja/artists/">67人の画家</a></nav>
+      <a class="atlas-link" href="/?lang=ja#who-courbet">図鑑で見る <span aria-hidden="true">↗</span></a>
+    </div>
     
           <p class="eyebrow">画家 · 1819–1877</p>
           <h1>ギュスターヴ・クールベ</h1>
@@ -58,7 +65,6 @@
           <div class="actions">
             <a class="button" href="/?lang=ja#who-courbet">関係図でギュスターヴ・クールベを見る</a>
             <a class="button secondary" href="/ja/periods/realism/">時代：写実主義</a>
-            <a class="button secondary" href="https://apps.apple.com/jp/app/apple-store/id6832430652?ppid=2ce76946-3c04-49e2-b69b-827f4e38e420&amp;pt=129738547&amp;ct=geo-ja-artists&amp;mt=8">iPhone版を見る</a>
           </div>
           <div class="table-wrap">
             <table class="facts-table">
@@ -103,6 +109,11 @@
                         </article>
                   </div>
                 </section>
+    <aside class="app-line">
+    <img src="/apple-touch-icon.png" alt="" width="48" height="48" loading="lazy">
+    <div><strong>Artclue · iPhone</strong><p>好きな作品を保存して、オフラインでも鑑賞できます。</p></div>
+    <div class="app-download"><a href="https://apps.apple.com/jp/app/apple-store/id6832430652?ppid=2ce76946-3c04-49e2-b69b-827f4e38e420&amp;pt=129738547&amp;ct=geo-ja-artists&amp;mt=8">App Store からダウンロード <span aria-hidden="true">↗</span></a><small class="store-hint">App Store で「Artclue」と検索することもできます。</small></div>
+  </aside>
     <nav aria-label="Explore Artclue">
       <a href="/guides/">西洋美術史ガイド (EN)</a>
       <a href="/ja/periods/">18の時代区分</a>
@@ -113,7 +124,6 @@
       <a href="/ja/videos/">名画ミステリー解説動画</a>
       <a href="/?lang=ja">インタラクティブ図鑑</a>
     </nav>
-    
   </main>
   <footer><span>Artclue · 名画と西洋美術史のインタラクティブ図鑑 · <time datetime="2026-12-29">2026-12-29</time></span><a href="/privacy-en.html">プライバシー・お問い合わせ</a></footer>
 </body>

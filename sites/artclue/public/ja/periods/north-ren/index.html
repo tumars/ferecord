@@ -26,7 +26,10 @@
   <meta name="twitter:description" content="北方ルネサンス (約15 – 16世紀): イタリアの人々が古代ギリシャ彫刻や壮大な構図に魅せられたころ、アルプス以北の画家たちは虫眼鏡をかけたように世界を見つめました。一本のまつ毛、真鍮のシャンデリアに宿る微光、卓上の日用品の…">
   <meta name="twitter:image" content="https://artclue.ferecord.com/images/optimized/arnolfini-portrait-2719dfb1d5cb.display.webp">
   <link rel="icon" type="image/png" href="/favicon.png">
-  <link rel="stylesheet" href="/de/guide.css">
+  <meta name="theme-color" content="#07090d">
+  <script>try{const t=JSON.parse(localStorage.getItem("aha.theme"));if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch{}</script>
+  <link rel="stylesheet" href="/guides/site.css">
+  <script defer src="/guides/menu.js"></script>
   
   
   <script src="/guides/referral.js" defer></script>
@@ -34,22 +37,26 @@
 </head>
 <body>
   <a class="skip" href="#main">本文へスキップ</a>
-  <header>
-    <a class="brand" href="/?lang=ja">Artclue</a>
-    <div class="header-links">
-      <a href="/guides/">英語ガイド</a>
-      <a href="/ja/periods/">18の時代</a>
-      <a href="/ja/readings/">12の比較読み物</a>
-      <a href="/ja/museums/">美術館</a>
-      <a href="/ja/artists/">画家</a>
-      <a href="/ja/works/">名画一覧</a>
-      <a href="/ja/videos/">解説動画</a>
-      <span class="lang-switch" aria-label="Language"><a href="/periods/north-ren/" hreflang="en">EN</a> · <strong aria-current="true">日本語</strong> · <a href="/zh/periods/north-ren/" hreflang="zh-Hans">简体中文</a></span>
-      <a href="/?lang=ja">図鑑を開く ↗</a>
+  <header class="site-bar">
+    <div class="site-row">
+      <a class="brand" href="/?lang=ja">Artclue</a>
+      <nav class="site-nav"><a href="/ja/works/">作品</a><a href="/ja/periods/" aria-current="true">年表</a><a href="/ja/artists/">芸術家</a><a href="/ja/museums/">美術館</a><a href="/ja/readings/">読み比べ</a><a href="/ja/videos/">動画</a></nav>
+      <a class="store-badge" href="https://apps.apple.com/jp/app/apple-store/id6832430652?ppid=75db608a-8ef6-4310-a022-f19bdc173839&amp;pt=129738547&amp;ct=geo-ja-timeline&amp;mt=8"><img src="/guides/app-store/ja.svg" height="40" alt="App Store からダウンロード"></a>
+      <details class="site-menu">
+        <summary aria-label="メニュー"><span>日本語</span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></summary>
+        <div class="site-panel">
+          <nav><a href="/ja/works/">作品</a><a href="/ja/periods/" aria-current="true">年表</a><a href="/ja/artists/">芸術家</a><a href="/ja/museums/">美術館</a><a href="/ja/readings/">読み比べ</a><a href="/ja/videos/">動画</a></nav>
+          
+          <div class="lang-switch"><a href="/periods/north-ren/" lang="en" hreflang="en">English</a><strong aria-current="true" lang="ja">日本語</strong><a href="/zh/periods/north-ren/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></div>
+        </div>
+      </details>
     </div>
   </header>
   <main id="main">
-    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/?lang=ja">Artclue</a> / <a href="/ja/periods/">18の時代区分</a> / <span>北方ルネサンス</span></nav>
+    <div class="pathbar">
+      <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/?lang=ja">Artclue</a><a href="/ja/periods/">18の時代区分</a></nav>
+      <a class="atlas-link" href="/?lang=ja#p-north-ren">図鑑で見る <span aria-hidden="true">↗</span></a>
+    </div>
     
           <p class="eyebrow">全18時代中の第10期 · 約15 – 16世紀</p>
           <h1>北方ルネサンス</h1>
@@ -60,17 +67,19 @@
                   </figure>
             <div>
               <p class="lead">イタリアの人々が古代ギリシャ彫刻や壮大な構図に魅せられたころ、アルプス以北の画家たちは虫眼鏡をかけたように世界を見つめました。一本のまつ毛、真鍮のシャンデリアに宿る微光、卓上の日用品の一つひとつに、緻密な手業と時代の暗号が息づいています。</p>
+              
               <ul class="tags"><li>油彩技法</li><li>細部の写実</li><li>象徴物</li><li>宗教改革</li></ul>
               <div class="actions">
-                <a class="button" href="/?lang=ja#p-north-ren">図鑑で「北方ルネサンス」を見る</a>
-                <a class="button secondary" href="/?lang=ja#chronology">年表で時代を確認</a>
-                <a class="button secondary" href="https://apps.apple.com/jp/app/apple-store/id6832430652?ppid=75db608a-8ef6-4310-a022-f19bdc173839&amp;pt=129738547&amp;ct=geo-ja-timeline&amp;mt=8">iPhone版を見る</a>
-              </div>
+      <a class="button" href="/?lang=ja#p-north-ren">図鑑で「北方ルネサンス」を見る</a>
+      <a class="button secondary" href="/?lang=ja#chronology">年表で時代を確認</a>
+    </div>
             </div>
           </div>
           <section class="reading">
             <h2>ガラスのわずかな反射や一筋の毛並みの質感が、なぜ現実以上に確かな手触りを画面に与えるのでしょうか？</h2>
             <ul><li>ネーデルラントのヤン・ファン・エイクは乾きの遅い透明な油彩技法を円熟させ、薄い絵具を何層も塗り重ねることで、板絵に宝石のような輝きをもたらしました。</li><li>部屋にさりげなく置かれた子犬や脱ぎ捨てられた履物、鏡や蝋燭は単なる静物ではなく、当時の人々なら一目で読み取れる宗教的・道徳的な寓意を帯びていることが少なくありません。</li><li>1517年に宗教改革が北方を席巻すると、プロテスタントの教会は聖像を掲げなくなり、宗教画の注文は急減しました。その一方で、肖像画や風俗画、風景画がめざましく栄える契機ともなりました。</li></ul>
+            
+            
             <h2>視覚のしくみ：透明な油絵具を何層も重ねると、なぜ画面の内側から光るように見えるのでしょうか？</h2>
                    <p>ネーデルラントの画家たちが得意としたのは「グレーズ」と呼ばれる技法です。明るい白の下地の上に半透明の油絵具を薄く塗り重ねると、光が絵具の層を通り抜けて下地で反射し、パレットで混ぜるよりずっと深く澄んだ色調が生まれます。ただし層を増やせば全体は暗くもなるため、実際の制作では不透明な絵具も柔軟に使い分け、ビロードの深い影と真珠のハイライトを両立させました。</p>
                    <p><em>Artclueのインタラクティブ図解：</em> 塗りのない状態から多層へと増やしていき、明るい下地がどう透けて見え続けるか、また色がどう深みを増すか確かめてみましょう。 <a href="/?lang=ja#p-north-ren">図解を動かして体験する →</a></p>
@@ -166,6 +175,11 @@
             <a href="/ja/periods/">18の時代一覧</a>
             <a href="/ja/periods/baroque/">次の時代：バロック →</a>
           </nav>
+    <aside class="app-line">
+    <img src="/apple-touch-icon.png" alt="" width="48" height="48" loading="lazy">
+    <div><strong>Artclue · iPhone</strong><p>好きな作品を保存して、オフラインでも鑑賞できます。</p></div>
+    <div class="app-download"><a href="https://apps.apple.com/jp/app/apple-store/id6832430652?ppid=75db608a-8ef6-4310-a022-f19bdc173839&amp;pt=129738547&amp;ct=geo-ja-timeline&amp;mt=8">App Store からダウンロード <span aria-hidden="true">↗</span></a><small class="store-hint">App Store で「Artclue」と検索することもできます。</small></div>
+  </aside>
     <nav aria-label="Explore Artclue">
       <a href="/guides/">西洋美術史ガイド (EN)</a>
       <a href="/ja/periods/">18の時代区分</a>
@@ -176,7 +190,6 @@
       <a href="/ja/videos/">名画ミステリー解説動画</a>
       <a href="/?lang=ja">インタラクティブ図鑑</a>
     </nav>
-    
   </main>
   <footer><span>Artclue · 名画と西洋美術史のインタラクティブ図鑑 · <time datetime="2026-12-29">2026-12-29</time></span><a href="/privacy-en.html">プライバシー・お問い合わせ</a></footer>
 </body>

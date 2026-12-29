@@ -38,7 +38,10 @@
   <meta name="twitter:description" content="Myron · Um 450 v. Chr. · Verloren. Weder Original noch Kopie blieben erhalten – allein ein antikes Gedicht hält diesen griechischen Läufer noch in Bewegung.">
   <meta name="twitter:image" content="https://artclue.ferecord.com/og-artclue.jpg">
   <link rel="icon" type="image/png" href="/favicon.png">
-  <link rel="stylesheet" href="/de/guide.css">
+  <meta name="theme-color" content="#07090d">
+  <script>try{const t=JSON.parse(localStorage.getItem("aha.theme"));if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch{}</script>
+  <link rel="stylesheet" href="/guides/site.css">
+  <script defer src="/guides/menu.js"></script>
   <link rel="stylesheet" href="/guides/catalogue.css">
   
   <script src="/guides/referral.js" defer></script>
@@ -46,25 +49,37 @@
 </head>
 <body>
   <a class="skip" href="#main">Zum Inhalt</a>
-  <header><a class="brand" href="/?lang=de">Artclue</a>
-    <div class="header-links"><a href="/de/periods/">Zeitleiste der Kunstgeschichte</a>
-    <a href="/de/works/">Gemälde und Skulpturen nach Epochen</a>
-    <a href="/de/">Kunstführer</a>
-    <a href="/?lang=de">In Artclue öffnen</a></div>
+  <header class="site-bar">
+    <div class="site-row">
+      <a class="brand" href="/?lang=de">Artclue</a>
+      <nav class="site-nav"><a href="/de/works/" aria-current="true">Werke</a><a href="/de/periods/">Zeitleiste</a><a href="/de/">Kunstführer</a></nav>
+      <a class="store-badge" href="https://apps.apple.com/app/apple-store/id6832430652?pt=129738547&amp;ct=geo-de-works&amp;mt=8"><img src="/guides/app-store/de.svg" height="40" alt="Im App Store laden"></a>
+      <details class="site-menu">
+        <summary aria-label="Menü"><span>Deutsch</span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></summary>
+        <div class="site-panel">
+          <nav><a href="/de/works/" aria-current="true">Werke</a><a href="/de/periods/">Zeitleiste</a><a href="/de/">Kunstführer</a></nav>
+          
+          <div class="lang-switch"><a href="/works/myron-3/" lang="en" hreflang="en">English</a><a href="/ja/works/myron-3/" lang="ja" hreflang="ja">日本語</a><a href="/zh/works/myron-3/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="/zh-hant/works/myron-3/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><strong aria-current="true" lang="de">Deutsch</strong><a href="/fr/works/myron-3/" lang="fr" hreflang="fr">Français</a><a href="/es/works/myron-3/" lang="es" hreflang="es">Español</a><a href="/it/works/myron-3/" lang="it" hreflang="it">Italiano</a><a href="/ko/works/myron-3/" lang="ko" hreflang="ko">한국어</a></div>
+        </div>
+      </details>
+    </div>
   </header>
   <main id="main">
-    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/?lang=de">Artclue</a> / <a href="/de/works/">Gemälde und Skulpturen nach Epochen</a> / <span>Der Läufer Ladas</span></nav>
+    <div class="pathbar">
+      <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/?lang=de">Artclue</a><a href="/de/works/">Gemälde und Skulpturen nach Epochen</a></nav>
+      <a class="atlas-link" href="/?lang=de#work-myron-3">Interaktive Ansicht <span aria-hidden="true">↗</span></a>
+    </div>
     
       <article>
-        <p class="eyebrow"><a href="/de/works/#greece">Das Alte Griechenland</a></p>
-        <h1>Der Läufer Ladas</h1>
-        <div class="reading">
+        <div class="work-opening text-only">
           
-          <div><p><strong>Myron</strong> · Um 450 v. Chr.</p>
+          <div class="work-label">
+            <p class="eyebrow"><a href="/de/works/#greece">Das Alte Griechenland</a></p>
+            <h1>Der Läufer Ladas</h1>
+            <p><strong>Myron</strong> · Um 450 v. Chr.</p>
             <p class="meta">Bronze · Verloren</p>
             <p class="lead">Weder Original noch Kopie blieben erhalten – allein ein antikes Gedicht hält diesen griechischen Läufer noch in Bewegung.</p><div class="actions">
     <a class="button" href="/?lang=de#work-myron-3">In Artclue öffnen</a>
-    <a class="button secondary" href="https://apps.apple.com/app/apple-store/id6832430652?pt=129738547&amp;ct=geo-de-works&amp;mt=8">App Store ↗</a>
   </div></div>
         </div>
         <div class="reading"><p>Von diesem Werk ist weder eine Steinkopie noch eine spätere Rekonstruktionszeichnung überliefert. Die um 450 v. Chr. von Myron gegossene Bronzestatue ging verloren; heute nähern wir uns ihr allein über ein Gedicht aus der „Griechischen Anthologie“. Darin beschreibt der Autor genau die Laufhaltung des Ladas in seiner Gier nach dem Siegeskranz. Dass eine unbewegte Bronze den unmittelbar nächsten Bewegungsimpuls vor Augen führte, machte ihren Ruhm in der Antike aus.</p><p>Ein Gedicht ersetzt allerdings keine archäologische Bauzeichnung. Da bislang kein Bildzeugnis sicher mit ihr verbunden werden kann, bleiben Schrittweite und Armhaltung des Ladas nicht rekonstruierbar. Liest man die Verse jedoch wie den Augenzeugenbericht eines antiken Betrachters, öffnet sich ein Fenster in das damalige Sehen. Tempo, Atem und der Hunger nach dem Sieg überdauern so im Wort.</p></div>
@@ -74,11 +89,15 @@
   </section>
         <section class="reading"><h2>Aus derselben Epoche</h2><ul><li><a href="/de/works/discobolus/">Diskuswerfer</a> · Myron</li><li><a href="/de/works/parthenon/">Parthenon</a> · Iktinos und Kallikrates; Phidias leitete die Bildhauerarbeiten</li><li><a href="/de/works/laocoon/">Laokoon</a> · Drei Bildhauer von Rhodos</li></ul></section>
       </article>
+    <aside class="app-line">
+    <img src="/apple-touch-icon.png" alt="" width="48" height="48" loading="lazy">
+    <div><strong>Artclue · iPhone</strong><p>Lieblingswerke speichern und offline ansehen.</p></div>
+    <div class="app-download"><a href="https://apps.apple.com/app/apple-store/id6832430652?pt=129738547&amp;ct=geo-de-works&amp;mt=8">Im App Store laden <span aria-hidden="true">↗</span></a><small class="store-hint">Oder im App Store nach „Artclue“ suchen.</small></div>
+  </aside>
     <nav><a href="/de/periods/">Zeitleiste der Kunstgeschichte</a>
     <a href="/de/works/">Gemälde und Skulpturen nach Epochen</a>
     <a href="/de/">Kunstführer</a>
     <a href="/?lang=de">In Artclue öffnen</a></nav>
-    <nav><span class="lang-switch" aria-label="Language"><a href="/works/myron-3/" hreflang="en">EN</a> · <a href="/ja/works/myron-3/" hreflang="ja">日本語</a> · <a href="/zh/works/myron-3/" hreflang="zh-Hans">简体中文</a> · <a href="/zh-hant/works/myron-3/" hreflang="zh-Hant">繁體中文</a> · <strong aria-current="true">Deutsch</strong> · <a href="/fr/works/myron-3/" hreflang="fr">Français</a> · <a href="/es/works/myron-3/" hreflang="es">Español</a> · <a href="/it/works/myron-3/" hreflang="it">Italiano</a> · <a href="/ko/works/myron-3/" hreflang="ko">한국어</a></span></nav>
   </main>
   <footer><span>Artclue · <time datetime="2026-12-29">2026-12-29</time></span><a href="/privacy-en.html">Datenschutz</a></footer>
 </body>

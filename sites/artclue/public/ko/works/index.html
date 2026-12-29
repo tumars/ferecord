@@ -38,7 +38,10 @@
   <meta name="twitter:description" content="아트클루에서는 작가와 시대에 따라 작품을 찾고, 제작 시기와 소장 미술관을 확인할 수 있습니다.">
   <meta name="twitter:image" content="https://artclue.ferecord.com/og-artclue.jpg">
   <link rel="icon" type="image/png" href="/favicon.png">
-  <link rel="stylesheet" href="/de/guide.css">
+  <meta name="theme-color" content="#07090d">
+  <script>try{const t=JSON.parse(localStorage.getItem("aha.theme"));if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch{}</script>
+  <link rel="stylesheet" href="/guides/site.css">
+  <script defer src="/guides/menu.js"></script>
   <link rel="stylesheet" href="/guides/catalogue.css">
   
   <script src="/guides/referral.js" defer></script>
@@ -46,14 +49,26 @@
 </head>
 <body>
   <a class="skip" href="#main">본문 바로가기</a>
-  <header><a class="brand" href="/?lang=ko">Artclue</a>
-    <div class="header-links"><a href="/ko/periods/">서양 미술사 연표</a>
-    <a href="/ko/works/">시대별 서양 명화와 조각</a>
-    
-    <a href="/?lang=ko">Artclue에서 보기</a></div>
+  <header class="site-bar">
+    <div class="site-row">
+      <a class="brand" href="/?lang=ko">Artclue</a>
+      <nav class="site-nav"><a href="/ko/works/" aria-current="true">작품</a><a href="/ko/periods/">연표</a></nav>
+      <a class="store-badge" href="https://apps.apple.com/app/apple-store/id6832430652?pt=129738547&amp;ct=geo-ko-works&amp;mt=8"><img src="/guides/app-store/ko.svg" height="40" alt="App Store에서 다운로드"></a>
+      <details class="site-menu">
+        <summary aria-label="메뉴"><span>한국어</span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></summary>
+        <div class="site-panel">
+          <nav><a href="/ko/works/" aria-current="true">작품</a><a href="/ko/periods/">연표</a></nav>
+          
+          <div class="lang-switch"><a href="/works/" lang="en" hreflang="en">English</a><a href="/ja/works/" lang="ja" hreflang="ja">日本語</a><a href="/zh/works/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="/zh-hant/works/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="/de/works/" lang="de" hreflang="de">Deutsch</a><a href="/fr/works/" lang="fr" hreflang="fr">Français</a><a href="/es/works/" lang="es" hreflang="es">Español</a><a href="/it/works/" lang="it" hreflang="it">Italiano</a><strong aria-current="true" lang="ko">한국어</strong></div>
+        </div>
+      </details>
+    </div>
   </header>
   <main id="main">
-    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/?lang=ko">Artclue</a> / <span>시대별 서양 명화와 조각</span></nav>
+    <div class="pathbar">
+      <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/?lang=ko">Artclue</a></nav>
+      <a class="atlas-link" href="/?lang=ko">도감에서 보기 <span aria-hidden="true">↗</span></a>
+    </div>
     
     <h1>시대별 서양 명화와 조각</h1><p class="lead">아트클루에서는 작가와 시대에 따라 작품을 찾고, 제작 시기와 소장 미술관을 확인할 수 있습니다.</p>
     <nav><a href="#prehistory">선사 시대</a><a href="#egypt">이집트</a><a href="#greece">그리스</a><a href="#rome">로마</a><a href="#byzantine">비잔티움</a><a href="#gothic">고딕</a><a href="#early-ren">초기 르네상스</a><a href="#high-ren">전성기 르네상스</a><a href="#venice">베네치아</a><a href="#north-ren">북유럽 르네상스</a><a href="#baroque">바로크</a><a href="#rococo">로코코</a><a href="#neoclassic">신고전주의</a><a href="#romantic">낭만주의</a><a href="#realism">현실</a><a href="#impression">인상</a><a href="#post-impression">후기 인상</a><a href="#modern">현대</a></nav>
@@ -344,13 +359,17 @@
         <span class="meta">로베르 들로네 · 1912년<br>런던 테이트 모던</span></li><li><a href="/ko/works/marc-the-fate-of-the-animals/">동물들의 운명</a>
         <span class="meta">프란츠 마르크 · 1913년<br>바젤 미술관</span></li><li><a href="/ko/works/klee-red-balloon/">빨간 풍선</a>
         <span class="meta">파울 클레 · 1922년<br>뉴욕 구겐하임 미술관</span></li><li><a href="/ko/works/klimt-the-kiss/">키스</a>
-        <span class="meta">구스타프 클림트 · 1907–1908년<br>빈 벨베데레 궁전 미술관</span></li></ul>
+        <span class="meta">구스타프 클림트 · 1907–1909년경<br>빈 벨베데레 궁전 미술관</span></li></ul>
     </section>
+    <aside class="app-line">
+    <img src="/apple-touch-icon.png" alt="" width="48" height="48" loading="lazy">
+    <div><strong>Artclue · iPhone</strong><p>좋아하는 작품을 저장하고 오프라인에서도 감상하세요.</p></div>
+    <div class="app-download"><a href="https://apps.apple.com/app/apple-store/id6832430652?pt=129738547&amp;ct=geo-ko-works&amp;mt=8">App Store에서 다운로드 <span aria-hidden="true">↗</span></a><small class="store-hint">App Store에서 ‘Artclue’를 검색해도 됩니다.</small></div>
+  </aside>
     <nav><a href="/ko/periods/">서양 미술사 연표</a>
     <a href="/ko/works/">시대별 서양 명화와 조각</a>
     
     <a href="/?lang=ko">Artclue에서 보기</a></nav>
-    <nav><span class="lang-switch" aria-label="Language"><a href="/works/" hreflang="en">EN</a> · <a href="/ja/works/" hreflang="ja">日本語</a> · <a href="/zh/works/" hreflang="zh-Hans">简体中文</a> · <a href="/zh-hant/works/" hreflang="zh-Hant">繁體中文</a> · <a href="/de/works/" hreflang="de">Deutsch</a> · <a href="/fr/works/" hreflang="fr">Français</a> · <a href="/es/works/" hreflang="es">Español</a> · <a href="/it/works/" hreflang="it">Italiano</a> · <strong aria-current="true">한국어</strong></span></nav>
   </main>
   <footer><span>Artclue · <time datetime="2026-12-29">2026-12-29</time></span><a href="/privacy-en.html">개인정보 처리방침</a></footer>
 </body>

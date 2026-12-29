@@ -45,11 +45,11 @@ The Artclue iPhone app includes text and images for offline reading. Download hi
 URL: https://artclue.ferecord.com/periods/prehistory/
 Interactive atlas: https://artclue.ferecord.com/?lang=en#p-prehistory
 
-Long before writing or cities existed, people carried torches into dark caves to paint charging bison and press handprints onto cold stone. Those images were never room ornaments; they were prayers, rituals, and tribal memory passed across generations.
+A painted cave wall, a figure small enough to hold and stones tall enough to walk between. These four examples of prehistoric art span thousands of years in Europe. How does the scale of each work change the way you see it?
 
-- Early scholars often explained cave paintings as “hunting magic”, assuming that picturing prey brought luck in the chase. Today, many researchers suspect prehistoric motives were far more complex.
-- Leaving daylight behind, squeezing through narrow fissures, and confronting towering beasts by flickering oil-lamp light gave the journey itself an aura of ritual awe.
-- Layered herds and stencilled handprints may also have served to teach younger generations about animal behaviour and migration—or simply to leave word that “we were here”.
+- At Lascaux, painted animals overlap. At Altamira, the curves of the rock give volume to the bodies of bison. We can still see how the painters used the cave surface.
+- The purpose of these images remains uncertain. Arrow-like marks on some animals led researchers to suggest a hunting ritual. Few figures bear those marks, so the theory explains only a small part of the evidence.
+- Another approach is to map which animals appear together and where they occur in a cave. Patterns in their placement give us clues, but the people who made the images left no written explanation.
 
 ### Ancient Egypt (About 3100 BC – 30 BC)
 URL: https://artclue.ferecord.com/periods/egypt/
@@ -237,13 +237,13 @@ Interactive visual diagram — The same grainstacks—why do they turn blue one 
 URL: https://artclue.ferecord.com/periods/post-impression/
 Interactive atlas: https://artclue.ferecord.com/?lang=en#p-post-impression
 
-“Post-Impressionism” was never a unified club—it was a label stitched around four solitary trailblazers after the fact. Paul Cézanne dismantled apples and mountains to their bones, Vincent van Gogh burned grief and joy into trembling strokes, Paul Gauguin chased flat colour and dream, and Georges Seurat dotted light like an optical scientist.
+Impressionists often painted how light changes a scene. Post-Impressionism brings together artists who took those experiments in different directions, from Cézanne’s search for solid form to van Gogh’s expressive brushwork.
 
-- They formed no collective and painted in wildly different manners; British critic Roger Fry coined “Post-Impressionism” in 1910 simply to title a London exhibition.
+- These artists shared no single style. The British critic Roger Fry used the term in 1910 for a London exhibition called Manet and the Post-Impressionists.
 - Cézanne painted Mont Sainte-Victoire over and over, reducing nature to interlocking solid planes that later opened the door to Cubism for Pablo Picasso and Georges Braque.
 - Van Gogh’s charged brushwork, Gauguin’s flattened colour zones, and Seurat’s optical dots crossed paths and propelled Western painting into the twentieth century.
 
-Interactive visual diagram — Beyond Impressionism: which road did each of these four misfits take?: Cézanne pursued structure, Van Gogh poured out emotion, Gauguin sought symbolism, and Seurat studied colour optics—intertwined paths rather than neat one-to-one precursors to later movements. Place pure colour dots side by side on canvas and step back: hues sometimes blend gently, sometimes clash more vibrantly, behaving quite differently from palette mixing—blue dots beside yellow do not automatically turn pure green.
+Interactive visual diagram — Four ways to build a picture with colour: Cézanne pursued structure, Van Gogh poured out emotion, Gauguin sought symbolism, and Seurat studied colour optics—intertwined paths rather than neat one-to-one precursors to later movements. Place pure colour dots side by side on canvas and step back: hues sometimes blend gently, sometimes clash more vibrantly, behaving quite differently from palette mixing—blue dots beside yellow do not automatically turn pure green.
 
 ### Modern Art (About 1905 – 1960s)
 URL: https://artclue.ferecord.com/periods/modern/
@@ -1205,7 +1205,7 @@ Using silkscreens to squeegee photographic images onto canvas over and over, War
 
 ### Venus of Willendorf — Unknown artist (c. 28,000 BCE)
 URL: https://artclue.ferecord.com/works/venus-of-willendorf/
-Period: Prehistoric Art · Medium: Limestone, approximately 11 cm high · Size: 11.1 cm high · Location: Natural History Museum, Vienna · Primary source: https://commons.wikimedia.org/wiki/File:Venus_von_Willendorf_01.jpg
+Period: Prehistoric Art · Medium: Limestone, approximately 11 cm high · Size: 11.1 cm high · Location: Natural History Museum, Vienna
 
 An 11 cm Ice Age figurine with no face—every ounce of stone goes into her generous curves.
 
@@ -1219,7 +1219,7 @@ Close looking:
 
 ### Lascaux cave paintings — Unknown artist (c. 17,000 BCE)
 URL: https://artclue.ferecord.com/works/lascaux/
-Period: Prehistoric Art · Medium: Mineral Pigments · Location: Dordogne, France · Primary source: https://commons.wikimedia.org/wiki/File:Lascaux_painting.jpg
+Period: Prehistoric Art · Medium: Mineral Pigments · Location: Dordogne, France · Reference: https://archeologie.culture.gouv.fr/lascaux/en/interpretations
 
 Wild horses, red deer, and aurochs overlap across dark cave walls—no one ever erased the past.
 
@@ -1233,7 +1233,7 @@ Close looking:
 
 ### Altamira cave paintings — Unknown artist (c. 15,000 BCE)
 URL: https://artclue.ferecord.com/works/altamira/
-Period: Prehistoric Art · Medium: Ocher, charcoal · Location: Cantabria, Spain · Primary source: https://commons.wikimedia.org/wiki/File:9_Bisonte_Magdaleniense_pol%C3%ADcromo.jpg
+Period: Prehistoric Art · Medium: Ocher, charcoal · Location: Cantabria, Spain
 
 Why did European scholars dismiss these vivid Ice Age bison on a Spanish cave ceiling as a fake for twenty years?
 
@@ -1247,7 +1247,7 @@ Close looking:
 
 ### Stonehenge — Unknown artist (c. 3000 BCE – 2000 BCE)
 URL: https://artclue.ferecord.com/works/stonehenge/
-Period: Prehistoric Art · Medium: Megaliths · Location: Salisbury, UK · Primary source: https://commons.wikimedia.org/wiki/File:Stonehenge2007_07_30.jpg
+Period: Prehistoric Art · Medium: Megaliths · Location: Salisbury, UK
 
 A broken ring of giant stones on Salisbury Plain, aligned to the summer solstice sunrise for over four millennia.
 
@@ -1261,7 +1261,7 @@ Close looking:
 
 ### Pyramids of Giza — Unknown artist (c. 2560 BCE)
 URL: https://artclue.ferecord.com/works/giza-pyramids/
-Period: Ancient Egypt · Medium: Limestone · Location: Giza, Egypt · Primary source: https://commons.wikimedia.org/wiki/File:Pyramids_of_the_Giza_Necropolis.jpg
+Period: Ancient Egypt · Medium: Limestone · Location: Giza, Egypt
 
 Three pure geometric mountains on the desert's edge—ramps built to launch Egypt's pharaohs skyward.
 
@@ -1275,7 +1275,7 @@ Close looking:
 
 ### The Seated Scribe — Unknown artist (c. 2600 BCE – 2350 BCE)
 URL: https://artclue.ferecord.com/works/seated-scribe/
-Period: Ancient Egypt · Medium: Painted Limestone · Size: 53.7 cm high · Location: Louvre, Paris · Primary source: https://commons.wikimedia.org/wiki/File:Le_Scribe_accroupi_-_Mus%C3%A9e_du_Louvre_Antiquit%C3%A9s_%C3%A9gyptiennes_E_3023.jpg
+Period: Ancient Egypt · Medium: Painted Limestone · Size: 53.7 cm high · Location: Louvre, Paris
 
 Sealed inside an ancient Egyptian tomb, why does this limestone official look so startlingly alert?
 
@@ -1289,7 +1289,7 @@ Close looking:
 
 ### Abu Simbel Temple — Commissioned by Ramesses II (c. 1264 BCE)
 URL: https://artclue.ferecord.com/works/abu-simbel/
-Period: Ancient Egypt · Medium: Rock-cut architecture · Location: Nubia, Egypt · Primary source: https://commons.wikimedia.org/wiki/File:Abu_Simbel_Temple_May_30_2007.jpg
+Period: Ancient Egypt · Medium: Rock-cut architecture · Location: Nubia, Egypt
 
 Four twenty-metre pharaohs hewn straight from a sandstone cliff, turning an entire mountain into a throne.
 
@@ -1303,7 +1303,7 @@ Close looking:
 
 ### Discus Thrower — Myron (c. 450 BCE)
 URL: https://artclue.ferecord.com/works/discobolus/
-Period: Ancient Greece · Medium: Lost bronze original; surviving Roman marble copies · Size: 155 cm high · Location: Museo Nazionale Romano, Rome · Primary source: https://www.metmuseum.org/essays/roman-copies-of-greek-statues
+Period: Ancient Greece · Medium: Lost bronze original; surviving Roman marble copies · Size: 155 cm high · Location: Museo Nazionale Romano, Rome · Reference: https://www.metmuseum.org/essays/roman-copies-of-greek-statues
 
 Every muscle coiled at the brink of release—so why did the sculptor give him such a calm face?
 
@@ -1317,7 +1317,7 @@ Close looking:
 
 ### Parthenon — Ictinus and Callicrates; sculpture directed by Phidias (447 BCE – 432 BCE)
 URL: https://artclue.ferecord.com/works/parthenon/
-Period: Ancient Greece · Medium: Marble · Location: Acropolis of Athens · Primary source: https://commons.wikimedia.org/wiki/File:The_Parthenon_in_Athens.jpg
+Period: Ancient Greece · Medium: Marble · Location: Acropolis of Athens
 
 Ancient Greece's emblem of strict order has scarcely a single dead-straight line from base to columns.
 
@@ -1331,7 +1331,7 @@ Close looking:
 
 ### Laocoon — Three sculptors from Rhodes (c. 1st century BCE)
 URL: https://artclue.ferecord.com/works/laocoon/
-Period: Ancient Greece · Medium: Marble · Size: 242 cm high · Location: Musei Vaticani · Primary source: https://www.vaticannews.va/en/vatican-city/news/2024-05/segreti-musei-vaticani-braccio-laocoonte-ludwig-pollak-nogara.html
+Period: Ancient Greece · Medium: Marble · Size: 242 cm high · Location: Musei Vaticani · Reference: https://www.vaticannews.va/en/vatican-city/news/2024-05/segreti-musei-vaticani-braccio-laocoonte-ludwig-pollak-nogara.html
 
 No spilled blood, no drawn blades—just father and sons twisted into stone agony by two sea serpents.
 
@@ -1345,7 +1345,7 @@ Close looking:
 
 ### Venus de Milo — Traditionally attributed to Alexandros (c. 150–125 BCE)
 URL: https://artclue.ferecord.com/works/venus-de-milo/
-Period: Ancient Greece · Medium: Marble · Size: 202 cm high · Location: Louvre, Paris · Primary source: https://commons.wikimedia.org/wiki/File:V%C3%A9nus_de_Milo_-_Mus%C3%A9e_du_Louvre_AGER_LL_299_;_N_527_;_Ma_399.jpg
+Period: Ancient Greece · Medium: Marble · Size: 202 cm high · Location: Louvre, Paris · Reference: https://collections.louvre.fr/en/ark:/53355/cl010277627
 
 She lost both arms centuries ago—so why did her missing limbs make her the ultimate icon of classical grace?
 
@@ -1359,7 +1359,7 @@ Close looking:
 
 ### Pantheon — Reconstruction under Hadrian (c. 118 – 128 CE)
 URL: https://artclue.ferecord.com/works/pantheon/
-Period: Ancient Rome · Medium: Concrete, Brick · Location: Rome · Primary source: https://direzionemuseiroma.cultura.gov.it/en/pantheon/historical-background/
+Period: Ancient Rome · Medium: Concrete, Brick · Location: Rome · Reference: https://direzionemuseiroma.cultura.gov.it/en/pantheon/historical-background/
 
 Nearly two thousand years without steel rebar—how did Rome span a concrete dome 43 metres wide?
 
@@ -1373,7 +1373,7 @@ Close looking:
 
 ### Colosseum — Period of Vespasian and Titus (CE 70 – 80)
 URL: https://artclue.ferecord.com/works/colosseum/
-Period: Ancient Rome · Medium: Travertine, concrete · Location: Rome · Primary source: https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg
+Period: Ancient Rome · Medium: Travertine, concrete · Location: Rome
 
 Four tiers of rhythmic stone arches that once funnelled fifty thousand spectators towards blood and spectacle.
 
@@ -1387,7 +1387,7 @@ Close looking:
 
 ### Trajan’s Column — Unknown artist (CE 113)
 URL: https://artclue.ferecord.com/works/trajans-column/
-Period: Ancient Rome · Medium: Marble · Location: Rome · Primary source: https://commons.wikimedia.org/wiki/File:Trajan%27s_Column_HD.jpg
+Period: Ancient Rome · Medium: Marble · Location: Rome
 
 A marble victory column between two libraries, unrolling an emperor's campaign like a stone scroll.
 
@@ -1401,7 +1401,7 @@ Close looking:
 
 ### Arch of Constantine — Unknown artist (CE 315)
 URL: https://artclue.ferecord.com/works/arch-of-constantine/
-Period: Ancient Rome · Medium: Marble · Location: Rome · Primary source: https://commons.wikimedia.org/wiki/File:Arch_of_Constantine_(Rome)_-_South_side,_from_Via_triumphalis.jpg
+Period: Ancient Rome · Medium: Marble · Location: Rome
 
 Built in haste for a triumph, this arch borrows reliefs from earlier emperors to assemble its own imperial facade.
 
@@ -1415,7 +1415,7 @@ Close looking:
 
 ### Hagia Sophia — Anthemius and Isidore (532 – 537 CE)
 URL: https://artclue.ferecord.com/works/hagia-sophia/
-Period: Early Christianity and Byzantium · Medium: The Stone Breakers · Location: Istanbul · Primary source: https://commons.wikimedia.org/wiki/File:Hagia_Sophia_Mars_2013.jpg
+Period: Early Christianity and Byzantium · Medium: The Stone Breakers · Location: Istanbul
 
 Skipping traditional master masons, Justinian hired two mathematicians to suspend a colossal dome over a square hall.
 
@@ -1429,7 +1429,7 @@ Close looking:
 
 ### Emperor Justinian and his entourage — Unknown artist (c. CE 547)
 URL: https://artclue.ferecord.com/works/justinian-mosaic/
-Period: Early Christianity and Byzantium · Medium: Glass Mosaic · Size: 264 × 365 cm · Location: Church of San Vitale in Ravenna · Primary source: https://commons.wikimedia.org/wiki/File:Meister_von_San_Vitale_in_Ravenna_003.jpg
+Period: Early Christianity and Byzantium · Medium: Glass Mosaic · Size: 264 × 365 cm · Location: Church of San Vitale in Ravenna
 
 A rigid row of frontal stares—yet the haloed emperor at the centre may never have set foot in this city.
 
@@ -1443,7 +1443,7 @@ Close looking:
 
 ### Abbey Church of Saint-Denis — Unknown architects and craftspeople (reconstruction led by Abbot Suger) (1140s)
 URL: https://artclue.ferecord.com/works/saint-denis/
-Period: Romanesque and Gothic · Medium: Stone · Location: Suburbs of Paris · Primary source: https://commons.wikimedia.org/wiki/File:Saint-Denis_-_Fa%C3%A7ade.jpg
+Period: Romanesque and Gothic · Medium: Stone · Location: Suburbs of Paris
 
 Widely hailed as the first Gothic church, why does its front still look like a thick-walled fortress?
 
@@ -1457,7 +1457,7 @@ Close looking:
 
 ### Chartres Cathedral — Unknown artist (c. 1194 – 1220)
 URL: https://artclue.ferecord.com/works/chartres/
-Period: Romanesque and Gothic · Medium: Stone, stained glass · Location: Chartres, France · Primary source: https://commons.wikimedia.org/wiki/File:Facade_cathedral.jpg
+Period: Romanesque and Gothic · Medium: Stone, stained glass · Location: Chartres, France
 
 Step inside into near-darkness; as your eyes adjust, eight-hundred-year-old blue glass begins to glow.
 
@@ -1471,7 +1471,7 @@ Close looking:
 
 ### Notre Dame de Paris — Unknown artist (1163 – about 1345)
 URL: https://artclue.ferecord.com/works/notre-dame-paris/
-Period: Romanesque and Gothic · Medium: Stone · Location: Paris · Primary source: https://commons.wikimedia.org/wiki/File:Notre-Dame_de_Paris,_4_October_2017.jpg
+Period: Romanesque and Gothic · Medium: Stone · Location: Paris
 
 Built over two centuries and reopened after fire, Notre Dame has long ceased to be purely medieval.
 
@@ -1485,7 +1485,7 @@ Close looking:
 
 ### Lamentation — Giotto (c. 1305)
 URL: https://artclue.ferecord.com/works/giotto-lamentation/
-Period: Early Renaissance · Medium: Mural · Size: 200 × 185 cm · Location: Scrovegni Chapel, Padua · Primary source: https://www.wga.hu/html_m/g/giotto/padova/3christ/chris20.html
+Period: Early Renaissance · Medium: Mural · Size: 200 × 185 cm · Location: Scrovegni Chapel, Padua · Reference: https://www.wga.hu/html_m/g/giotto/padova/3christ/chris20.html
 
 Two mourners turn their heavy backs on us. Giotto brings sacred grief back down to solid earth.
 
@@ -1502,7 +1502,7 @@ Close looking:
 
 ### Holy Trinity — Masaccio (c. 1427)
 URL: https://artclue.ferecord.com/works/masaccio-trinity/
-Period: Early Renaissance · Medium: Fresco · Size: 667 × 317 cm · Location: Santa Maria Novella, Florence · Primary source: https://commons.wikimedia.org/wiki/File:Masaccio,_trinit%C3%A0.jpg
+Period: Early Renaissance · Medium: Fresco · Size: 667 × 317 cm · Location: Santa Maria Novella, Florence
 
 A flat church wall opens into a vaulted stone chapel—and Masaccio calculates it for where your feet stand.
 
@@ -1516,7 +1516,7 @@ Close looking:
 
 ### Dome of Florence Cathedral — Filippo Brunelleschi (1420 – 1436)
 URL: https://artclue.ferecord.com/works/florence-dome/
-Period: Early Renaissance · Medium: Brick, stone · Location: Florence · Primary source: https://commons.wikimedia.org/wiki/File:Florence_Duomo_from_Michelangelo_hill.jpg
+Period: Early Renaissance · Medium: Brick, stone · Location: Florence
 
 With no forest of timber scaffolding beneath, how did Brunelleschi lock this vast brick dome in mid-air?
 
@@ -1530,7 +1530,7 @@ Close looking:
 
 ### The Birth of Venus — Sandro Botticelli (c. 1485)
 URL: https://artclue.ferecord.com/works/birth-of-venus/
-Period: Early Renaissance · Medium: Tempera, canvas · Size: 172.5 × 278.5 cm · Location: Uffizi, Florence · Primary source: https://www.uffizi.it/en/artworks/birth-of-venus
+Period: Early Renaissance · Medium: Tempera, canvas · Size: 172.5 × 278.5 cm · Location: Uffizi, Florence · Reference: https://www.uffizi.it/en/artworks/birth-of-venus
 
 Despite its title, Venus is already drifting ashore—even the waves are painted as crisp, decorative patterns.
 
@@ -1547,7 +1547,7 @@ Close looking:
 
 ### Mona Lisa — Leonardo da Vinci (c. 1503–1519)
 URL: https://artclue.ferecord.com/works/mona-lisa/
-Period: Masters of the High Renaissance · Medium: Oil on poplar panel · Size: 77 × 53 cm · Location: Louvre, Paris · Primary source: https://collections.louvre.fr/ark:/53355/cl010062370
+Period: Masters of the High Renaissance · Medium: Oil on poplar panel · Size: 77 × 53 cm · Location: Louvre, Paris · Reference: https://collections.louvre.fr/ark:/53355/cl010062370
 
 She turns three-quarters to meet your eye—a lineless smile Leonardo da Vinci reworked for over a decade.
 
@@ -1564,7 +1564,7 @@ Close looking:
 
 ### The Last Supper — Leonardo da Vinci (c. 1495–1498)
 URL: https://artclue.ferecord.com/works/last-supper/
-Period: Masters of the High Renaissance · Medium: Tempera and oil on wall · Size: 460 × 880 cm · Location: Santa Maria delle Grazie, Milan · Primary source: https://commons.wikimedia.org/wiki/File:%C3%9Altima_Cena_-_Da_Vinci_5.jpg
+Period: Masters of the High Renaissance · Medium: Tempera and oil on wall · Size: 460 × 880 cm · Location: Santa Maria delle Grazie, Milan
 
 One sentence shakes the whole table—while every perspective line of ceiling and wall locks onto one calm face.
 
@@ -1578,7 +1578,7 @@ Close looking:
 
 ### David — Michelangelo Buonarroti (1501 – 1504)
 URL: https://artclue.ferecord.com/works/michelangelo-david/
-Period: Masters of the High Renaissance · Medium: Marble, about 5.2 meters high · Size: 517 cm high · Location: Accademia Gallery of Florence · Primary source: https://artsandculture.google.com/story/dAWBjX-EWTtdYA?hl=en
+Period: Masters of the High Renaissance · Medium: Marble, about 5.2 meters high · Size: 517 cm high · Location: Accademia Gallery of Florence · Reference: https://artsandculture.google.com/story/dAWBjX-EWTtdYA?hl=en
 
 Over five metres of marble—neither striking nor victorious, caught in the tense second before battle.
 
@@ -1592,7 +1592,7 @@ Close looking:
 
 ### Sistine Chapel ceiling painting — Michelangelo Buonarroti (1508 – 1512)
 URL: https://artclue.ferecord.com/works/sistine-ceiling/
-Period: Masters of the High Renaissance · Medium: Fresco · Location: Vatican City · Primary source: https://commons.wikimedia.org/wiki/File:Michelangelo_-_Creation_of_Adam_(cropped).jpg
+Period: Masters of the High Renaissance · Medium: Fresco · Location: Vatican City
 
 Those two famous reaching fingers are just one small panel at the heart of the Sistine Chapel ceiling.
 
@@ -1606,7 +1606,7 @@ Close looking:
 
 ### The School of Athens — Raphael (1509–1511)
 URL: https://artclue.ferecord.com/works/school-of-athens/
-Period: Masters of the High Renaissance · Medium: Fresco · Size: 500 × 770 cm · Location: Stanza della Segnatura, Vatican City · Primary source: https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura/scuola-di-atene.html
+Period: Masters of the High Renaissance · Medium: Fresco · Size: 500 × 770 cm · Location: Stanza della Segnatura, Vatican City · Reference: https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura/scuola-di-atene.html
 
 Thinkers across the ages crowd a grand hall—with Raphael's fellow artists slipped quietly among them.
 
@@ -1623,7 +1623,7 @@ Close looking:
 
 ### Venus of Urbino — Titian (1538)
 URL: https://artclue.ferecord.com/works/venus-of-urbino/
-Period: Venetian School · Medium: Oil on canvas · Size: 119 × 165.5 cm · Location: Uffizi, Florence · Primary source: https://commons.wikimedia.org/wiki/File:Tiziano_-_Venere_di_Urbino_-_Google_Art_Project.jpg
+Period: Venetian School · Medium: Oil on canvas · Size: 119 × 165.5 cm · Location: Uffizi, Florence
 
 The goddess of love belonged out in mythical wilds—so why did Titian move her into a Venetian bedroom?
 
@@ -1637,7 +1637,7 @@ Close looking:
 
 ### The Tempest — Giorgione (c. 1508)
 URL: https://artclue.ferecord.com/works/the-tempest/
-Period: Venetian School · Medium: Oil on canvas · Size: 82 × 73 cm · Location: Gallerie dell’Accademia, Venice · Primary source: https://commons.wikimedia.org/wiki/File:Giorgione_-_Das_Gewitter.jpg
+Period: Venetian School · Medium: Oil on canvas · Size: 82 × 73 cm · Location: Gallerie dell’Accademia, Venice
 
 Under a bruised sky, two figures face across a stream—a riddle Giorgione left unsolved for five centuries.
 
@@ -1651,7 +1651,7 @@ Close looking:
 
 ### The Arnolfini Portrait — Jan van Eyck (1434)
 URL: https://artclue.ferecord.com/works/arnolfini-portrait/
-Period: Northern Renaissance · Medium: Oil paint, oak board · Size: 82.2 × 60 cm · Location: National Gallery, London · Primary source: https://commons.wikimedia.org/wiki/File:The_Arnolfini_portrait_(1434).jpg
+Period: Northern Renaissance · Medium: Oil paint, oak board · Size: 82.2 × 60 cm · Location: National Gallery, London
 
 A convex mirror reveals unseen visitors at the door—and Jan van Eyck signs the wall like a witness.
 
@@ -1665,7 +1665,7 @@ Close looking:
 
 ### The Garden of Earthly Delights — Hieronymus Bosch (c. 1490 – 1510)
 URL: https://artclue.ferecord.com/works/garden-of-earthly-delights/
-Period: Northern Renaissance · Medium: Oil on panel, triptych · Size: 205.5 × 384.9 cm · Location: Prado Museum, Madrid · Primary source: https://commons.wikimedia.org/wiki/File:The_Garden_of_earthly_delights.jpg
+Period: Northern Renaissance · Medium: Oil on panel, triptych · Size: 205.5 × 384.9 cm · Location: Prado Museum, Madrid
 
 Shaped like a solemn church altarpiece, its three hinged panels spiral from Eden straight into burning Hell.
 
@@ -1679,7 +1679,7 @@ Close looking:
 
 ### Self-portrait at the age of twenty-eight — Albrecht Dürer (1500)
 URL: https://artclue.ferecord.com/works/durer-self-portrait-1500/
-Period: Northern Renaissance · Medium: Oil paint, wood board · Size: 67.1 × 48.9 cm · Location: Alte Pinakothek, Munich · Primary source: https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_1500_self-portrait_(High_resolution_and_detail).jpg
+Period: Northern Renaissance · Medium: Oil paint, wood board · Size: 67.1 × 48.9 cm · Location: Alte Pinakothek, Munich
 
 Symmetrical and dead-on—a pose reserved for Christ—claimed at twenty-eight by Albrecht Dürer for himself.
 
@@ -1693,7 +1693,7 @@ Close looking:
 
 ### The Ambassadors — Hans Holbein the Younger (1533)
 URL: https://artclue.ferecord.com/works/the-ambassadors/
-Period: Northern Renaissance · Medium: Oil paint, oak board · Size: 207 × 209 cm · Location: National Gallery, London · Primary source: https://commons.wikimedia.org/wiki/File:Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg
+Period: Northern Renaissance · Medium: Oil paint, oak board · Size: 207 × 209 cm · Location: National Gallery, London
 
 A bizarre smear floats at their feet—walk to the side and glance back to see its chilling true form.
 
@@ -1707,7 +1707,7 @@ Close looking:
 
 ### Hunters in the Snow — Pieter Bruegel the Elder (1565)
 URL: https://artclue.ferecord.com/works/hunters-in-the-snow/
-Period: Northern Renaissance · Medium: Oil paint, wood board · Size: 117 × 162 cm · Location: Kunsthistorisches Museum, Vienna · Primary source: https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg
+Period: Northern Renaissance · Medium: Oil paint, wood board · Size: 117 × 162 cm · Location: Kunsthistorisches Museum, Vienna
 
 No saints, no kings—for once, trudging backs and a frozen valley take centre stage.
 
@@ -1721,7 +1721,7 @@ Close looking:
 
 ### The Calling of Saint Matthew — Caravaggio (1599 – 1600)
 URL: https://artclue.ferecord.com/works/calling-of-saint-matthew/
-Period: Baroque · Medium: Oil on canvas · Size: 340 × 322 cm · Location: San Luigi dei Francesi, Rome · Primary source: https://commons.wikimedia.org/wiki/File:The_Calling_of_Saint_Matthew-Caravaggo_(1599-1600).jpg
+Period: Baroque · Medium: Oil on canvas · Size: 340 × 322 cm · Location: San Luigi dei Francesi, Rome
 
 A blade of light slices into a dim tax office—which man at the table is Christ summoning?
 
@@ -1735,7 +1735,7 @@ Close looking:
 
 ### The Ecstasy of Saint Teresa — Gian Lorenzo Bernini (1647 – 1652)
 URL: https://artclue.ferecord.com/works/ecstasy-of-saint-teresa/
-Period: Baroque · Medium: Marble, gilded bronze · Size: 350 cm high · Location: Santa Maria della Vittoria, Rome · Primary source: https://commons.wikimedia.org/wiki/File:Ecstasy_of_Saint_Teresa_September_2015-2a.jpg
+Period: Baroque · Medium: Marble, gilded bronze · Size: 350 cm high · Location: Santa Maria della Vittoria, Rome
 
 Solid marble billows into weightless cloud as Bernini turns an entire chapel into mid-air theatre.
 
@@ -1749,7 +1749,7 @@ Close looking:
 
 ### The Night Watch — Rembrandt van Rijn (1642)
 URL: https://artclue.ferecord.com/works/night-watch/
-Period: Baroque · Medium: Oil on canvas · Size: 379.5 × 453.5 cm · Location: Rijksmuseum, Amsterdam · Primary source: https://www.rijksmuseum.nl/en/collection/object/The-Night-Watch-Militia-Company-of-District-II-under-the-Command-of-Captain-Frans-Banninck-Cocq--3137deb45cd7765f9a76084a16c99544
+Period: Baroque · Medium: Oil on canvas · Size: 379.5 × 453.5 cm · Location: Rijksmuseum, Amsterdam · Reference: https://www.rijksmuseum.nl/en/collection/object/The-Night-Watch-Militia-Company-of-District-II-under-the-Command-of-Captain-Frans-Banninck-Cocq--3137deb45cd7765f9a76084a16c99544
 
 Paid for a neat group portrait, Rembrandt painted a noisy march—so how did a daylight scene become The Night Watch?
 
@@ -1766,7 +1766,7 @@ Close looking:
 
 ### Las Meninas — Diego Velázquez (1656)
 URL: https://artclue.ferecord.com/works/las-meninas/
-Period: Baroque · Medium: Oil on canvas · Size: 318 × 276 cm · Location: Prado Museum, Madrid · Primary source: https://www.museodelprado.es/actualidad/actividad/reencuentros-parada-v-una-corte-a-nuestro/9923c5c9-1156-4e95-a284-8689954e4222
+Period: Baroque · Medium: Oil on canvas · Size: 318 × 276 cm · Location: Prado Museum, Madrid · Reference: https://www.museodelprado.es/actualidad/actividad/reencuentros-parada-v-una-corte-a-nuestro/9923c5c9-1156-4e95-a284-8689954e4222
 
 You think you are looking at a royal court—until every pair of eyes in the room locks right onto you.
 
@@ -1783,7 +1783,7 @@ Close looking:
 
 ### Girl with a Pearl Earring — Johannes Vermeer (c. 1665)
 URL: https://artclue.ferecord.com/works/girl-with-a-pearl-earring/
-Period: Baroque · Medium: Oil on canvas · Size: 44.5 × 39 cm · Location: Mauritshuis, The Hague · Primary source: https://www.mauritshuis.nl/en/our-collection/artworks/670-girl-with-a-pearl-earring
+Period: Baroque · Medium: Oil on canvas · Size: 44.5 × 39 cm · Location: Mauritshuis, The Hague · Reference: https://www.mauritshuis.nl/en/our-collection/artworks/670-girl-with-a-pearl-earring
 
 She is no named noblewoman—and up close, her world-famous pearl does not even have an outline.
 
@@ -1799,7 +1799,7 @@ Close looking:
 
 ### The Swing — Jean-Honoré Fragonard (Circa 1767)
 URL: https://artclue.ferecord.com/works/the-swing/
-Period: Rococo · Medium: Oil on canvas · Size: 81 × 64.2 cm · Location: Wallace Collection, London · Primary source: https://commons.wikimedia.org/wiki/File:Fragonard,_The_Swing,_Wallace_Collection.jpg
+Period: Rococo · Medium: Oil on canvas · Size: 81 × 64.2 cm · Location: Wallace Collection, London
 
 A sunbeam catches a pink silk dress mid-flight—an innocent garden idyll hiding a cheeky Rococo joke.
 
@@ -1813,7 +1813,7 @@ Close looking:
 
 ### Pilgrimage to Cythera — Antoine Watteau (1717)
 URL: https://artclue.ferecord.com/works/pilgrimage-to-cythera/
-Period: Rococo · Medium: Oil on canvas · Size: 129 × 194 cm · Location: Louvre, Paris · Primary source: https://commons.wikimedia.org/wiki/File:L%27Embarquement_pour_Cyth%C3%A8re,_by_Antoine_Watteau,_from_C2RMF_retouched.jpg
+Period: Rococo · Medium: Oil on canvas · Size: 129 × 194 cm · Location: Louvre, Paris
 
 Finely dressed couples drift down to the shore at dusk—is this trip to the island of love an arrival or a farewell?
 
@@ -1827,7 +1827,7 @@ Close looking:
 
 ### The Oath of the Horatii — Jacques-Louis David (1784)
 URL: https://artclue.ferecord.com/works/oath-of-the-horatii/
-Period: Neoclassicism · Medium: Oil on canvas · Size: 330 × 425 cm · Location: Louvre, Paris · Primary source: https://commons.wikimedia.org/wiki/File:Jacques-Louis_David,_Le_Serment_des_Horaces.jpg
+Period: Neoclassicism · Medium: Oil on canvas · Size: 330 × 425 cm · Location: Louvre, Paris
 
 Commissioned by the French crown, this war painting skips the battlefield and gives half the stone hall to weeping.
 
@@ -1841,7 +1841,7 @@ Close looking:
 
 ### Death of Marat — Jacques-Louis David (1793)
 URL: https://artclue.ferecord.com/works/death-of-marat/
-Period: Neoclassicism · Medium: Oil on canvas · Size: 165 × 128 cm · Location: Royal Museums of Fine Arts of Belgium, Brussels · Primary source: https://commons.wikimedia.org/wiki/File:Death_of_Marat_by_David.jpg
+Period: Neoclassicism · Medium: Oil on canvas · Size: 165 × 128 cm · Location: Royal Museums of Fine Arts of Belgium, Brussels
 
 A bloody assassination in a medicinal bath, painted with the eerie stillness of a religious altarpiece.
 
@@ -1855,7 +1855,7 @@ Close looking:
 
 ### Napoleon Crossing the Alps — Jacques-Louis David (1801 – 1805)
 URL: https://artclue.ferecord.com/works/napoleon-crossing-the-alps/
-Period: Neoclassicism · Medium: Oil on canvas · Size: 259 × 221 cm · Location: Several versions; one at the Château de Malmaison · Primary source: https://commons.wikimedia.org/wiki/File:David_-_Napoleon_crossing_the_Alps_-_Malmaison1.jpg
+Period: Neoclassicism · Medium: Oil on canvas · Size: 259 × 221 cm · Location: Several versions; one at the Château de Malmaison
 
 He actually crossed the Alps on a mule—so why did David mount him on a rearing stallion?
 
@@ -1869,7 +1869,7 @@ Close looking:
 
 ### La Grande Odalisque — Jean-Auguste-Dominique Ingres (1814)
 URL: https://artclue.ferecord.com/works/grande-odalisque/
-Period: Neoclassicism · Medium: Oil on canvas · Size: 91 × 162 cm · Location: Louvre, Paris · Primary source: https://commons.wikimedia.org/wiki/File:Jean_Auguste_Dominique_Ingres,_La_Grande_Odalisque,_1814.jpg
+Period: Neoclassicism · Medium: Oil on canvas · Size: 91 × 162 cm · Location: Louvre, Paris
 
 Why did a master of Neoclassical draughtsmanship knowingly break anatomy to lengthen this reclining figure's back?
 
@@ -1883,7 +1883,7 @@ Close looking:
 
 ### The Raft of the Medusa — Théodore Géricault (1818 – 1819)
 URL: https://artclue.ferecord.com/works/raft-of-the-medusa/
-Period: Romanticism · Medium: Oil on canvas · Size: 491 × 716 cm · Location: Louvre, Paris · Primary source: https://commons.wikimedia.org/wiki/File:JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_(Museo_del_Louvre,_1818-19).jpg
+Period: Romanticism · Medium: Oil on canvas · Size: 491 × 716 cm · Location: Louvre, Paris
 
 Around 150 people set adrift, only 15 rescued—Géricault turned a national scandal into a monumental epic.
 
@@ -1897,7 +1897,7 @@ Close looking:
 
 ### May 3, 1808 — Francisco Goya (1814)
 URL: https://artclue.ferecord.com/works/third-of-may-1808/
-Period: Romanticism · Medium: Oil on canvas · Size: 268 × 347 cm · Location: Prado Museum, Madrid · Primary source: https://commons.wikimedia.org/wiki/File:El_Tres_de_Mayo,_by_Francisco_de_Goya,_from_Prado_thin_black_margin.jpg
+Period: Romanticism · Medium: Oil on canvas · Size: 268 × 347 cm · Location: Prado Museum, Madrid
 
 A row of faceless soldiers levels its rifles—and war painting loses its triumph and glory forever.
 
@@ -1911,7 +1911,7 @@ Close looking:
 
 ### Liberty Leading the People — Eugène Delacroix (1830)
 URL: https://artclue.ferecord.com/works/liberty-leading-the-people/
-Period: Romanticism · Medium: Oil on canvas · Size: 260 × 325 cm · Location: Louvre, Paris · Primary source: https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Delacroix_-_Le_28_Juillet._La_Libert%C3%A9_guidant_le_peuple.jpg
+Period: Romanticism · Medium: Oil on canvas · Size: 260 × 325 cm · Location: Louvre, Paris · Reference: https://collections.louvre.fr/en/ark:/53355/cl010065872
 
 No goddess floating in the clouds—she scrambles over rubble and corpses, leading Paris through gunsmoke.
 
@@ -1925,7 +1925,7 @@ Close looking:
 
 ### Wanderer above the Sea of Fog — Caspar David Friedrich (Circa 1818)
 URL: https://artclue.ferecord.com/works/wanderer-above-the-sea-of-fog/
-Period: Romanticism · Medium: Oil on canvas · Size: 94.8 × 74.8 cm · Location: Hamburger Kunsthalle, Hamburg · Primary source: https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg
+Period: Romanticism · Medium: Oil on canvas · Size: 94.8 × 74.8 cm · Location: Hamburger Kunsthalle, Hamburg
 
 This vast sea of fog exists nowhere on earth—it is an inner landscape pieced together in the studio.
 
@@ -1939,7 +1939,7 @@ Close looking:
 
 ### A Burial at Ornans — Gustave Courbet (1849 – 1850)
 URL: https://artclue.ferecord.com/works/burial-at-ornans/
-Period: Realism · Medium: Oil on canvas · Size: 315 × 668 cm · Location: Musée d’Orsay, Paris · Primary source: https://commons.wikimedia.org/wiki/File:Gustave_Courbet_-_A_Burial_at_Ornans_-_Google_Art_Project_2.jpg
+Period: Realism · Medium: Oil on canvas · Size: 315 × 668 cm · Location: Musée d’Orsay, Paris
 
 Over six metres wide—a scale reserved for history painting—given entirely to an ordinary village funeral.
 
@@ -1953,7 +1953,7 @@ Close looking:
 
 ### The Gleaners — Jean-François Millet (1857)
 URL: https://artclue.ferecord.com/works/the-gleaners/
-Period: Realism · Medium: Oil on canvas · Size: 83.5 × 110 cm · Location: Musée d’Orsay, Paris · Primary source: https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project_2.jpg
+Period: Realism · Medium: Oil on canvas · Size: 83.5 × 110 cm · Location: Musée d’Orsay, Paris
 
 Three peasant women quietly gathering leftover wheat—why did Paris conservatives see the guillotine in them?
 
@@ -1967,7 +1967,7 @@ Close looking:
 
 ### Luncheon on the Grass — Édouard Manet (1863)
 URL: https://artclue.ferecord.com/works/luncheon-on-the-grass/
-Period: Realism · Medium: Oil on canvas · Size: 208 × 264.5 cm · Location: Musée d’Orsay, Paris · Primary source: https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_Luncheon_on_the_Grass_-_Google_Art_Project.jpg
+Period: Realism · Medium: Oil on canvas · Size: 208 × 264.5 cm · Location: Musée d’Orsay, Paris
 
 Two suited Parisians picnic with a naked woman—the official Salon barred it on the spot.
 
@@ -1981,7 +1981,7 @@ Close looking:
 
 ### Olympia — Édouard Manet (1863)
 URL: https://artclue.ferecord.com/works/olympia/
-Period: Realism · Medium: Oil on canvas · Size: 130.5 × 191 cm · Location: Musée d’Orsay, Paris · Primary source: https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_Olympia_-_Google_Art_ProjectFXD.jpg
+Period: Realism · Medium: Oil on canvas · Size: 130.5 × 191 cm · Location: Musée d’Orsay, Paris
 
 Manet borrowed Titian's reclining pose, yet Paris saw no goddess—only a contemporary courtesan.
 
@@ -1995,7 +1995,7 @@ Close looking:
 
 ### Impression, Sunrise — Claude Monet (1872)
 URL: https://artclue.ferecord.com/works/impression-sunrise/
-Period: Impressionism · Medium: Oil on canvas · Size: 48 × 63 cm · Location: Musée Marmottan Monet, Paris · Primary source: https://commons.wikimedia.org/wiki/File:Monet_-_Impression,_Sunrise.jpg
+Period: Impressionism · Medium: Oil on canvas · Size: 48 × 63 cm · Location: Musée Marmottan Monet, Paris · Reference: https://www.marmottan.fr/en/collections/claude-monet/
 
 A misty dawn harbour that looked half-finished—a critic's scoffing review accidentally named a whole movement.
 
@@ -2009,7 +2009,7 @@ Close looking:
 
 ### Dance at Le Moulin de la Galette — Pierre-Auguste Renoir (1876)
 URL: https://artclue.ferecord.com/works/moulin-de-la-galette/
-Period: Impressionism · Medium: Oil on canvas · Size: 131 × 176 cm · Location: Musée d’Orsay, Paris · Primary source: https://commons.wikimedia.org/wiki/File:Auguste_Renoir_-_Dance_at_Le_Moulin_de_la_Galette_-_Mus%C3%A9e_d%27Orsay_RF_2739_(derivative_work_-_AutoContrast_edit_in_LCH_space).jpg
+Period: Impressionism · Medium: Oil on canvas · Size: 131 × 176 cm · Location: Musée d’Orsay, Paris
 
 No paid models, no formal dress—Renoir turned a breezy Montmartre Sunday into a monumental canvas.
 
@@ -2023,7 +2023,7 @@ Close looking:
 
 ### Dance class — Edgar Degas (Circa 1874)
 URL: https://artclue.ferecord.com/works/the-dance-class/
-Period: Impressionism · Medium: Oil on canvas · Size: 85 × 75 cm · Location: Musée d’Orsay, Paris · Primary source: https://commons.wikimedia.org/wiki/File:Edgar_Degas_-_La_Classe_de_danse.jpg
+Period: Impressionism · Medium: Oil on canvas · Size: 85 × 75 cm · Location: Musée d’Orsay, Paris
 
 Forget weightless stage spins: Degas lingered in the rehearsal room to catch dancers waiting, fidgeting, and off-guard.
 
@@ -2037,7 +2037,7 @@ Close looking:
 
 ### The Starry Night — Vincent Van Gogh (1889)
 URL: https://artclue.ferecord.com/works/starry-night/
-Period: Post-Impressionism · Medium: Oil on canvas · Size: 73.7 × 92.1 cm · Location: Museum of Modern Art, New York · Primary source: https://www.moma.org/collection/works/79802
+Period: Post-Impressionism · Medium: Oil on canvas · Size: 73.7 × 92.1 cm · Location: Museum of Modern Art, New York · Reference: https://www.moma.org/collection/works/79802
 
 No village stood outside his asylum window—Van Gogh built this surging night from memory in blue and yellow.
 
@@ -2054,7 +2054,7 @@ Close looking:
 
 ### Where do we come from? Who are we? Where are we going? — Paul Gauguin (1897 – 1898)
 URL: https://artclue.ferecord.com/works/where-do-we-come-from/
-Period: Post-Impressionism · Medium: Oil on canvas · Size: 139.1 × 374.6 cm · Location: Museum of Fine Arts, Boston · Primary source: https://commons.wikimedia.org/wiki/File:Paul_Gauguin_-_D%27ou_venons-nous.jpg
+Period: Post-Impressionism · Medium: Oil on canvas · Size: 139.1 × 374.6 cm · Location: Museum of Fine Arts, Boston
 
 No sunlit holiday Tahiti here: a brooding frieze of deep blues and greens holds a lifetime's questions.
 
@@ -2068,7 +2068,7 @@ Close looking:
 
 ### A Sunday Afternoon on the Island of La Grande Jatte — Georges Seurat (1884 – 1886)
 URL: https://artclue.ferecord.com/works/la-grande-jatte/
-Period: Post-Impressionism · Medium: Oil on canvas · Size: 207.6 × 308 cm · Location: Art Institute of Chicago · Primary source: https://archive.artic.edu/seurat/seurat_themes.html
+Period: Post-Impressionism · Medium: Oil on canvas · Size: 207.6 × 308 cm · Location: Art Institute of Chicago · Reference: https://www.artic.edu/artworks/27992/a-sunday-on-la-grande-jatte-1884
 
 A sunny Sunday picnic outside Paris—so why does everyone on the riverbank look frozen on pause?
 
@@ -2082,7 +2082,7 @@ Close looking:
 
 ### The Scream — Edvard Munch (1893)
 URL: https://artclue.ferecord.com/works/the-scream/
-Period: Modern Art · Medium: Tempera, crayons, cardboard · Size: 91 × 73.5 cm · Location: National Museum Oslo · Primary source: https://commons.wikimedia.org/wiki/File:Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg
+Period: Modern Art · Medium: Tempera, crayons, cardboard · Size: 91 × 73.5 cm · Location: National Museum Oslo
 
 A face collapses into hollows, sea and hills ripple—Edvard Munch painted panic striking from nowhere, not a view.
 
@@ -2096,7 +2096,7 @@ Close looking:
 
 ### Les Demoiselles d’Avignon — Pablo Picasso (1907)
 URL: https://artclue.ferecord.com/works/les-demoiselles-d-avignon/
-Period: Modern Art · Medium: Oil on canvas · Size: 243.9 × 233.7 cm · Location: Museum of Modern Art, New York
+Period: Modern Art · Medium: Oil on canvas · Size: 243.9 × 233.7 cm · Location: Museum of Modern Art, New York · Reference: https://zh.wikipedia.org/zh-cn/%E4%BA%9E%E7%B6%AD%E8%BE%B2%E7%9A%84%E5%B0%91%E5%A5%B3
 
 Five bodies and a curtain shattered into jagged shards—Picasso used this canvas to dismantle classical perspective.
 
@@ -2110,7 +2110,7 @@ Close looking:
 
 ### Dance — Henri Matisse (1910)
 URL: https://artclue.ferecord.com/works/matisse-dance/
-Period: Modern Art · Medium: Oil on canvas · Size: 260 × 391 cm · Location: St. Petersburg Hermitage Museum · Primary source: https://commons.wikimedia.org/wiki/File:Matissedance.jpg
+Period: Modern Art · Medium: Oil on canvas · Size: 260 × 391 cm · Location: St. Petersburg Hermitage Museum
 
 Just red, blue, and green with zero shadows—five leaping figures set an entire stairwell spinning.
 
@@ -2124,7 +2124,7 @@ Close looking:
 
 ### Fountain — Marcel Duchamp (1917)
 URL: https://artclue.ferecord.com/works/fountain/
-Period: Modern Art · Medium: Readymade urinal · Location: The original has been lost, but there are copies · Primary source: https://commons.wikimedia.org/wiki/File:Marcel_Duchamp,_1917,_Fountain,_photograph_by_Alfred_Stieglitz.jpg
+Period: Modern Art · Medium: Readymade urinal · Location: The original has been lost, but there are copies
 
 The rejected urinal vanished; decades later, artisans had to rebuild a factory readymade by hand.
 
@@ -2138,7 +2138,7 @@ Close looking:
 
 ### The Persistence of Memory — Salvador Dali (1931)
 URL: https://artclue.ferecord.com/works/persistence-of-memory/
-Period: Modern Art · Medium: Oil on canvas · Size: 24.1 × 33 cm · Location: Museum of Modern Art, New York
+Period: Modern Art · Medium: Oil on canvas · Size: 24.1 × 33 cm · Location: Museum of Modern Art, New York · Reference: https://zh.wikipedia.org/zh-cn/%E8%A8%98%E6%86%B6%E7%9A%84%E5%A0%85%E6%8C%81
 
 No larger than an open sketchbook, yet hard pocket watches melt like damp cloth along a still coast.
 
@@ -2148,7 +2148,7 @@ Standing before the canvas at the Museum of Modern Art, New York, visitors are o
 
 ### Marilyn Diptych — Andy Warhol (1962)
 URL: https://artclue.ferecord.com/works/marilyn-diptych/
-Period: Modern Art · Medium: Screen printing, acrylic · Size: 205.4 × 289.6 cm · Location: Tate Modern, London
+Period: Modern Art · Medium: Screen printing, acrylic · Size: 205.4 × 289.6 cm · Location: Tate Modern, London · Reference: https://zh.wikipedia.org/zh-cn/%E7%91%AA%E9%BA%97%E8%93%AE%E9%9B%99%E8%81%AF%E7%95%AB
 
 One star's smile stamped fifty times: neon-bright on the left, fading into black ink on the right.
 
@@ -2158,7 +2158,7 @@ Following Marilyn Monroe's death in 1962, Andy Warhol pulled a publicity still f
 
 ### Parthenon Frieze and Pediment Sculptures — Phidias (c. 443 – 432 BCE)
 URL: https://artclue.ferecord.com/works/phidias-parthenon-marbles/
-Period: Ancient Greece · Medium: Marble · Location: British Museum, London, Acropolis Museum · Primary source: https://commons.wikimedia.org/wiki/File:Frieze_of_the_Parthenon_-_East_Block_VI.jpg
+Period: Ancient Greece · Medium: Marble · Location: British Museum, London, Acropolis Museum
 
 Once an unbroken civic procession wrapping high temple walls, now split across the sea in stone.
 
@@ -2172,7 +2172,7 @@ Close looking:
 
 ### Athena Promachus — Phidias (c. 456 BCE)
 URL: https://artclue.ferecord.com/works/phidias-athena-promachos/
-Period: Ancient Greece · Medium: Bronze · Location: Lost · Primary source: https://commons.wikimedia.org/wiki/File:Akropolis_by_Leo_von_Klenze-award-3.jpg
+Period: Ancient Greece · Medium: Bronze · Location: Lost
 
 Phidias’s bronze Athena once stood open to the Acropolis winds; now lost, she survives only in later visions.
 
@@ -2186,7 +2186,7 @@ Close looking:
 
 ### Athena and Marsyas — Myron (c. 450 BCE)
 URL: https://artclue.ferecord.com/works/myron-athena-marsyas-group/
-Period: Ancient Greece · Medium: Original bronze, Roman marble copy still exists · Location: Liebieghaus, Frankfurt (Athena), and Vatican Museums (Marsyas); both Roman copies · Primary source: https://commons.wikimedia.org/wiki/File:Mirone_(da),_Atena_e_Marsia,_copia_romana_da_originale_del_450_ac.ca_02.JPG
+Period: Ancient Greece · Medium: Original bronze, Roman marble copy still exists · Location: Liebieghaus, Frankfurt (Athena), and Vatican Museums (Marsyas); both Roman copies
 
 Two fragments stand paces apart in wary tension; the real drama plays out in the empty air between them.
 
@@ -2200,7 +2200,7 @@ Close looking:
 
 ### Runner Ladas — Myron (c. 450 BCE)
 URL: https://artclue.ferecord.com/works/myron-3/
-Period: Ancient Greece · Medium: Bronze · Location: Lost · Primary source: https://anthologiagraeca.org/passages/urn:cts:greekLit:tlg7000.tlg001.ag:16.54/
+Period: Ancient Greece · Medium: Bronze · Location: Lost · Reference: https://anthologiagraeca.org/passages/urn:cts:greekLit:tlg7000.tlg001.ag:16.54/
 
 With neither original nor copy left, an ancient Greek sprinter keeps running solely inside a surviving poem.
 
@@ -2210,7 +2210,7 @@ Ancient verse, however, is no archaeological blueprint. With no confirmed visual
 
 ### Infancy of Christ Stained-Glass Window — Unknown stained-glass craftspeople (commissioned by Abbot Suger) (c. 1144)
 URL: https://artclue.ferecord.com/works/suger-basilica-of-saint-denis/
-Period: Romanesque and Gothic · Medium: Stained glass · Location: Saint-Denis Cathedral in the suburbs of Paris · Primary source: https://commons.wikimedia.org/wiki/File:Basilique_Saint-Denis_Annunciation_Pane_Infancy_Window_04_2024_8422.jpg
+Period: Romanesque and Gothic · Medium: Stained glass · Location: Saint-Denis Cathedral in the suburbs of Paris
 
 Heavy stone gives way to a glowing screen of story—though much of the glass before you is centuries newer.
 
@@ -2224,7 +2224,7 @@ Close looking:
 
 ### Suger’s Eagle — Medieval goldsmiths (commissioned by Abbot Suger) (Before 1147)
 URL: https://artclue.ferecord.com/works/suger-suger-s-eagle/
-Period: Romanesque and Gothic · Medium: Ancient porphyry bottle, gold-plated silver · Size: 43.1 cm high · Location: Louvre, Paris · Primary source: https://commons.wikimedia.org/wiki/File:Aigle_de_Suger.jpg
+Period: Romanesque and Gothic · Medium: Ancient porphyry bottle, gold-plated silver · Size: 43.1 cm high · Location: Louvre, Paris
 
 Who turned an antique stone vase into a proud golden eagle—and set it on a twelfth-century altar?
 
@@ -2238,7 +2238,7 @@ Close looking:
 
 ### Chalice of Abbot Suger — Medieval goldsmiths (commissioned by Abbot Suger) (c. 1137 – 1140)
 URL: https://artclue.ferecord.com/works/suger-chalice-of-the-abbot-suger-of-saint-denis/
-Period: Romanesque and Gothic · Medium: Sardonyx cup, silver gilt, gemstones and pearls · Size: 18.4 cm high · Location: National Gallery of Art, Washington, DC · Primary source: https://commons.wikimedia.org/wiki/File:French_12th_Century_(mounting);_Alexandrian_2nd-1st_Century_B.C.(cup)_,_Chalice_of_the_Abbot_Suger_of_Saint-Denis,_NGA_1437.jpg
+Period: Romanesque and Gothic · Medium: Sardonyx cup, silver gilt, gemstones and pearls · Size: 18.4 cm high · Location: National Gallery of Art, Washington, DC
 
 Cup and foot are separated by over a millennium; how did two eras fuse into one sacred chalice?
 
@@ -2252,7 +2252,7 @@ Close looking:
 
 ### Scrovegni Chapel Frescoes — Giotto di Bondone (c. 1303 – 1305)
 URL: https://artclue.ferecord.com/works/giotto-scrovegni-chapel/
-Period: Early Renaissance · Medium: Fresco · Location: Scrovegni Chapel, Padua · Primary source: https://commons.wikimedia.org/wiki/File:Padova_Cappella_degli_Scrovegni_Innen_Langhaus_West_5.jpg
+Period: Early Renaissance · Medium: Fresco · Location: Scrovegni Chapel, Padua
 
 Step inside and painted episodes wrap every wall, turning your walk through the chapel into part of the story.
 
@@ -2266,7 +2266,7 @@ Close looking:
 
 ### Ognissanti Madonna — Giotto di Bondone (c. 1306 – 1310)
 URL: https://artclue.ferecord.com/works/giotto-ognissanti-madonna/
-Period: Early Renaissance · Medium: Tempera, wooden board · Size: 325 × 204 cm · Location: Uffizi, Florence · Primary source: https://commons.wikimedia.org/wiki/File:Giotto,_1267_Around-1337_-_Maest%C3%A0_-_Google_Art_Project.jpg
+Period: Early Renaissance · Medium: Tempera, wooden board · Size: 325 × 204 cm · Location: Uffizi, Florence
 
 Behind her shines the traditional gold ground, yet Giotto’s enthroned Virgin sits with real, earthly weight.
 
@@ -2280,7 +2280,7 @@ Close looking:
 
 ### Monastery of San Marco — Michelozzo (1437 – about 1452)
 URL: https://artclue.ferecord.com/works/cosimo-medici-san-marco-florence/
-Period: Early Renaissance · Medium: Architecture · Location: Museum of San Marco, Florence · Primary source: https://commons.wikimedia.org/wiki/File:Firenze,_san_marco,_facciata_02.jpg
+Period: Early Renaissance · Medium: Architecture · Location: Museum of San Marco, Florence
 
 Step past the plain white walls into the courtyard to see why Florence’s richest banker paid for austerity.
 
@@ -2294,7 +2294,7 @@ Close looking:
 
 ### Frescoes in the Cells of San Marco — Angelico and Workshop (c. 1440 – 1445)
 URL: https://artclue.ferecord.com/works/cosimo-medici-san-marco-cell-frescoes/
-Period: Early Renaissance · Medium: Mural · Location: Museum of San Marco, Florence · Primary source: https://commons.wikimedia.org/wiki/File:Transfiguration_by_fra_Angelico_(San_Marco_Cell_6).jpg
+Period: Early Renaissance · Medium: Mural · Location: Museum of San Marco, Florence
 
 One pale fresco per narrow cell—painted not for public spectacle, but to sit quietly with a single friar.
 
@@ -2308,7 +2308,7 @@ Close looking:
 
 ### San Marco Library — Michelozzo (1441 – 1444)
 URL: https://artclue.ferecord.com/works/cosimo-medici-san-marco-library/
-Period: Early Renaissance · Medium: Architecture · Location: Museum of San Marco, Florence · Primary source: https://commons.wikimedia.org/wiki/File:San_marco,_biblioteca_di_michelozzo_02.jpg
+Period: Early Renaissance · Medium: Architecture · Location: Museum of San Marco, Florence
 
 In an age of hand-copied manuscripts, this serene white hall broke monastic custom by opening its shelves to lay readers.
 
@@ -2322,7 +2322,7 @@ Close looking:
 
 ### Medici Palace — Michelozzo (Since 1444)
 URL: https://artclue.ferecord.com/works/cosimo-medici-palazzo-medici-riccardi/
-Period: Early Renaissance · Medium: Architecture · Location: Palazzo Medici-Riccardi, Florence · Primary source: https://commons.wikimedia.org/wiki/File:Palazzo_Medici_Riccardi-Florence.jpg
+Period: Early Renaissance · Medium: Architecture · Location: Palazzo Medici-Riccardi, Florence
 
 Florence's richest family built a private palace without showy ornament—projecting authority through sheer, silent stone.
 
@@ -2336,7 +2336,7 @@ Close looking:
 
 ### The Sacrifice of Isaac — Filippo Brunelleschi (1401)
 URL: https://artclue.ferecord.com/works/brunelleschi-sacrifice-of-isaac-brunelleschi/
-Period: Early Renaissance · Medium: Gilded Bronze · Size: 45 × 38 cm · Location: Bargello Gallery, Florence · Primary source: https://commons.wikimedia.org/wiki/File:Filippo_Brunelleschi,_The_Sacrifice_of_Isaac,_1401-2,_Bargello,_Florence.jpg
+Period: Early Renaissance · Medium: Gilded Bronze · Size: 45 × 38 cm · Location: Bargello Gallery, Florence
 
 This losing competition panel packs a life-or-death struggle so tightly it threatens to burst its bronze frame.
 
@@ -2350,7 +2350,7 @@ Close looking:
 
 ### Ospedale degli Innocenti — Filippo Brunelleschi (1419–1445)
 URL: https://artclue.ferecord.com/works/brunelleschi-ospedale-degli-innocenti/
-Period: Early Renaissance · Medium: Architecture · Location: Florence · Primary source: https://commons.wikimedia.org/wiki/File:Florence,_Piazza_SS_Annunziata_with_Ospedale_degli_Innocenti_(1419-39)_and_part_of_SS_Annunziata_(1601).jpg
+Period: Early Renaissance · Medium: Architecture · Location: Florence
 
 Instead of hiding behind high walls, Florence's foundling hospital opens onto the piazza with a light, rhythmic arcade.
 
@@ -2364,7 +2364,7 @@ Close looking:
 
 ### Saint Anne, the Virgin and Child — Masaccio (c. 1424)
 URL: https://artclue.ferecord.com/works/masaccio-virgin-and-child-with-saint-anne-masaccio/
-Period: Early Renaissance · Medium: Tempera, wooden board · Size: 175 × 103 cm · Location: Uffizi, Florence · Primary source: https://commons.wikimedia.org/wiki/File:Masaccio._The_Madonna_and_Child_with_st._Anna._ca._1424._Uffizi,_Florence.jpg
+Period: Early Renaissance · Medium: Tempera, wooden board · Size: 175 × 103 cm · Location: Uffizi, Florence
 
 Two painters of clashing styles shared this gilded panel, setting old-world grace beside startling new sculptural weight.
 
@@ -2378,7 +2378,7 @@ Close looking:
 
 ### San Giovenale Triptych — Masaccio (1422)
 URL: https://artclue.ferecord.com/works/masaccio-san-giovenale-triptych/
-Period: Early Renaissance · Medium: Tempera, wooden board · Location: Masaccio Museum of Sacred Art, Reggello · Primary source: https://commons.wikimedia.org/wiki/File:San_Giovenale_Masaccio.jpg
+Period: Early Renaissance · Medium: Tempera, wooden board · Location: Masaccio Museum of Sacred Art, Reggello
 
 Inside three Gothic-arched gold frames, a twenty-year-old Masaccio quietly pried open the flat wall of medieval painting.
 
@@ -2392,7 +2392,7 @@ Close looking:
 
 ### Christ and Saint Thomas — Andrea del Verrocchio (1467 – 1483)
 URL: https://artclue.ferecord.com/works/verrocchio-christ-and-st-thomas-verrocchio/
-Period: Early Renaissance · Medium: Bronze · Size: 230 cm high · Location: Orsanmichele, Florence · Primary source: https://commons.wikimedia.org/wiki/File:Museo_di_orsanmichele,_verrocchio,_incredulit%C3%A0_di_s._tommaso_03.JPG
+Period: Early Renaissance · Medium: Bronze · Size: 230 cm high · Location: Orsanmichele, Florence
 
 Stepping half out of his street niche, the doubting apostle pulls a two-thousand-year-old test straight into the crowd.
 
@@ -2406,7 +2406,7 @@ Close looking:
 
 ### Tomb of Piero and Giovanni de’ Medici — Andrea del Verrocchio (1469 – 1472)
 URL: https://artclue.ferecord.com/works/verrocchio-tomb-of-piero-and-giovanni-de-medici/
-Period: Early Renaissance · Medium: Porphyry, marble, bronze · Location: Old Sacristy, San Lorenzo Church, Florence · Primary source: https://commons.wikimedia.org/wiki/File:Tomb_of_Piero_and_Giovanni_de%27_Medici.jpg
+Period: Early Renaissance · Medium: Porphyry, marble, bronze · Location: Old Sacristy, San Lorenzo Church, Florence
 
 Florence’s most powerful family built a tomb without a single sculpted face or angel.
 
@@ -2420,7 +2420,7 @@ Close looking:
 
 ### Putto with a Dolphin — Andrea del Verrocchio (c. 1470)
 URL: https://artclue.ferecord.com/works/verrocchio-putto-with-a-dolphin/
-Period: Early Renaissance · Medium: Bronze · Size: 67 cm high · Location: Palazzo Vecchio, Florence · Primary source: https://commons.wikimedia.org/wiki/File:Andrea_del_verrocchio,_putto_con_delfino_01.JPG
+Period: Early Renaissance · Medium: Bronze · Size: 67 cm high · Location: Palazzo Vecchio, Florence
 
 Cast in heavy bronze, this winged boy clutching a wriggling fish looks ready to take flight.
 
@@ -2434,7 +2434,7 @@ Close looking:
 
 ### Frescoes in the Sassetti Chapel — Domenico Ghirlandaio (c. 1483 – 1485)
 URL: https://artclue.ferecord.com/works/ghirlandaio-sassetti-chapel/
-Period: Early Renaissance · Medium: Mural · Location: Santa Trinita, Florence · Primary source: https://commons.wikimedia.org/wiki/File:Santa_Trinita_Cappella_Sassetti2.JPG
+Period: Early Renaissance · Medium: Mural · Location: Santa Trinita, Florence
 
 Saintly miracles from two centuries earlier unfold right on fifteenth-century Florence’s streets.
 
@@ -2448,7 +2448,7 @@ Close looking:
 
 ### The Calling of Peter and Andrew — Domenico Ghirlandaio (1481–1482)
 URL: https://artclue.ferecord.com/works/ghirlandaio-vocation-of-the-apostles/
-Period: Early Renaissance · Medium: Mural · Size: 349 × 570 cm · Location: Sistine Chapel, Vatican City · Primary source: https://commons.wikimedia.org/wiki/File:Ghirlandaio,_Domenico_-_Calling_of_the_Apostles_-_1481.jpg
+Period: Early Renaissance · Medium: Mural · Size: 349 × 570 cm · Location: Sistine Chapel, Vatican City
 
 On the lakeside where fishermen were called, fifteenth-century Florentines crowd the shore in finery.
 
@@ -2462,7 +2462,7 @@ Close looking:
 
 ### The Last Supper — Domenico Ghirlandaio (1480)
 URL: https://artclue.ferecord.com/works/ghirlandaio-last-supper-ghirlandaio/
-Period: Early Renaissance · Medium: Mural · Size: 400 × 880 cm · Location: Chiesa di Ognissanti, Florence · Primary source: https://commons.wikimedia.org/wiki/File:Domenico_ghirlandaio,_cenacolo_di_ognissanti_01.jpg
+Period: Early Renaissance · Medium: Mural · Size: 400 × 880 cm · Location: Chiesa di Ognissanti, Florence
 
 Painted across a monastery refectory wall, it let friars look up from their bowls to dine beside the apostles.
 
@@ -2476,7 +2476,7 @@ Close looking:
 
 ### Medici Villa at Poggio a Caiano — Giuliano da Sangallo (From about 1485)
 URL: https://artclue.ferecord.com/works/lorenzo-medici-villa-di-poggio-a-caiano/
-Period: Early Renaissance · Medium: Architecture · Location: Poggio a Caiano, Province of Prato · Primary source: https://commons.wikimedia.org/wiki/File:Villa_di_Poggio_a_Caiano,1.JPG
+Period: Early Renaissance · Medium: Architecture · Location: Poggio a Caiano, Province of Prato
 
 Trading fortified castle walls for open air, Lorenzo de’ Medici brought a Roman temple onto his farm.
 
@@ -2490,7 +2490,7 @@ Close looking:
 
 ### Primavera — Sandro Botticelli (c. 1480)
 URL: https://artclue.ferecord.com/works/botticelli-primavera-botticelli/
-Period: Early Renaissance · Medium: Tempera on panel · Size: 203 × 314 cm · Location: Uffizi, Florence · Primary source: https://commons.wikimedia.org/wiki/File:Botticelli-primavera.jpg
+Period: Early Renaissance · Medium: Tempera on panel · Size: 203 × 314 cm · Location: Uffizi, Florence
 
 Nine ancient deities step lightly through a dark grove in a riddle scholars have debated for centuries.
 
@@ -2504,7 +2504,7 @@ Close looking:
 
 ### Adoration of the Magi — Sandro Botticelli (c. 1475)
 URL: https://artclue.ferecord.com/works/botticelli-adoration-of-the-magi-botticelli-1475/
-Period: Early Renaissance · Medium: Tempera on panel · Size: 111 × 134 cm · Location: Uffizi, Florence · Primary source: https://commons.wikimedia.org/wiki/File:Botticelli_-_Adoration_of_the_Magi_(Zanobi_Altar)_-_Uffizi.jpg
+Period: Early Renaissance · Medium: Tempera on panel · Size: 111 × 134 cm · Location: Uffizi, Florence
 
 It depicts the biblical Three Kings, yet Florence's grandest banking clan steals the front row.
 
@@ -2518,7 +2518,7 @@ Close looking:
 
 ### Delivery of the Keys — Perugino (1481–1482)
 URL: https://artclue.ferecord.com/works/perugino-delivery-of-the-keys-perugino/
-Period: Early Renaissance · Medium: Fresco · Size: 335 × 550 cm · Location: Sistine Chapel, Vatican City · Primary source: https://commons.wikimedia.org/wiki/File:Entrega_de_las_llaves_a_San_Pedro_(Perugino).jpg
+Period: Early Renaissance · Medium: Fresco · Size: 335 × 550 cm · Location: Sistine Chapel, Vatican City
 
 Long before Michelangelo's ceiling, this wall laid down the papacy's neatest claim to supreme power.
 
@@ -2532,7 +2532,7 @@ Close looking:
 
 ### Apollo and Daphnis — Pietro Perugino (c. 1483)
 URL: https://artclue.ferecord.com/works/perugino-apollo-and-daphnis-perugino/
-Period: Early Renaissance · Medium: Oil on poplar panel · Size: 39 × 29 cm · Location: Louvre, Paris · Primary source: https://commons.wikimedia.org/wiki/File:Apollon_et_Daphnis_-_Le_P%C3%A9rugin_-_Mus%C3%A9e_du_Louvre_Peintures_RF_370.jpg
+Period: Early Renaissance · Medium: Oil on poplar panel · Size: 39 × 29 cm · Location: Louvre, Paris
 
 No miracles, no battles—this small panel turns classical myth into a quiet chat in the hills.
 
@@ -2546,7 +2546,7 @@ Close looking:
 
 ### The Crucifixion — Pietro Perugino (1493 – 1496)
 URL: https://artclue.ferecord.com/works/perugino-crucifixion-perugino/
-Period: Early Renaissance · Medium: Fresco · Size: 480 × 812 cm · Location: Santa Maria Maddalena de' Pazzi, Florence · Primary source: https://commons.wikimedia.org/wiki/File:Perugino,_crocifissione_con_la_maddalena,_la_madonna,_s._giovanni_e_i_ss._bernardo_e_benedetto,_1493-96,_01_(cropped).JPG
+Period: Early Renaissance · Medium: Fresco · Size: 480 × 812 cm · Location: Santa Maria Maddalena de' Pazzi, Florence
 
 No soldiers, no wailing crowds—just a Crucifixion set in an eerily still valley.
 
@@ -2560,7 +2560,7 @@ Close looking:
 
 ### Annunciation — Leonardo da Vinci (c. 1472 – 1476)
 URL: https://artclue.ferecord.com/works/leonardo-annunciation-leonardo/
-Period: Masters of the High Renaissance · Medium: Oil and tempera on panel · Size: 90 × 222 cm · Location: Uffizi, Florence · Primary source: https://commons.wikimedia.org/wiki/File:Annunciation_(Leonardo_c._1472%E2%80%931476).jpg
+Period: Masters of the High Renaissance · Medium: Oil and tempera on panel · Size: 90 × 222 cm · Location: Uffizi, Florence
 
 Breaking with indoor tradition, a young Leonardo da Vinci stages the Annunciation in an open garden.
 
@@ -2574,7 +2574,7 @@ Close looking:
 
 ### The New Saint Peter’s Basilica — Bramante and successive architects (Foundation laid in 1506)
 URL: https://artclue.ferecord.com/works/julius-ii-st-peter-s-basilica/
-Period: Masters of the High Renaissance · Medium: Architecture · Location: Vatican City · Primary source: https://commons.wikimedia.org/wiki/File:Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg
+Period: Masters of the High Renaissance · Medium: Architecture · Location: Vatican City
 
 Looking up from St. Peter’s Square, that broad stone facade hides a century of rewritten blueprints.
 
@@ -2588,7 +2588,7 @@ Close looking:
 
 ### Belvedere Courtyard — Donato Bramante (1505 onwards)
 URL: https://artclue.ferecord.com/works/julius-ii-cortile-del-belvedere/
-Period: Masters of the High Renaissance · Medium: Architecture · Location: Vatican Museums · Primary source: https://commons.wikimedia.org/wiki/File:Cortile.del.belvedere.1.jpg
+Period: Masters of the High Renaissance · Medium: Architecture · Location: Vatican Museums
 
 How do you tame a steep hillside into a classical axis? An old engraving preserves Donato Bramante’s answer.
 
@@ -2602,7 +2602,7 @@ Close looking:
 
 ### Pietà — Michelangelo Buonarroti (1498 – 1499)
 URL: https://artclue.ferecord.com/works/michelangelo-pieta-michelangelo/
-Period: Masters of the High Renaissance · Medium: Marble · Size: 174 cm high · Location: St. Peter’s Basilica, Vatican · Primary source: https://commons.wikimedia.org/wiki/File:Pieta_de_Michelangelo_-_Vaticano.jpg
+Period: Masters of the High Renaissance · Medium: Marble · Size: 174 cm high · Location: St. Peter’s Basilica, Vatican
 
 No weeping, no struggle—Michelangelo Buonarroti polishes marble into soft flesh, carving grief into stillness.
 
@@ -2616,7 +2616,7 @@ Close looking:
 
 ### The Marriage of the Virgin — Raphael (1504)
 URL: https://artclue.ferecord.com/works/raphael-the-marriage-of-the-virgin-raphael/
-Period: Masters of the High Renaissance · Medium: Oil on panel · Size: 175 × 118 cm · Location: Pinacoteca di Brera, Milan · Primary source: https://commons.wikimedia.org/wiki/File:Raffaello_-_Spozalizio_-_Web_Gallery_of_Art.jpg
+Period: Masters of the High Renaissance · Medium: Oil on panel · Size: 175 × 118 cm · Location: Pinacoteca di Brera, Milan
 
 Borrowing his master's composition for the same wedding, how did the young Raphael quietly outgrow him?
 
@@ -2630,7 +2630,7 @@ Close looking:
 
 ### Sistine Madonna — Raphael (1512 – 1513)
 URL: https://artclue.ferecord.com/works/raphael-sistine-madonna/
-Period: Masters of the High Renaissance · Medium: Oil on canvas · Size: 269.5 × 201 cm · Location: Old Masters Picture Gallery, Dresden · Primary source: https://commons.wikimedia.org/wiki/File:RAFAEL_-_Madonna_Sixtina_(Gem%C3%A4ldegalerie_Alter_Meister,_Dresden,_1513-14._%C3%93leo_sobre_lienzo,_265_x_196_cm).jpg
+Period: Masters of the High Renaissance · Medium: Oil on canvas · Size: 269.5 × 201 cm · Location: Old Masters Picture Gallery, Dresden
 
 Those souvenir-famous cherubs are just the foot of the frame; above them, the Virgin parts the curtains and steps forward.
 
@@ -2644,7 +2644,7 @@ Close looking:
 
 ### Lives of the Most Excellent Painters, Sculptors, and Architects — Giorgio Vasari (1550; expanded edition 1568)
 URL: https://artclue.ferecord.com/works/vasari-lives-of-the-most-excellent-painters-sculptors-and-architects/
-Period: Masters of the High Renaissance · Medium: Printed book · Location: Copies in multiple libraries · Primary source: https://commons.wikimedia.org/wiki/File:Vite.jpg
+Period: Masters of the High Renaissance · Medium: Printed book · Location: Copies in multiple libraries
 
 This book turned artisans into masters—and quietly set the pecking order for the whole Renaissance.
 
@@ -2658,7 +2658,7 @@ Close looking:
 
 ### Uffizi Palace — Giorgio Vasari (1560 – 1581)
 URL: https://artclue.ferecord.com/works/vasari-uffizi/
-Period: Masters of the High Renaissance · Medium: Architecture · Location: Florence · Primary source: https://commons.wikimedia.org/wiki/File:Florence,_Italy_-_panoramio_(125).jpg
+Period: Masters of the High Renaissance · Medium: Architecture · Location: Florence
 
 Crowds queue here for masterpieces today, yet in 1560 this Florentine landmark began as the duke's office block.
 
@@ -2672,7 +2672,7 @@ Close looking:
 
 ### Ceiling Paintings in the Salone dei Cinquecento — Giorgio Vasari (1563 – 1565)
 URL: https://artclue.ferecord.com/works/vasari-salone-dei-cinquecento/
-Period: Masters of the High Renaissance · Medium: Oil on panel · Location: Palazzo Vecchio, Florence · Primary source: https://commons.wikimedia.org/wiki/File:Salone_dei_cinquecento,_soffitto,_dipinti_03.JPG
+Period: Masters of the High Renaissance · Medium: Oil on panel · Location: Palazzo Vecchio, Florence
 
 Once the hall where five hundred citizens debated, its gilded ceiling now looks down in praise of one ruler.
 
@@ -2686,7 +2686,7 @@ Close looking:
 
 ### The Agony in the Garden — Giovanni Bellini (c. 1458 – 1460)
 URL: https://artclue.ferecord.com/works/bellini-agony-in-the-garden-bellini/
-Period: Venetian School · Medium: Tempera on panel · Size: 81 × 127 cm · Location: National Gallery, London · Primary source: https://commons.wikimedia.org/wiki/File:Bellini,Giovanni_-_Agony_in_the_Garden_-_National_Gallery.jpg
+Period: Venetian School · Medium: Tempera on panel · Size: 81 × 127 cm · Location: National Gallery, London
 
 In the quiet night before betrayal, Giovanni Bellini lets a breaking dawn over barren hills speak for Christ.
 
@@ -2700,7 +2700,7 @@ Close looking:
 
 ### Saint Francis in the Desert — Giovanni Bellini (c. 1475 – 1480)
 URL: https://artclue.ferecord.com/works/bellini-st-francis-in-ecstasy-bellini/
-Period: Venetian School · Medium: Oil on panel · Size: 124.4 × 141.9 cm · Location: Frick Collection, New York · Primary source: https://commons.wikimedia.org/wiki/File:Giovanni_Bellini_-_Saint_Francis_in_the_Desert_-_Google_Art_Project.jpg
+Period: Venetian School · Medium: Oil on panel · Size: 124.4 × 141.9 cm · Location: Frick Collection, New York
 
 As Saint Francis lifts his face to heavenly light, why does Bellini paint every leaf and rock fissure?
 
@@ -2714,7 +2714,7 @@ Close looking:
 
 ### San Giobbe Altarpiece — Giovanni Bellini (c. 1487)
 URL: https://artclue.ferecord.com/works/bellini-san-giobbe-altarpiece/
-Period: Venetian School · Medium: Oil on panel · Size: 471 × 258 cm · Location: Gallerie dell’Accademia, Venice · Primary source: https://commons.wikimedia.org/wiki/File:Accademia_-_Pala_di_San_Giobbe_by_Giovanni_Bellini.jpg
+Period: Venetian School · Medium: Oil on panel · Size: 471 × 258 cm · Location: Gallerie dell’Accademia, Venice
 
 Warm light pours into a painted vault, making the Virgin and saints seem seated deep inside the church wall.
 
@@ -2728,7 +2728,7 @@ Close looking:
 
 ### Castelfranco Altarpiece — Giorgione (c. 1503 – 1504)
 URL: https://artclue.ferecord.com/works/giorgione-castelfranco-madonna/
-Period: Venetian School · Medium: Oil on panel · Size: 200 × 152 cm · Location: Cathedral of Castelfranco · Primary source: https://commons.wikimedia.org/wiki/File:Giorgione_-_Pala_di_Castelfranco.jpg
+Period: Venetian School · Medium: Oil on panel · Size: 200 × 152 cm · Location: Cathedral of Castelfranco
 
 Stripping away gilded vaults and crowding figures, Giorgione turns a hometown altar into a quiet elegy.
 
@@ -2742,7 +2742,7 @@ Close looking:
 
 ### Laura — Giorgione (1506)
 URL: https://artclue.ferecord.com/works/giorgione-laura-giorgione/
-Period: Venetian School · Medium: Oil on canvas · Size: 41 × 33.6 cm · Location: Kunsthistorisches Museum, Vienna · Primary source: https://commons.wikimedia.org/wiki/File:Giorgione_-_Young_Woman_(%E2%80%9CLaura%E2%80%9D)_-_Google_Art_Project.jpg
+Period: Venetian School · Medium: Oil on canvas · Size: 41 × 33.6 cm · Location: Kunsthistorisches Museum, Vienna
 
 Turning aside from our gaze, she holds modesty and allure together in Giorgione’s low, warm light.
 
@@ -2756,7 +2756,7 @@ Close looking:
 
 ### Sacred and Profane Love — Titian (c. 1514)
 URL: https://artclue.ferecord.com/works/titian-sacred-and-profane-love/
-Period: Venetian School · Medium: Oil on canvas · Size: 118 × 279 cm · Location: Galleria Borghese, Rome · Primary source: https://commons.wikimedia.org/wiki/File:Amor_sacro_e_amor_profano_02.jpg
+Period: Venetian School · Medium: Oil on canvas · Size: 118 × 279 cm · Location: Galleria Borghese, Rome
 
 Two women—one sumptuously dressed, one nude—share a fountain; even the title is a later invention.
 
@@ -2770,7 +2770,7 @@ Close looking:
 
 ### Assumption of the Virgin — Titian (1516 – 1518)
 URL: https://artclue.ferecord.com/works/titian-assumption-of-the-virgin-titian/
-Period: Venetian School · Medium: Oil on panel · Size: 668 × 344 cm · Location: Santa Maria Gloriosa dei Frari, Venice · Primary source: https://commons.wikimedia.org/wiki/File:Tizian_041.jpg
+Period: Venetian School · Medium: Oil on panel · Size: 668 × 344 cm · Location: Santa Maria Gloriosa dei Frari, Venice
 
 A blaze of scarlet locks earth, clouds, and heaven into a single updraught—an altarpiece built to command the distance.
 
@@ -2784,7 +2784,7 @@ Close looking:
 
 ### Ghent Altarpiece — Jan van Eyck (1432)
 URL: https://artclue.ferecord.com/works/van-eyck-ghent-altarpiece/
-Period: Northern Renaissance · Medium: Oil on oak panel · Size: 375 × 520 cm · Location: St. Bavo’s Cathedral, Ghent · Primary source: https://commons.wikimedia.org/wiki/File:Ghent_Altarpiece_Google_Art_Project.jpg
+Period: Northern Renaissance · Medium: Oil on oak panel · Size: 375 × 520 cm · Location: St. Bavo’s Cathedral, Ghent
 
 Kept shut on ordinary days, these twelve hinged panels swing open on feast days to reveal an entire heavenly theatre.
 
@@ -2798,7 +2798,7 @@ Close looking:
 
 ### Portrait of a Man in a Red Turban — Jan van Eyck (1433)
 URL: https://artclue.ferecord.com/works/van-eyck-portrait-of-a-man-self-portrait/
-Period: Northern Renaissance · Medium: Oil on oak panel · Size: 27 × 19 cm · Location: National Gallery, London · Primary source: https://commons.wikimedia.org/wiki/File:Jan_van_Eyck_-_Portrait_of_a_Man_(Self_Portrait%3F)_1433.jpg
+Period: Northern Renaissance · Medium: Oil on oak panel · Size: 27 × 19 cm · Location: National Gallery, London
 
 Against pure black, a heavy twist of scarlet cloth crowns an unvarnished face whose gaze meets yours head-on.
 
@@ -2812,7 +2812,7 @@ Close looking:
 
 ### Saint John the Evangelist on Patmos — Hieronymus Bosch (c. 1489)
 URL: https://artclue.ferecord.com/works/bosch-saint-john-the-evangelist-on-patmos/
-Period: Northern Renaissance · Medium: Oil on oak panel · Size: 63 × 43.3 cm · Location: Gemäldegalerie, Berlin · Primary source: https://commons.wikimedia.org/wiki/File:Johannes_op_Patmos_Saint_John_on_Patmos_Berlin,_Staatlichen_Museen_zu_Berlin,_Gemaldegalerie_HR.jpg
+Period: Northern Renaissance · Medium: Oil on oak panel · Size: 63 × 43.3 cm · Location: Gemäldegalerie, Berlin
 
 Normally drawn to crowded hellscapes, Hieronymus Bosch falls uncharacteristically quiet here—save for one odd little corner.
 
@@ -2826,7 +2826,7 @@ Close looking:
 
 ### The Last Judgment Triptych — Hieronymus Bosch (c. 1482 – 1505)
 URL: https://artclue.ferecord.com/works/bosch-the-last-judgment-bosch-triptych/
-Period: Northern Renaissance · Medium: Oil on oak panel · Size: 163.7 × 242 cm · Location: Paintings Gallery, Academy of Fine Arts Vienna · Primary source: https://commons.wikimedia.org/wiki/File:Last_judgement_Bosch.jpg
+Period: Northern Renaissance · Medium: Oil on oak panel · Size: 163.7 × 242 cm · Location: Paintings Gallery, Academy of Fine Arts Vienna
 
 Squeezing daylight into a thin strip at the top, Hieronymus Bosch turns three oak panels into an inescapable reckoning.
 
@@ -2840,7 +2840,7 @@ Close looking:
 
 ### Apocalypse (woodcut series) — Albrecht Dürer (1498)
 URL: https://artclue.ferecord.com/works/durer-apocalypse-durer/
-Period: Northern Renaissance · Medium: Woodcuts on paper · Location: Impressions in multiple museum collections · Primary source: https://commons.wikimedia.org/wiki/File:D%C3%BCrer_Apocalypse_0.jpg
+Period: Northern Renaissance · Medium: Woodcuts on paper · Location: Impressions in multiple museum collections
 
 Without a drop of paint, Albrecht Dürer carved cathedral-scale apocalyptic drama onto the printed page in stark black and white.
 
@@ -2854,7 +2854,7 @@ Close looking:
 
 ### Young Hare — Albrecht Dürer (1502)
 URL: https://artclue.ferecord.com/works/durer-young-hare/
-Period: Northern Renaissance · Medium: Watercolour and gouache on paper · Size: 25 × 22.5 cm · Location: Albertina Museum, Vienna · Primary source: https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Hare,_1502_-_Google_Art_Project.jpg
+Period: Northern Renaissance · Medium: Watercolour and gouache on paper · Size: 25 × 22.5 cm · Location: Albertina Museum, Vienna
 
 Five centuries ago, animals were mere supporting cast—yet Albrecht Dürer gave a humble wild hare the entire sheet to itself.
 
@@ -2868,7 +2868,7 @@ Close looking:
 
 ### The Body of the Dead Christ in the Tomb — Hans Holbein the Younger (1521 – 1522)
 URL: https://artclue.ferecord.com/works/holbein-the-body-of-the-dead-christ-in-the-tomb/
-Period: Northern Renaissance · Medium: Oil and tempera on limewood panel · Size: 30.5 × 200 cm · Location: Kunstmuseum Basel · Primary source: https://commons.wikimedia.org/wiki/File:Hans_Holbein-_The_Body_of_the_Dead_Christ_in_the_Tomb.JPG
+Period: Northern Renaissance · Medium: Oil and tempera on limewood panel · Size: 30.5 × 200 cm · Location: Kunstmuseum Basel
 
 Offering no hint of resurrection, Hans Holbein the Younger paints Christ as a stiff, solitary corpse inside a cramped stone tomb.
 
@@ -2882,7 +2882,7 @@ Close looking:
 
 ### Dance of Death (woodcut series) — Hans Holbein the Younger (Designed in the 1520s, published in 1538)
 URL: https://artclue.ferecord.com/works/holbein-danse-macabre-holbein/
-Period: Northern Renaissance · Medium: Woodcuts on paper · Location: Impressions in multiple museum collections · Primary source: https://commons.wikimedia.org/wiki/File:Holbein_Danse_Macabre_18.jpg
+Period: Northern Renaissance · Medium: Woodcuts on paper · Location: Impressions in multiple museum collections
 
 Uninvited Death bursts into palm-sized woodcuts, striking mid-ledger and mid-trial.
 
@@ -2896,7 +2896,7 @@ Close looking:
 
 ### Netherlandish Proverbs — Pieter Bruegel the Elder (1559)
 URL: https://artclue.ferecord.com/works/bruegel-netherlandish-proverbs/
-Period: Northern Renaissance · Medium: Oil on oak panel · Size: 117 × 163 cm · Location: Gemäldegalerie, Berlin · Primary source: https://commons.wikimedia.org/wiki/File:Pieter_Brueghel_the_Elder_-_The_Dutch_Proverbs_-_Google_Art_Project.jpg
+Period: Northern Renaissance · Medium: Oil on oak panel · Size: 117 × 163 cm · Location: Gemäldegalerie, Berlin
 
 At first glance a lively Netherlandish village—look closer, and every busy soul is acting out an absurdity.
 
@@ -2910,7 +2910,7 @@ Close looking:
 
 ### The Triumph of Death — Pieter Bruegel the Elder (c. 1562)
 URL: https://artclue.ferecord.com/works/bruegel-the-triumph-of-death/
-Period: Northern Renaissance · Medium: Oil on panel · Size: 117 × 162 cm · Location: Prado Museum, Madrid · Primary source: https://commons.wikimedia.org/wiki/File:Triumph_of_Death_Brueghel.jpg
+Period: Northern Renaissance · Medium: Oil on panel · Size: 117 × 162 cm · Location: Prado Museum, Madrid
 
 Black smoke seals the sky as bone armies surge—not an inch of escape remains for the living.
 
@@ -2924,7 +2924,7 @@ Close looking:
 
 ### Basket of Fruit — Caravaggio (c. 1599)
 URL: https://artclue.ferecord.com/works/caravaggio-basket-of-fruit-caravaggio/
-Period: Baroque · Medium: Oil on canvas · Size: 46 × 64.5 cm · Location: Pinacoteca Ambrosiana, Milan · Primary source: https://commons.wikimedia.org/wiki/File:Canestra_di_frutta_(Caravaggio).jpg
+Period: Baroque · Medium: Oil on canvas · Size: 46 × 64.5 cm · Location: Pinacoteca Ambrosiana, Milan
 
 Against a stark pale wall sits one woven basket—blemishes, rot, and withered leaves included.
 
@@ -2938,7 +2938,7 @@ Close looking:
 
 ### The Martyrdom of Saint Matthew — Caravaggio (1599 – 1600)
 URL: https://artclue.ferecord.com/works/caravaggio-the-martyrdom-of-saint-matthew-caravaggio/
-Period: Baroque · Medium: Oil on canvas · Size: 323 × 343 cm · Location: San Luigi dei Francesi, Rome · Primary source: https://commons.wikimedia.org/wiki/File:Caravaggio_%E2%80%94_The_Martyrdom_of_Saint_Matthew.jpg
+Period: Baroque · Medium: Oil on canvas · Size: 323 × 343 cm · Location: San Luigi dei Francesi, Rome
 
 Violence erupts and onlookers scatter—Caravaggio stages a martyrdom like a crime scene.
 
@@ -2952,7 +2952,7 @@ Close looking:
 
 ### The Elevation of the Cross — Peter Paul Rubens (1610 – 1611)
 URL: https://artclue.ferecord.com/works/rubens-the-elevation-of-the-cross-rubens/
-Period: Baroque · Medium: Oil on oak panel · Size: 460 × 640 cm · Location: Cathedral of Our Lady, Antwerp · Primary source: https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_-_Raising_of_the_Cross_(Antwerp_Cathedral).JPG
+Period: Baroque · Medium: Oil on oak panel · Size: 460 × 640 cm · Location: Cathedral of Our Lady, Antwerp
 
 Burly men arch their backs and grit their teeth to hoist the cross: Rubens turns solemn Passion into raw muscular strain.
 
@@ -2966,7 +2966,7 @@ Close looking:
 
 ### The Descent from the Cross — Peter Paul Rubens (1612 – 1614)
 URL: https://artclue.ferecord.com/works/rubens-the-descent-from-the-cross-rubens-1612-1614/
-Period: Baroque · Medium: Oil on oak panel · Size: 421 × 311 cm · Location: Cathedral of Our Lady, Antwerp · Primary source: https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_-_The_Descent_from_the_Cross_(Antwerp_Cathedral).,_c._1613.jpg
+Period: Baroque · Medium: Oil on oak panel · Size: 421 × 311 cm · Location: Cathedral of Our Lady, Antwerp
 
 Hands pass Christ down a broad white shroud—an altarpiece that, open or shut, literally bears the Saviour.
 
@@ -2980,7 +2980,7 @@ Close looking:
 
 ### The Abduction of the Daughters of Leucippus — Peter Paul Rubens (c. 1618)
 URL: https://artclue.ferecord.com/works/rubens-the-rape-of-the-daughters-of-leucippus/
-Period: Baroque · Medium: Oil on canvas · Size: 224 × 210.5 cm · Location: Alte Pinakothek, Munich · Primary source: https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_%26_Jan_Wildens_-_De_ontvoering_van_de_Dochters_van_Leucippus.jpg
+Period: Baroque · Medium: Oil on canvas · Size: 224 × 210.5 cm · Location: Alte Pinakothek, Munich
 
 Four bodies and two horses lock into a spinning vortex: Rubens turns a mythic abduction into weightless motion.
 
@@ -2994,7 +2994,7 @@ Close looking:
 
 ### The Abduction of Proserpina — Gian Lorenzo Bernini (1621 – 1622)
 URL: https://artclue.ferecord.com/works/bernini-the-rape-of-proserpina/
-Period: Baroque · Medium: Sculpture · Size: 255 cm high · Location: Galleria Borghese, Rome · Primary source: https://commons.wikimedia.org/wiki/File:Rape_of_Prosepina_September_2015-3a.jpg
+Period: Baroque · Medium: Sculpture · Size: 255 cm high · Location: Galleria Borghese, Rome
 
 How do you carve the heat, weight, and pain of struggling flesh out of cold marble?
 
@@ -3008,7 +3008,7 @@ Close looking:
 
 ### Apollo and Daphne — Gian Lorenzo Bernini (1622 – 1625)
 URL: https://artclue.ferecord.com/works/bernini-apollo-and-daphne-bernini/
-Period: Baroque · Medium: Sculpture · Size: 243 cm high · Location: Galleria Borghese, Rome · Primary source: https://commons.wikimedia.org/wiki/File:Apollo_and_Daphne_(Bernini)_(cropped).jpg
+Period: Baroque · Medium: Sculpture · Size: 243 cm high · Location: Galleria Borghese, Rome
 
 Stone rarely holds the passing of time, yet Bernini freezes a nymph turning into a tree mid-flight.
 
@@ -3022,7 +3022,7 @@ Close looking:
 
 ### The Waterseller of Seville — Diego Velázquez (c. 1618 – 1622)
 URL: https://artclue.ferecord.com/works/velazquez-the-waterseller-of-seville/
-Period: Baroque · Medium: Oil on canvas · Size: 107.7 × 81.3 cm · Location: Apsley House, London · Primary source: https://commons.wikimedia.org/wiki/File:El_aguador_de_Sevilla,_por_Diego_Vel%C3%A1zquez.jpg
+Period: Baroque · Medium: Oil on canvas · Size: 107.7 × 81.3 cm · Location: Apsley House, London
 
 A simple glass of street water becomes a study in quiet dignity by a young Velázquez.
 
@@ -3036,7 +3036,7 @@ Close looking:
 
 ### The Triumph of Bacchus — Diego Velázquez (1628 – 1629)
 URL: https://artclue.ferecord.com/works/velazquez-the-triumph-of-bacchus/
-Period: Baroque · Medium: Oil on canvas · Size: 165 × 225 cm · Location: Prado Museum, Madrid · Primary source: https://commons.wikimedia.org/wiki/File:Vel%C3%A1zquez_-_El_Triunfo_de_Baco_o_Los_Borrachos_(Museo_del_Prado,_1628-29).jpg
+Period: Baroque · Medium: Oil on canvas · Size: 165 × 225 cm · Location: Prado Museum, Madrid
 
 Asked to paint a classical wine god for the king, Velázquez seats him in a rough tavern circle.
 
@@ -3050,7 +3050,7 @@ Close looking:
 
 ### The Anatomy Lesson of Dr. Nicolaes Tulp — Rembrandt van Rijn (1632)
 URL: https://artclue.ferecord.com/works/rembrandt-the-anatomy-lesson-of-dr-nicolaes-tulp/
-Period: Baroque · Medium: Oil on canvas · Size: 169.5 × 216.5 cm · Location: Mauritshuis, The Hague · Primary source: https://commons.wikimedia.org/wiki/File:Rembrandt_-_The_Anatomy_Lesson_of_Dr_Nicolaes_Tulp.jpg
+Period: Baroque · Medium: Oil on canvas · Size: 169.5 × 216.5 cm · Location: Mauritshuis, The Hague
 
 Other guild portraits lined doctors up in neat rows; Rembrandt leaned them round a dissection table.
 
@@ -3064,7 +3064,7 @@ Close looking:
 
 ### Belshazzar’s Feast — Rembrandt van Rijn (c. 1635 – 1638)
 URL: https://artclue.ferecord.com/works/rembrandt-belshazzar-s-feast-rembrandt/
-Period: Baroque · Medium: Oil on canvas · Size: 167.6 × 209.2 cm · Location: National Gallery, London · Primary source: https://commons.wikimedia.org/wiki/File:Rembrandt-Belsazar.jpg
+Period: Baroque · Medium: Oil on canvas · Size: 167.6 × 209.2 cm · Location: National Gallery, London
 
 A lavish royal banquet snaps into panic as glowing letters flare across the dark wall.
 
@@ -3078,7 +3078,7 @@ Close looking:
 
 ### The Milkmaid — Johannes Vermeer (c. 1657 – 1658)
 URL: https://artclue.ferecord.com/works/vermeer-the-milkmaid-vermeer/
-Period: Baroque · Medium: Oil on canvas · Size: 45.5 × 41 cm · Location: Rijksmuseum, Amsterdam · Primary source: https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.png
+Period: Baroque · Medium: Oil on canvas · Size: 45.5 × 41 cm · Location: Rijksmuseum, Amsterdam
 
 Dutch painters often mocked kitchen maids; Vermeer gave this one the weight of a statue.
 
@@ -3092,7 +3092,7 @@ Close looking:
 
 ### Girl Reading a Letter at an Open Window — Johannes Vermeer (c. 1657 – 1659)
 URL: https://artclue.ferecord.com/works/vermeer-girl-reading-a-letter-at-an-open-window/
-Period: Baroque · Medium: Oil on canvas · Size: 83 × 64.5 cm · Location: Old Masters Picture Gallery, Dresden · Primary source: https://commons.wikimedia.org/wiki/File:Jan_Vermeer_van_Delft_-_Brieflezend_meisje_bij_het_venster_(ca._1657-59).jpg
+Period: Baroque · Medium: Oil on canvas · Size: 83 × 64.5 cm · Location: Old Masters Picture Gallery, Dresden
 
 An empty wall behind her hid a secret for two centuries—until cleaning revealed a clue.
 
@@ -3106,7 +3106,7 @@ Close looking:
 
 ### Pilgrimage to Cythera (Second Version) — Antoine Watteau (c. 1718 – 1719)
 URL: https://artclue.ferecord.com/works/watteau-pilgrimage-to-cythera/
-Period: Rococo · Medium: Oil on canvas · Size: 129 × 194 cm · Location: Charlottenburg Palace, Berlin · Primary source: https://commons.wikimedia.org/wiki/File:Antoine_Watteau_-_Pilgrimage_to_Cythera_-_WGA25454.jpg
+Period: Rococo · Medium: Oil on canvas · Size: 129 × 194 cm · Location: Charlottenburg Palace, Berlin
 
 A year after his breakthrough canvas, Antoine Watteau recast a misty outing into a bustling spectacle of departure.
 
@@ -3120,7 +3120,7 @@ Close looking:
 
 ### Pierrot — Antoine Watteau (c. 1718 – 1719)
 URL: https://artclue.ferecord.com/works/watteau-pierrot-watteau/
-Period: Rococo · Medium: Oil on canvas · Size: 184.5 × 149.5 cm · Location: Louvre, Paris · Primary source: https://commons.wikimedia.org/wiki/File:Pierrot_-_Antoine_Watteau_-_Mus%C3%A9e_du_Louvre_Peintures_MI_1121_-_apr%C3%A8s_restauration_2024.jpg
+Period: Rococo · Medium: Oil on canvas · Size: 184.5 × 149.5 cm · Location: Louvre, Paris
 
 A comic fool meant to bring the house down stands stiffly atop a rise in billowing white satin, stripped of every laugh.
 
@@ -3134,7 +3134,7 @@ Close looking:
 
 ### Coresus Sacrificing Himself to Save Callirhoe — Jean-Honoré Fragonard (1765)
 URL: https://artclue.ferecord.com/works/fragonard-coresus-sacrificing-himself-to-save-callirhoe/
-Period: Rococo · Medium: Oil on canvas · Size: 309 × 400 cm · Location: Louvre, Paris · Primary source: https://commons.wikimedia.org/wiki/File:Fragonard_coresus_sacrificing_himselt_to_save_callirhoe.jpg
+Period: Rococo · Medium: Oil on canvas · Size: 309 × 400 cm · Location: Louvre, Paris
 
 Before The Swing, a young Jean-Honoré Fragonard stunned the Paris Salon with this grand tragedy of fatal devotion.
 
@@ -3148,7 +3148,7 @@ Close looking:
 
 ### A Young Girl Reading — Jean-Honoré Fragonard (c. 1769)
 URL: https://artclue.ferecord.com/works/fragonard-a-young-girl-reading/
-Period: Rococo · Medium: Oil on canvas · Size: 81.1 × 64.8 cm · Location: National Gallery of Art, Washington, DC · Primary source: https://commons.wikimedia.org/wiki/File:Fragonard,_The_Reader.jpg
+Period: Rococo · Medium: Oil on canvas · Size: 81.1 × 64.8 cm · Location: National Gallery of Art, Washington, DC
 
 A golden-yellow dress dashed off in brisk strokes—how does such loose brushwork hold such afternoon stillness?
 
@@ -3162,7 +3162,7 @@ Close looking:
 
 ### The Parasol — Francisco Goya (1777)
 URL: https://artclue.ferecord.com/works/goya-the-parasol/
-Period: Romanticism · Medium: Oil on canvas · Size: 104 × 152 cm · Location: Prado Museum, Madrid · Primary source: https://commons.wikimedia.org/wiki/File:El_Quitasol_(Goya).jpg
+Period: Romanticism · Medium: Oil on canvas · Size: 104 × 152 cm · Location: Prado Museum, Madrid
 
 Fluttering skirts and a spring breeze—Francisco Goya designed this sunlit scene to hang high over a dining-room door.
 
@@ -3176,7 +3176,7 @@ Close looking:
 
 ### The Nude Maja — Francisco Goya (1795 – 1800)
 URL: https://artclue.ferecord.com/works/goya-the-nude-maja/
-Period: Romanticism · Medium: Oil on canvas · Size: 98 × 191 cm · Location: Prado Museum, Madrid · Primary source: https://commons.wikimedia.org/wiki/File:Goya_Maja_naga2.jpg
+Period: Romanticism · Medium: Oil on canvas · Size: 98 × 191 cm · Location: Prado Museum, Madrid
 
 In the exact same reclining pose, Francisco Goya painted a matching pair: one figure naked, the other fully dressed.
 
@@ -3190,7 +3190,7 @@ Close looking:
 
 ### Bonaparte Visiting the Plague Victims of Jaffa — Antoine-Jean Gros (1804)
 URL: https://artclue.ferecord.com/works/napoleon-bonaparte-visiting-the-plague-victims-of-jaffa/
-Period: Neoclassicism · Medium: Oil on canvas · Size: 523 × 715 cm · Location: Louvre, Paris · Primary source: https://commons.wikimedia.org/wiki/File:Antoine-Jean_Gros_-_Bonaparte_Visiting_the_Plague_Victims_of_Jaffa.jpeg
+Period: Neoclassicism · Medium: Oil on canvas · Size: 523 × 715 cm · Location: Louvre, Paris
 
 In an exotic courtyard of dying soldiers, why does a wartime inspection glow like a miracle?
 
@@ -3204,7 +3204,7 @@ Close looking:
 
 ### Arc de Triomphe du Carrousel — Charles Persier, Pierre Fontaine (1806 – 1808)
 URL: https://artclue.ferecord.com/works/napoleon-arc-de-triomphe-du-carrousel/
-Period: Neoclassicism · Medium: Architecture · Location: Place du Carrousel, Paris · Primary source: https://commons.wikimedia.org/wiki/File:Paris_-_Jardin_des_Tuileries_-_Arc_de_Triomphe_du_Carrousel_-_PA00085992_-_003.jpg
+Period: Neoclassicism · Medium: Architecture · Location: Place du Carrousel, Paris
 
 Built as the ceremonial gate to a royal palace—now the palace has burned down, leaving the arch standing open to the breeze.
 
@@ -3218,7 +3218,7 @@ Close looking:
 
 ### Vendôme Column — Lepère, Gondouin and sculptural workshops (1806 – 1810)
 URL: https://artclue.ferecord.com/works/napoleon-vendome-column/
-Period: Neoclassicism · Medium: Sculpture · Location: Place Vendôme, Paris · Primary source: https://commons.wikimedia.org/wiki/File:Place_Vendome,_Paris_20_April_2011.jpg
+Period: Neoclassicism · Medium: Sculpture · Location: Place Vendôme, Paris
 
 Rising from the centre of a Paris square, this bronze column became the first target every time power changed hands.
 
@@ -3232,7 +3232,7 @@ Close looking:
 
 ### Arc de Triomphe de l’Étoile — Chalgrin and later architects (1806 – 1836)
 URL: https://artclue.ferecord.com/works/napoleon-arc-de-triomphe/
-Period: Neoclassicism · Medium: Architecture · Location: Place Charles de Gaulle, Paris · Primary source: https://commons.wikimedia.org/wiki/File:Arc_de_Triomphe_-_Ao%C3%BBt_2026.jpg
+Period: Neoclassicism · Medium: Architecture · Location: Place Charles de Gaulle, Paris
 
 Commissioned for Napoleon's victorious army, this massive arch took thirty years to finish—long after his empire fell.
 
@@ -3246,7 +3246,7 @@ Close looking:
 
 ### Cross in the Mountains — Caspar David Friedrich (1807 – 1808)
 URL: https://artclue.ferecord.com/works/friedrich-cross-in-the-mountains/
-Period: Romanticism · Medium: Oil on canvas · Size: 115 × 110 cm · Location: New Masters Gallery, Dresden · Primary source: https://commons.wikimedia.org/wiki/File:Friedrich_Tetschener_Altar_1808.jpg
+Period: Romanticism · Medium: Oil on canvas · Size: 115 × 110 cm · Location: New Masters Gallery, Dresden
 
 No saints, no church interior—just a dark pine ridge at dusk, sparking fury when placed on an altar.
 
@@ -3260,7 +3260,7 @@ Close looking:
 
 ### The Monk by the Sea — Caspar David Friedrich (1808 – 1810)
 URL: https://artclue.ferecord.com/works/friedrich-the-monk-by-the-sea/
-Period: Romanticism · Medium: Oil on canvas · Size: 110 × 171.5 cm · Location: Alte Nationalgalerie, Berlin · Primary source: https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Der_M%C3%B6nch_am_Meer_-_Google_Art_Project.jpg
+Period: Romanticism · Medium: Oil on canvas · Size: 110 × 171.5 cm · Location: Alte Nationalgalerie, Berlin
 
 A canvas so bare it leaves nowhere to rest the eye—one viewer compared it to having his eyelids cut away.
 
@@ -3274,7 +3274,7 @@ Close looking:
 
 ### Napoleon I on His Imperial Throne — Jean-Auguste-Dominique Ingres (1806)
 URL: https://artclue.ferecord.com/works/ingres-napoleon-i-on-his-imperial-throne/
-Period: Neoclassicism · Medium: Oil on canvas · Size: 259 × 163 cm · Location: Musée de l'Armée, Paris · Primary source: https://commons.wikimedia.org/wiki/File:Ingres,_Napoleon_on_his_Imperial_throne.jpg
+Period: Neoclassicism · Medium: Oil on canvas · Size: 259 × 163 cm · Location: Musée de l'Armée, Paris
 
 Swathed in gold thread and ermine, a living emperor is transformed into a cool, motionless cult image.
 
@@ -3288,7 +3288,7 @@ Close looking:
 
 ### The Valpinçon Bather — Jean-Auguste-Dominique Ingres (1808)
 URL: https://artclue.ferecord.com/works/ingres-the-valpincon-bather/
-Period: Neoclassicism · Medium: Oil on canvas · Size: 146 × 97.5 cm · Location: Louvre, Paris · Primary source: https://commons.wikimedia.org/wiki/File:Jean-Auguste-Dominique_Ingres_-_La_Baigneuse_Valpin%C3%A7on.jpg
+Period: Neoclassicism · Medium: Oil on canvas · Size: 146 × 97.5 cm · Location: Louvre, Paris
 
 She never turns around, and nothing happens here—only pure stillness and an unbroken curve of light.
 
@@ -3302,7 +3302,7 @@ Close looking:
 
 ### The Charging Chasseur — Théodore Géricault (1812)
 URL: https://artclue.ferecord.com/works/gericault-the-charging-chasseur/
-Period: Romanticism · Medium: Oil on canvas · Size: 349 × 266 cm · Location: Louvre, Paris · Primary source: https://commons.wikimedia.org/wiki/File:GericaultHorseman.jpg
+Period: Romanticism · Medium: Oil on canvas · Size: 349 × 266 cm · Location: Louvre, Paris
 
 At just twenty-one, Géricault turned the stately equestrian portrait into a runaway charge through smoke.
 
@@ -3316,7 +3316,7 @@ Close looking:
 
 ### Wounded Cuirassier — Théodore Géricault (1814)
 URL: https://artclue.ferecord.com/works/gericault-the-wounded-cuirassier/
-Period: Romanticism · Medium: Oil on canvas · Size: 358 × 294 cm · Location: Louvre, Paris · Primary source: https://commons.wikimedia.org/wiki/File:Cuirassier_bless%C3%A9,_quittant_le_feu_-_Th%C3%A9odore_G%C3%A9ricault_-_Mus%C3%A9e_du_Louvre_Peintures_INV_4886_;_MN_51.jpg
+Period: Romanticism · Medium: Oil on canvas · Size: 358 × 294 cm · Location: Louvre, Paris
 
 On a monumental hero's canvas over three metres tall, a wounded soldier stumbles off the field.
 
@@ -3330,7 +3330,7 @@ Close looking:
 
 ### The Barque of Dante — Eugène Delacroix (1822)
 URL: https://artclue.ferecord.com/works/delacroix-the-barque-of-dante/
-Period: Romanticism · Medium: Oil on canvas · Size: 189 × 241.5 cm · Location: Louvre, Paris · Primary source: https://commons.wikimedia.org/wiki/File:Dante_et_Virgile,_dit_aussi_La_barque_de_Dante_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_INV_3820_;_L_3837.jpg
+Period: Romanticism · Medium: Oil on canvas · Size: 189 × 241.5 cm · Location: Louvre, Paris
 
 Caught in black swells and smoke, a small boat launches a young newcomer's clammy, feverish Hell.
 
@@ -3344,7 +3344,7 @@ Close looking:
 
 ### The Massacre at Chios — Eugène Delacroix (1824)
 URL: https://artclue.ferecord.com/works/delacroix-the-massacre-at-chios/
-Period: Romanticism · Medium: Oil on canvas · Size: 419 × 354 cm · Location: Louvre, Paris · Primary source: https://commons.wikimedia.org/wiki/File:Sc%C3%A8ne_des_massacres_de_Scio,_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_INV_3823_;_C3.jpg
+Period: Romanticism · Medium: Oil on canvas · Size: 419 × 354 cm · Location: Louvre, Paris
 
 Built on the scale of a heroic epic, yet the centre sits empty — no counterattack, no rescue in sight.
 
@@ -3358,7 +3358,7 @@ Close looking:
 
 ### The Winnower — Jean-François Millet (c. 1847 – 1848)
 URL: https://artclue.ferecord.com/works/millet-the-winnower-millet/
-Period: Realism · Medium: Oil on canvas · Size: 100.5 × 71 cm · Location: National Gallery, London · Primary source: https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet,_The_Winnower_(London).jpg
+Period: Realism · Medium: Oil on canvas · Size: 100.5 × 71 cm · Location: National Gallery, London
 
 No nymphs, no idyllic views — Millet gives the entire canvas over to dusty, back-breaking work inside a barn.
 
@@ -3372,7 +3372,7 @@ Close looking:
 
 ### The Sower — Jean-François Millet (1850)
 URL: https://artclue.ferecord.com/works/millet-the-sower-millet/
-Period: Realism · Medium: Oil on canvas · Size: 101.6 × 82.6 cm · Location: Museum of Fine Arts, Boston · Primary source: https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_The_Sower_-_Google_Art_Project.jpg
+Period: Realism · Medium: Oil on canvas · Size: 101.6 × 82.6 cm · Location: Museum of Fine Arts, Boston
 
 Why did a backlit peasant striding downhill haunt Vincent van Gogh enough to paint him again and again?
 
@@ -3386,7 +3386,7 @@ Close looking:
 
 ### Self-Portrait with a Black Dog — Gustave Courbet (1842)
 URL: https://artclue.ferecord.com/works/courbet-self-portrait-with-a-black-dog/
-Period: Realism · Medium: Oil on canvas · Size: 46.5 × 55.5 cm · Location: Petit Palais Museum, Paris · Primary source: https://commons.wikimedia.org/wiki/File:Gustave_Courbet_-_Selbstportr%C3%A4t_mit_schwarzem_Hund.jpg
+Period: Realism · Medium: Oil on canvas · Size: 46.5 × 55.5 cm · Location: Petit Palais Museum, Paris
 
 Ditching the stuffy studio portrait, a twenty-something Gustave Courbet sets himself among wild rocks.
 
@@ -3400,7 +3400,7 @@ Close looking:
 
 ### The Stone Breakers — Gustave Courbet (1849)
 URL: https://artclue.ferecord.com/works/courbet-the-stone-breakers/
-Period: Realism · Medium: Oil on canvas (destroyed in 1945) · Size: 165 × 257 cm · Location: Lost · Primary source: https://commons.wikimedia.org/wiki/File:Gustave_Courbet_-_The_Stonebreakers_-_WGA05457.jpg
+Period: Realism · Medium: Oil on canvas (destroyed in 1945) · Size: 165 × 257 cm · Location: Lost
 
 All that survives is an old photograph of a painting that gave two road labourers the scale of kings.
 
@@ -3414,7 +3414,7 @@ Close looking:
 
 ### Hoarfrost — Camille Pissarro (1873)
 URL: https://artclue.ferecord.com/works/pissarro-hoarfrost-pissarro/
-Period: Impressionism · Medium: Oil on canvas · Size: 65.5 × 93.2 cm · Location: Musée d’Orsay, Paris · Primary source: https://commons.wikimedia.org/wiki/File:Camille_Pissarro,_Gelee_blanche_(Hoarfrost),_1873.jpg
+Period: Impressionism · Medium: Oil on canvas · Size: 65.5 × 93.2 cm · Location: Musée d’Orsay, Paris
 
 No poetic snowfall here—Camille Pissarro builds a biting winter frost out of rough, gritty brushwork.
 
@@ -3428,7 +3428,7 @@ Close looking:
 
 ### Red Roofs — Camille Pissarro (1877)
 URL: https://artclue.ferecord.com/works/pissarro-red-roofs-pissarro/
-Period: Impressionism · Medium: Oil on canvas · Size: 54 × 65 cm · Location: Musée d’Orsay, Paris · Primary source: https://commons.wikimedia.org/wiki/File:Camille_Pissarro_-_Red_roofs,_corner_of_a_village,_winter_-_Google_Art_Project.jpg
+Period: Impressionism · Medium: Oil on canvas · Size: 54 × 65 cm · Location: Musée d’Orsay, Paris
 
 Trading mist and shimmer for dense brushwork, Camille Pissarro gives a winter village the heft of brick and stone.
 
@@ -3442,7 +3442,7 @@ Close looking:
 
 ### The Boulevard Montmartre on a Winter Morning — Camille Pissarro (1897)
 URL: https://artclue.ferecord.com/works/pissarro-the-boulevard-montmartre-on-a-winter-morning/
-Period: Impressionism · Medium: Oil on canvas · Size: 64.8 × 81.3 cm · Location: Metropolitan Museum of Art, New York · Primary source: https://commons.wikimedia.org/wiki/File:The_Boulevard_Montmartre_on_a_Winter_Morning_MET_DT1906.jpg
+Period: Impressionism · Medium: Oil on canvas · Size: 64.8 × 81.3 cm · Location: Metropolitan Museum of Art, New York
 
 After decades painting country mud, an ageing Camille Pissarro moved high above a Paris boulevard to watch the city wake.
 
@@ -3456,7 +3456,7 @@ Close looking:
 
 ### A Bar at the Folies-Bergère — Édouard Manet (1882)
 URL: https://artclue.ferecord.com/works/manet-a-bar-at-the-folies-bergere/
-Period: Realism · Medium: Oil on canvas · Size: 96 × 130 cm · Location: Courtauld Gallery, London · Primary source: https://commons.wikimedia.org/wiki/File:%22Un_Bar_aux_Folies-Berg%C3%A8re%22_by_%C3%89douard_Manet_(1882).jpg
+Period: Realism · Medium: Oil on canvas · Size: 96 × 130 cm · Location: Courtauld Gallery, London
 
 Chandeliers blaze and crowds swirl in the vast mirror behind her—so why does the barmaid look utterly detached?
 
@@ -3470,7 +3470,7 @@ Close looking:
 
 ### The Bellelli Family — Edgar Degas (1858 – 1869)
 URL: https://artclue.ferecord.com/works/degas-the-bellelli-family/
-Period: Impressionism · Medium: Oil on canvas · Size: 200 × 253 cm · Location: Musée d’Orsay, Paris · Primary source: https://commons.wikimedia.org/wiki/File:Edgar_Degas_-_The_Bellelli_Family_-_Google_Art_Project.jpg
+Period: Impressionism · Medium: Oil on canvas · Size: 200 × 253 cm · Location: Musée d’Orsay, Paris
 
 Four relatives gather in one drawing room, yet not a single gaze meets—a stately family portrait steeped in distance.
 
@@ -3484,7 +3484,7 @@ Close looking:
 
 ### A Cotton Office in New Orleans — Edgar Degas (1873)
 URL: https://artclue.ferecord.com/works/degas-a-cotton-office-in-new-orleans/
-Period: Impressionism · Medium: Oil on canvas · Size: 74 × 92 cm · Location: Pau Museum of Fine Arts · Primary source: https://commons.wikimedia.org/wiki/File:Cottonexchange1873-Degas.jpg
+Period: Impressionism · Medium: Oil on canvas · Size: 74 × 92 cm · Location: Pau Museum of Fine Arts
 
 Degas packed this New Orleans cotton brokerage with his own relatives—yet none poses as though for a family portrait.
 
@@ -3498,7 +3498,7 @@ Close looking:
 
 ### House of the Hanged Man — Paul Cézanne (1873)
 URL: https://artclue.ferecord.com/works/cezanne-the-house-of-the-hanged-man/
-Period: Post-Impressionism · Medium: Oil on canvas · Size: 55.5 × 66.3 cm · Location: Musée d’Orsay, Paris · Primary source: https://commons.wikimedia.org/wiki/File:La_Maison_du_pendu,_Auvers-sur-Oise,_par_Paul_C%C3%A9zanne,_FWN_81.jpg
+Period: Post-Impressionism · Medium: Oil on canvas · Size: 55.5 × 66.3 cm · Location: Musée d’Orsay, Paris
 
 Despite its grim title, House of the Hanged Man packs the canvas with sunlit, rock-solid village stonework.
 
@@ -3512,7 +3512,7 @@ Close looking:
 
 ### The Basket of Apples — Paul Cézanne (Circa 1893)
 URL: https://artclue.ferecord.com/works/cezanne-the-basket-of-apples/
-Period: Post-Impressionism · Medium: Oil on canvas · Size: 65 × 80 cm · Location: Art Institute of Chicago · Primary source: https://commons.wikimedia.org/wiki/File:Paul_C%C3%A9zanne_-_The_Basket_of_Apples_-_1926.252_-_Art_Institute_of_Chicago.jpg
+Period: Post-Impressionism · Medium: Oil on canvas · Size: 65 × 80 cm · Location: Art Institute of Chicago · Reference: https://www.artic.edu/artworks/111436/the-basket-of-apples
 
 Every rule of perspective breaks down up close in this still life—yet step back, and the whole table holds fast.
 
@@ -3526,7 +3526,7 @@ Close looking:
 
 ### The Card Players — Paul Cézanne (1894 – 1895)
 URL: https://artclue.ferecord.com/works/cezanne-the-card-players/
-Period: Post-Impressionism · Medium: Oil on canvas · Size: 47.5 × 57 cm · Location: Musée d’Orsay, Paris · Primary source: https://commons.wikimedia.org/wiki/File:Les_Joueurs_de_cartes,_par_Paul_C%C3%A9zanne.jpg
+Period: Post-Impressionism · Medium: Oil on canvas · Size: 47.5 × 57 cm · Location: Musée d’Orsay, Paris
 
 Two men bend over a card table—no tension over who wins, only a stillness heavy as stone.
 
@@ -3540,7 +3540,7 @@ Close looking:
 
 ### Apples and Oranges — Paul Cézanne (Circa 1899)
 URL: https://artclue.ferecord.com/works/cezanne-apples-and-oranges-cezanne/
-Period: Post-Impressionism · Medium: Oil on canvas · Size: 74 × 93 cm · Location: Musée d’Orsay, Paris · Primary source: https://commons.wikimedia.org/wiki/File:Nature_morte_aux_pommes_et_aux_oranges,_par_Paul_C%C3%A9zanne.jpg
+Period: Post-Impressionism · Medium: Oil on canvas · Size: 74 × 93 cm · Location: Musée d’Orsay, Paris
 
 Sumptuous and glowing, this fruit-laden table hides a quiet twist—no two objects share the same viewpoint.
 
@@ -3554,7 +3554,7 @@ Close looking:
 
 ### Women in the Garden — Claude Monet (1866)
 URL: https://artclue.ferecord.com/works/monet-women-in-the-garden/
-Period: Impressionism · Medium: Oil on canvas · Size: 255 × 205 cm · Location: Musée d’Orsay, Paris · Primary source: https://commons.wikimedia.org/wiki/File:Claude_Monet_024.jpg
+Period: Impressionism · Medium: Oil on canvas · Size: 255 × 205 cm · Location: Musée d’Orsay, Paris
 
 Hauling a two-metre canvas outdoors, Monet skipped heroic drama to chase tree shadows across white dresses.
 
@@ -3568,7 +3568,7 @@ Close looking:
 
 ### Haystacks (series) — Claude Monet (1890 – 1891)
 URL: https://artclue.ferecord.com/works/monet-haystacks-monet-series/
-Period: Impressionism · Medium: Oil on canvas (series) · Location: Art Institute of Chicago and many other places · Primary source: https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Stacks_of_Wheat_(End_of_Summer)_-_1985.1103_-_Art_Institute_of_Chicago.jpg
+Period: Impressionism · Medium: Oil on canvas (series) · Location: Art Institute of Chicago and many other places
 
 Season after season, Monet painted plain farm stacks—yet the stacks themselves were never the real subject.
 
@@ -3582,7 +3582,7 @@ Close looking:
 
 ### La Grenouillère — Pierre-Auguste Renoir (1869)
 URL: https://artclue.ferecord.com/works/renoir-la-grenouillere-renoir/
-Period: Impressionism · Medium: Oil on canvas · Size: 66.5 × 81 cm · Location: Nationalmuseum, Stockholm · Primary source: https://commons.wikimedia.org/wiki/File:Auguste_Renoir_-_La_Grenouill%C3%A8re_-_Google_Art_Project.jpg
+Period: Impressionism · Medium: Oil on canvas · Size: 66.5 × 81 cm · Location: Nationalmuseum, Stockholm
 
 Painting side by side with Monet at a riverside resort, Renoir couldn’t resist the lively crowd on shore.
 
@@ -3596,7 +3596,7 @@ Close looking:
 
 ### The Theatre Box — Pierre-Auguste Renoir (1874)
 URL: https://artclue.ferecord.com/works/renoir-la-loge/
-Period: Impressionism · Medium: Oil on canvas · Size: 80 × 63.5 cm · Location: Courtauld Gallery, London · Primary source: https://commons.wikimedia.org/wiki/File:La_Loge_de_P.-A._Renoir_(Fondation_Vuitton,_Paris)_(46499625955).jpg
+Period: Impressionism · Medium: Oil on canvas · Size: 80 × 63.5 cm · Location: Courtauld Gallery, London
 
 At the Paris Opera, not an inch of the stage appears—so what are this dressed-up couple actually watching?
 
@@ -3610,7 +3610,7 @@ Close looking:
 
 ### Vision after the Sermon — Paul Gauguin (1888)
 URL: https://artclue.ferecord.com/works/gauguin-vision-after-the-sermon/
-Period: Post-Impressionism · Medium: Oil on canvas · Size: 72.2 × 91 cm · Location: National Gallery of Scotland, Edinburgh · Primary source: https://commons.wikimedia.org/wiki/File:La_vision_apr%C3%A8s_le_sermon_(Paul_Gauguin).jpg
+Period: Post-Impressionism · Medium: Oil on canvas · Size: 72.2 × 91 cm · Location: National Gallery of Scotland, Edinburgh
 
 Fresh from a village sermon, Gauguin sets the Breton women’s inward vision blazing straight across the countryside.
 
@@ -3624,7 +3624,7 @@ Close looking:
 
 ### The Yellow Christ — Paul Gauguin (1889)
 URL: https://artclue.ferecord.com/works/gauguin-the-yellow-christ/
-Period: Post-Impressionism · Medium: Oil on canvas · Size: 92.1 × 73.3 cm · Location: Buffalo AKG Art Museum, Buffalo · Primary source: https://commons.wikimedia.org/wiki/File:Paul_Gauguin_-_The_Yellow_Christ_(Le_Christ_jaune)_1889.jpg
+Period: Post-Impressionism · Medium: Oil on canvas · Size: 92.1 × 73.3 cm · Location: Buffalo AKG Art Museum, Buffalo
 
 No dim chapel, no spilled blood: Gauguin plants a yellow Christ beside an autumn Breton field.
 
@@ -3638,7 +3638,7 @@ Close looking:
 
 ### Nevermore — Paul Gauguin (1897)
 URL: https://artclue.ferecord.com/works/gauguin-nevermore-gauguin/
-Period: Post-Impressionism · Medium: Oil on canvas · Size: 60.5 × 116 cm · Location: Courtauld Gallery, London · Primary source: https://commons.wikimedia.org/wiki/File:Paul_Gauguin_091.jpg
+Period: Post-Impressionism · Medium: Oil on canvas · Size: 60.5 × 116 cm · Location: Courtauld Gallery, London
 
 Stretched across a warm bed, a woman fills this shadowy Tahitian room with quiet wariness.
 
@@ -3652,7 +3652,7 @@ Close looking:
 
 ### The Potato Eaters — Vincent van Gogh (1885)
 URL: https://artclue.ferecord.com/works/van-gogh-the-potato-eaters/
-Period: Post-Impressionism · Medium: Oil on canvas · Size: 82 × 114 cm · Location: Van Gogh Museum Amsterdam · Primary source: https://commons.wikimedia.org/wiki/File:De_aardappeleters_-_s0005V1962_-_Van_Gogh_Museum.jpg
+Period: Post-Impressionism · Medium: Oil on canvas · Size: 82 × 114 cm · Location: Van Gogh Museum Amsterdam
 
 Before his love affair with yellow, Vincent van Gogh used earthy mud-tones to paint a rough peasant supper.
 
@@ -3666,7 +3666,7 @@ Close looking:
 
 ### Sunflowers — Vincent van Gogh (1888)
 URL: https://artclue.ferecord.com/works/van-gogh-sunflowers-van-gogh-series/
-Period: Post-Impressionism · Medium: Oil on canvas · Size: 92.1 × 73 cm · Location: National Gallery, London · Primary source: https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_127.jpg
+Period: Post-Impressionism · Medium: Oil on canvas · Size: 92.1 × 73 cm · Location: National Gallery, London
 
 Yellow painted almost entirely in yellow, this blazing bouquet was meant to welcome Gauguin to his guest room.
 
@@ -3680,7 +3680,7 @@ Close looking:
 
 ### Self-Portrait with Bandaged Ear — Vincent van Gogh (1889)
 URL: https://artclue.ferecord.com/works/van-gogh-self-portrait-with-bandaged-ear/
-Period: Post-Impressionism · Medium: Oil on canvas · Size: 60.5 × 50 cm · Location: Courtauld Gallery, London · Primary source: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Self-portrait_with_bandaged_ear_(1889,_Courtauld_Institute).jpg
+Period: Post-Impressionism · Medium: Oil on canvas · Size: 60.5 × 50 cm · Location: Courtauld Gallery, London
 
 Home from hospital after severing his ear, Van Gogh stands bandaged in his studio—calm, unsentimental, unbroken.
 
@@ -3694,7 +3694,7 @@ Close looking:
 
 ### Bathers at Asnières — Georges Seurat (1884)
 URL: https://artclue.ferecord.com/works/seurat-bathers-at-asnieres/
-Period: Post-Impressionism · Medium: Oil on canvas · Size: 201 × 301.5 cm · Location: National Gallery, London · Primary source: https://commons.wikimedia.org/wiki/File:Baigneurs_a_Asnieres.jpg
+Period: Post-Impressionism · Medium: Oil on canvas · Size: 201 × 301.5 cm · Location: National Gallery, London
 
 Working-class boys bathing on a summer afternoon, elevated by Georges Seurat to a monumental classical frieze.
 
@@ -3708,7 +3708,7 @@ Close looking:
 
 ### Models — Georges Seurat (1886 – 1888)
 URL: https://artclue.ferecord.com/works/seurat-models-seurat/
-Period: Post-Impressionism · Medium: Oil on canvas · Size: 200 × 249.9 cm · Location: Barnes Foundation, Philadelphia · Primary source: https://commons.wikimedia.org/wiki/File:Georges_Seurat_-_Models_(Poseuses)_-_BF811_-_Barnes_Foundation.jpg
+Period: Post-Impressionism · Medium: Oil on canvas · Size: 200 × 249.9 cm · Location: Barnes Foundation, Philadelphia
 
 Mocked for figures as stiff as puppets, Seurat brought his tiny dots indoors to paint three studio nudes.
 
@@ -3722,7 +3722,7 @@ Close looking:
 
 ### Young Woman Powdering Herself — Georges Seurat (1889 – 1890)
 URL: https://artclue.ferecord.com/works/seurat-young-woman-powdering-herself/
-Period: Post-Impressionism · Medium: Oil on canvas · Size: 95.5 × 79.5 cm · Location: Courtauld Gallery, London · Primary source: https://commons.wikimedia.org/wiki/File:Young_Woman_Powdering_Herself_Georges_Seurat.jpg
+Period: Post-Impressionism · Medium: Oil on canvas · Size: 95.5 × 79.5 cm · Location: Courtauld Gallery, London
 
 Fiercely private in life, Seurat tucked both his secret lover and himself inside this boudoir.
 
@@ -3736,7 +3736,7 @@ Close looking:
 
 ### The Sick Child — Edvard Munch (1885 – 1886)
 URL: https://artclue.ferecord.com/works/munch-the-sick-child-munch/
-Period: Modern Art · Medium: Oil on canvas · Size: 120 × 118.5 cm · Location: National Museum Oslo · Primary source: https://commons.wikimedia.org/wiki/File:Munch_Det_Syke_Barn_1885-86.jpg
+Period: Modern Art · Medium: Oil on canvas · Size: 120 × 118.5 cm · Location: National Museum Oslo
 
 Outlines melt into murky grey haze in the dim sickroom Edvard Munch painted again and again all his life.
 
@@ -3750,7 +3750,7 @@ Close looking:
 
 ### Puberty — Edvard Munch (1894 – 1895)
 URL: https://artclue.ferecord.com/works/munch-puberty-painting/
-Period: Modern Art · Medium: Oil on canvas · Size: 151.5 × 110 cm · Location: National Museum Oslo · Primary source: https://commons.wikimedia.org/wiki/File:Puberty_(1894-95)_by_Edvard_Munch.jpg
+Period: Modern Art · Medium: Oil on canvas · Size: 151.5 × 110 cm · Location: National Museum Oslo
 
 Stripped of myth and soft light, a girl sits alone on a bare bed—growing up rendered with raw unease.
 
@@ -3764,7 +3764,7 @@ Close looking:
 
 ### Improvisation 28 (Second Version) — Wassily Kandinsky (1912)
 URL: https://artclue.ferecord.com/works/kandinsky-improvisation-28-second-version/
-Period: Modern Art · Medium: Oil on canvas · Size: 112.6 × 162.5 cm · Location: Guggenheim Museum, New York · Primary source: https://commons.wikimedia.org/wiki/File:Vasily_Kandinsky_Improvisation_28_(second_version).jpg
+Period: Modern Art · Medium: Oil on canvas · Size: 112.6 × 162.5 cm · Location: Guggenheim Museum, New York
 
 Outlines break apart and colours drift free—a canvas best looked at the way you listen to music.
 
@@ -3778,7 +3778,7 @@ Close looking:
 
 ### Composition VIII — Wassily Kandinsky (1923)
 URL: https://artclue.ferecord.com/works/kandinsky-composition-viii/
-Period: Modern Art · Medium: Oil on canvas · Size: 140 × 201 cm · Location: Guggenheim Museum, New York · Primary source: https://commons.wikimedia.org/wiki/File:Kandinsky_-_Composition_8,_July_1923.jpg
+Period: Modern Art · Medium: Oil on canvas · Size: 140 × 201 cm · Location: Guggenheim Museum, New York
 
 Leaving his wild early brushwork behind, Wassily Kandinsky scores a cool geometry of circles, triangles and space.
 
@@ -3792,7 +3792,7 @@ Close looking:
 
 ### Yellow-Red-Blue — Wassily Kandinsky (1925)
 URL: https://artclue.ferecord.com/works/kandinsky-yellow-red-blue/
-Period: Modern Art · Medium: Oil on canvas · Size: 128 × 201.5 cm · Location: Centre Pompidou, Paris · Primary source: https://commons.wikimedia.org/wiki/File:Kandinsky_-_Jaune_Rouge_Bleu.jpg
+Period: Modern Art · Medium: Oil on canvas · Size: 128 × 201.5 cm · Location: Centre Pompidou, Paris
 
 Bright and angular on the left, deep and rounded on the right—one canvas holds two opposing temperaments.
 
@@ -3806,7 +3806,7 @@ Close looking:
 
 ### Woman with a Hat — Henri Matisse (1905)
 URL: https://artclue.ferecord.com/works/matisse-woman-with-a-hat/
-Period: Modern Art · Medium: Oil on canvas · Size: 80 × 60 cm · Location: San Francisco Museum of Modern Art · Primary source: https://commons.wikimedia.org/wiki/File:Matisse-Woman-with-a-Hat.jpg
+Period: Modern Art · Medium: Oil on canvas · Size: 80 × 60 cm · Location: San Francisco Museum of Modern Art
 
 Green down her nose, orange across her cheek—this jeered portrait of Henri Matisse's wife shocked Paris.
 
@@ -3820,7 +3820,7 @@ Close looking:
 
 ### The Red Studio — Henri Matisse (1911)
 URL: https://artclue.ferecord.com/works/matisse-the-red-studio/
-Period: Modern Art · Medium: Oil on canvas · Size: 181 × 219.1 cm · Location: Museum of Modern Art, New York · Primary source: https://commons.wikimedia.org/wiki/File:L%27Atelier_rouge,_par_Henri_Matisse.jpg
+Period: Modern Art · Medium: Oil on canvas · Size: 181 × 219.1 cm · Location: Museum of Modern Art, New York
 
 A flood of red swallows the whole room, sparing only the artworks inside it.
 
@@ -3834,7 +3834,7 @@ Close looking:
 
 ### Blue Nude II — Henri Matisse (1952)
 URL: https://artclue.ferecord.com/works/matisse-blue-nudes/
-Period: Modern Art · Medium: Gouache-painted paper cut-outs · Size: 116.2 × 88.9 cm · Location: Centre Pompidou, Paris · Primary source: https://www.centrepompidou.fr/en/ressources/oeuvre/cnyjxX
+Period: Modern Art · Medium: Gouache-painted paper cut-outs · Size: 116.2 × 88.9 cm · Location: Centre Pompidou, Paris · Reference: https://www.centrepompidou.fr/en/ressources/oeuvre/cnyjxX
 
 Separate scraps of blue paper never touch—how did Matisse carve a seated body with scissors?
 
@@ -3844,7 +3844,7 @@ This is the second work in Matisse's late "Blue Nude" series. After having sheet
 
 ### The Snail — Henri Matisse (1953)
 URL: https://artclue.ferecord.com/works/matisse-the-snail/
-Period: Modern Art · Medium: Gouache-painted paper cut-outs · Size: 287 × 288 cm · Location: Tate Gallery, London · Primary source: https://www.tate.org.uk/art/artworks/matisse-the-snail-t00540
+Period: Modern Art · Medium: Gouache-painted paper cut-outs · Size: 287 × 288 cm · Location: Tate Gallery, London · Reference: https://www.tate.org.uk/art/artworks/matisse-the-snail-t00540
 
 There isn't a snail in sight—yet blocks of painted paper coil into a slow, turning rhythm.
 
@@ -3854,7 +3854,7 @@ In his final years, Matisse had assistants coat large sheets in different gouach
 
 ### The Old Guitarist — Pablo Picasso (1903 – 1904)
 URL: https://artclue.ferecord.com/works/picasso-the-old-guitarist/
-Period: Modern Art · Medium: Oil on panel · Size: 121 × 92 cm · Location: Art Institute of Chicago
+Period: Modern Art · Medium: Oil on panel · Size: 121 × 92 cm · Location: Art Institute of Chicago · Reference: https://zh.wikipedia.org/w/index.php?search=%E8%80%81%E5%90%89%E4%BB%96%E6%89%8B+%E6%AF%95%E5%8A%A0%E7%B4%A2&variant=zh-cn
 
 Cold blue drowns the entire panel—except for the guitar, still holding its warm wood tone.
 
@@ -3868,7 +3868,7 @@ Close looking:
 
 ### Portrait of Gertrude Stein — Pablo Picasso (1905 – 1906)
 URL: https://artclue.ferecord.com/works/picasso-portrait-of-gertrude-stein/
-Period: Modern Art · Medium: Oil on canvas · Size: 99.6 × 81.3 cm · Location: Metropolitan Museum of Art, New York
+Period: Modern Art · Medium: Oil on canvas · Size: 99.6 × 81.3 cm · Location: Metropolitan Museum of Art, New York · Reference: https://zh.wikipedia.org/w/index.php?search=%E6%A0%BC%E7%89%B9%E9%B2%81%E5%BE%B7%C2%B7%E6%96%AF%E6%B3%B0%E5%9B%A0%E5%83%8F+%E6%AF%95%E5%8A%A0%E7%B4%A2&variant=zh-cn
 
 After nearly a year of sittings, the face looked nothing like her—so why did she swear it was her?
 
@@ -3882,7 +3882,7 @@ Close looking:
 
 ### Still Life with Chair Caning — Pablo Picasso (1912)
 URL: https://artclue.ferecord.com/works/picasso-still-life-with-chair-caning/
-Period: Modern Art · Medium: Oil paint, oilcloth collage, canvas · Size: 27 × 35 cm · Location: Musée national Picasso-Paris, Paris · Primary source: https://www.museepicassoparis.fr/fr/chefs-d-oeuvre/nature-morte-a-la-chaise-cannee/
+Period: Modern Art · Medium: Oil paint, oilcloth collage, canvas · Size: 27 × 35 cm · Location: Musée national Picasso-Paris, Paris · Reference: https://www.museepicassoparis.fr/fr/chefs-d-oeuvre/nature-morte-a-la-chaise-cannee/
 
 Every painted cup shatters into planes—yet the neatest detail on this oval isn't painted at all.
 
@@ -3896,7 +3896,7 @@ Close looking:
 
 ### Three Musicians — Pablo Picasso (1921)
 URL: https://artclue.ferecord.com/works/picasso-three-musicians-picasso/
-Period: Modern Art · Medium: Oil on canvas · Size: 200.7 × 222.9 cm · Location: Museum of Modern Art, New York
+Period: Modern Art · Medium: Oil on canvas · Size: 200.7 × 222.9 cm · Location: Museum of Modern Art, New York · Reference: https://zh.wikipedia.org/zh-cn/%E4%B8%89%E5%80%8B%E9%9F%B3%E6%A8%82%E5%AE%B6
 
 Sharp blocks of colour lock into three masked players crammed onto a dark box of a stage.
 
@@ -3910,7 +3910,7 @@ Close looking:
 
 ### Guernica — Pablo Picasso (1937)
 URL: https://artclue.ferecord.com/works/picasso-guernica-picasso/
-Period: Modern Art · Medium: Oil on canvas · Size: 349 × 776 cm · Location: Reina Sofía Museum, Madrid
+Period: Modern Art · Medium: Oil on canvas · Size: 349 × 776 cm · Location: Reina Sofía Museum, Madrid · Reference: https://zh.wikipedia.org/zh-cn/%E6%A0%BC%E5%B0%94%E5%B0%BC%E5%8D%A1%20(%E7%BB%98%E7%94%BB)
 
 No warplanes appear—only black, white, grey, and screaming with nowhere left to run.
 
@@ -3920,7 +3920,7 @@ In April 1937, during the Spanish Civil War, Nazi German and Italian air forces 
 
 ### Weeping Woman — Pablo Picasso (1937)
 URL: https://artclue.ferecord.com/works/picasso-the-weeping-woman/
-Period: Modern Art · Medium: Oil on canvas · Size: 60.8 × 50 cm · Location: Tate Gallery, London
+Period: Modern Art · Medium: Oil on canvas · Size: 60.8 × 50 cm · Location: Tate Gallery, London · Reference: https://zh.wikipedia.org/zh-cn/%E5%93%AD%E6%B3%A3%E7%9A%84%E5%A5%B3%E4%BA%BA
 
 No muted gloom here: jarring yellow, green, and red shatter silent grief into razor edges.
 
@@ -3930,7 +3930,7 @@ Around the time of "Guernica", Picasso painted weeping women again and again, dr
 
 ### Nude Descending a Staircase, No. 2 — Marcel Duchamp (1912)
 URL: https://artclue.ferecord.com/works/duchamp-nude-descending-a-staircase-no-2/
-Period: Modern Art · Medium: Oil on canvas · Size: 147 × 89.2 cm · Location: Philadelphia Museum of Art
+Period: Modern Art · Medium: Oil on canvas · Size: 147 × 89.2 cm · Location: Philadelphia Museum of Art · Reference: https://zh.wikipedia.org/zh-cn/%E4%B8%8B%E6%A8%93%E7%9A%84%E8%A3%B8%E5%A5%B3%E4%BA%8C%E8%99%9F
 
 Titled a nude, it shows no soft flesh—only a stack of mechanical parts marching downstairs.
 
@@ -3944,7 +3944,7 @@ Close looking:
 
 ### Bicycle Wheel — Marcel Duchamp (1913)
 URL: https://artclue.ferecord.com/works/duchamp-bicycle-wheel/
-Period: Modern Art · Medium: Readymade / mixed media · Size: 128.3 cm high · Location: Original lost; 1951 version at the Museum of Modern Art, New York · Primary source: https://commons.wikimedia.org/wiki/File:Bicycle_wheel_by_Marcel_Duchamp,_1913,_this_version_1964_-_Galleria_nazionale_d%27arte_moderna_-_Rome,_Italy_-_DSC05467.jpg
+Period: Modern Art · Medium: Readymade / mixed media · Size: 128.3 cm high · Location: Original lost; 1951 version at the Museum of Modern Art, New York
 
 Nothing carved, nothing painted: two factory objects bolted together—how is this sculpture?
 
@@ -3958,7 +3958,7 @@ Close looking:
 
 ### The Large Glass — Marcel Duchamp (1915 – 1923)
 URL: https://artclue.ferecord.com/works/duchamp-the-bride-stripped-bare-by-her-bachelors-even/
-Period: Modern Art · Medium: Mixed materials (oil paint, varnish, lead foil, lead wire and dust on two glass panels) · Size: 277.5 × 175.9 cm · Location: Philadelphia Museum of Art
+Period: Modern Art · Medium: Mixed materials (oil paint, varnish, lead foil, lead wire and dust on two glass panels) · Size: 277.5 × 175.9 cm · Location: Philadelphia Museum of Art · Reference: https://zh.wikipedia.org/zh-cn/%E6%96%B0%E5%A8%98%E7%94%9A%E8%87%B3%E8%A2%AB%E5%85%89%E6%A3%8D%E5%80%91%E6%89%92%E5%85%89%E4%BA%86%E8%A1%A3%E6%9C%8D
 
 Trading canvas for glass, Duchamp spent eight years mapping desire as a cold technical blueprint.
 
@@ -3972,7 +3972,7 @@ Close looking:
 
 ### Étant donnés: 1. The Waterfall, 2. The Illuminating Gas — Marcel Duchamp (1946 – 1966)
 URL: https://artclue.ferecord.com/works/duchamp-etant-donnes/
-Period: Modern Art · Medium: Mixed-media installation (wooden door, brick, velvet, twigs, leather, glass, lighting and other materials) · Location: Philadelphia Museum of Art · Primary source: https://www.philamuseum.org/objects/65633
+Period: Modern Art · Medium: Mixed-media installation (wooden door, brick, velvet, twigs, leather, glass, lighting and other materials) · Location: Philadelphia Museum of Art · Reference: https://www.philamuseum.org/objects/65633
 
 Step into the gallery and face a shut wooden door—lean to its peepholes, and viewing turns voyeur.
 
@@ -3982,7 +3982,7 @@ In his later years, Duchamp worked on this in secret in his studio for twenty ye
 
 ### The Attirement of the Bride — Max Ernst (1940)
 URL: https://artclue.ferecord.com/works/guggenheim-attirement-of-the-bride/
-Period: Modern Art · Medium: Oil on canvas · Size: 129.6 × 96.3 cm · Location: Peggy Guggenheim Collection, Venice · Primary source: https://www.guggenheim-venice.it/en/art/works/attirement-of-the-bride/
+Period: Modern Art · Medium: Oil on canvas · Size: 129.6 × 96.3 cm · Location: Peggy Guggenheim Collection, Venice · Reference: https://www.guggenheim-venice.it/en/art/works/attirement-of-the-bride/
 
 Cloaked in crimson feathers among half-human, half-bird guests, this eerie bride raises one question: whose wedding is it?
 
@@ -3992,7 +3992,7 @@ The Surrealist Max Ernst painted this strange ceremony in 1940. In his hands, we
 
 ### Bird in Space — Constantin Brâncuși (1932 – 1940)
 URL: https://artclue.ferecord.com/works/guggenheim-bird-in-space/
-Period: Modern Art · Medium: Sculpture · Location: Peggy Guggenheim Collection, Venice · Primary source: https://www.guggenheim-venice.it/en/art/works/bird-in-space/
+Period: Modern Art · Medium: Sculpture · Location: Peggy Guggenheim Collection, Venice · Reference: https://www.guggenheim-venice.it/en/art/works/bird-in-space/
 
 No wings, no feathers: with a single sleek curve, Constantin Brâncuși holds the very instant of flight.
 
@@ -4002,7 +4002,7 @@ Constantin Brâncuși returned to Bird in Space across several materials over th
 
 ### Alchemy — Jackson Pollock (1947)
 URL: https://artclue.ferecord.com/works/guggenheim-alchemy-painting/
-Period: Modern Art · Medium: Oil paint, aluminum paint, alkyd enamel, sand, gravel, fiber, wooden sticks, canvas · Size: 114.6 × 221.3 cm · Location: Peggy Guggenheim Collection, Venice · Primary source: https://www.guggenheim-venice.it/en/art/works/alchemy/
+Period: Modern Art · Medium: Oil paint, aluminum paint, alkyd enamel, sand, gravel, fiber, wooden sticks, canvas · Size: 114.6 × 221.3 cm · Location: Peggy Guggenheim Collection, Venice · Reference: https://www.guggenheim-venice.it/en/art/works/alchemy/
 
 Sand, gravel, and sticks mixed into industrial paint: Jackson Pollock wasn't trying to brew gold on this canvas.
 
@@ -4012,7 +4012,7 @@ Alchemy is one of Jackson Pollock's earliest poured paintings from 1947, now in 
 
 ### Soft Construction with Boiled Beans (Premonition of Civil War) — Salvador Dalí (1936)
 URL: https://artclue.ferecord.com/works/dali-soft-construction-with-boiled-beans-premonition-of-civil-war/
-Period: Modern Art · Medium: Oil on canvas · Size: 100 × 99.9 cm · Location: Philadelphia Museum of Art
+Period: Modern Art · Medium: Oil on canvas · Size: 100 × 99.9 cm · Location: Philadelphia Museum of Art · Reference: https://zh.wikipedia.org/zh-cn/%E5%86%85%E6%88%98%E7%9A%84%E9%A2%84%E6%84%9F
 
 Monstrous limbs tear violently at one another while a few ordinary boiled beans sit scattered at their feet.
 
@@ -4022,7 +4022,7 @@ Completed in 1936—the very year the Spanish Civil War erupted—Soft Construct
 
 ### Metamorphosis of Narcissus — Salvador Dalí (1937)
 URL: https://artclue.ferecord.com/works/dali-metamorphosis-of-narcissus/
-Period: Modern Art · Medium: Oil on canvas · Size: 51.1 × 78.1 cm · Location: Tate Gallery, London · Primary source: https://www.tate.org.uk/art/artworks/dali-metamorphosis-of-narcissus-t02343
+Period: Modern Art · Medium: Oil on canvas · Size: 51.1 × 78.1 cm · Location: Tate Gallery, London · Reference: https://www.tate.org.uk/art/artworks/dali-metamorphosis-of-narcissus-t02343
 
 Stare long enough at the boy bowed by the pool, and he shifts before your eyes into a stone hand cradling an egg.
 
@@ -4032,7 +4032,7 @@ In Greek myth, Narcissus falls in love with his reflection and transforms into t
 
 ### Dream Caused by the Flight of a Bee around a Pomegranate a Second before Awakening — Salvador Dalí (Circa 1944)
 URL: https://artclue.ferecord.com/works/dali-dream-caused-by-the-flight-of-a-bee-around-a-pomegranate-a-second-before-awakening/
-Period: Modern Art · Medium: Oil on panel · Size: 51 × 40.5 cm · Location: Thyssen-Bornemisza Museum, Madrid · Primary source: https://catalogues.salvador-dali.org/catalogues/en/heritageobject/1199-46ee/
+Period: Modern Art · Medium: Oil on panel · Size: 51 × 40.5 cm · Location: Thyssen-Bornemisza Museum, Madrid · Reference: https://catalogues.salvador-dali.org/catalogues/en/heritageobject/1199-46ee/
 
 A bee's buzz a split second before waking conjures a mid-air chain of pomegranate, giant fish, tigers, and bayonet.
 
@@ -4042,7 +4042,7 @@ Salvador Dalí gave this small panel—now in the Thyssen-Bornemisza Museum, Mad
 
 ### Christ of Saint John of the Cross — Salvador Dalí (1951)
 URL: https://artclue.ferecord.com/works/dali-christ-of-saint-john-of-the-cross/
-Period: Modern Art · Medium: Oil on canvas · Size: 205 × 116 cm · Location: Kelvingrove Art Gallery and Museum, Glasgow
+Period: Modern Art · Medium: Oil on canvas · Size: 205 × 116 cm · Location: Kelvingrove Art Gallery and Museum, Glasgow · Reference: https://zh.wikipedia.org/zh-cn/%E5%8D%81%E5%AD%97%E8%8B%A5%E6%9C%9B%E7%9A%84%E5%9F%BA%E7%9D%A3
 
 No face, no nail wounds, not a drop of blood: Salvador Dalí looks straight down from high above the Cross.
 
@@ -4052,7 +4052,7 @@ That startling vantage point came from a small drawing by the sixteenth-century 
 
 ### The Sacrament of the Last Supper — Salvador Dalí (1955)
 URL: https://artclue.ferecord.com/works/dali-the-sacrament-of-the-last-supper/
-Period: Modern Art · Medium: Oil on canvas · Size: 166.7 × 267 cm · Location: National Gallery of Art, Washington, DC · Primary source: https://www.nga.gov/artworks/46590-sacrament-last-supper
+Period: Modern Art · Medium: Oil on canvas · Size: 166.7 × 267 cm · Location: National Gallery of Art, Washington, DC · Reference: https://www.nga.gov/artworks/46590-sacrament-last-supper
 
 Twelve apostles bow their heads in near-mirror symmetry as the Last Supper unfolds inside a giant glass polyhedron.
 
@@ -4062,7 +4062,7 @@ Unlike Leonardo da Vinci's scene of uproar at the naming of a traitor, The Sacra
 
 ### The Moon-Woman — Jackson Pollock (1942)
 URL: https://artclue.ferecord.com/works/pollock-the-moon-woman/
-Period: Modern Art · Medium: Oil on canvas · Size: 175.2 × 109.3 cm · Location: Peggy Guggenheim Collection, Venice · Primary source: https://www.guggenheim-venice.it/en/art/works/the-moon-woman/
+Period: Modern Art · Medium: Oil on canvas · Size: 175.2 × 109.3 cm · Location: Peggy Guggenheim Collection, Venice · Reference: https://www.guggenheim-venice.it/en/art/works/the-moon-woman/
 
 Before he ever cast aside the brush, Jackson Pollock sliced a woman apart amid bright colour blocks and slashing lines.
 
@@ -4072,7 +4072,7 @@ This was 1942, five years before Jackson Pollock's celebrated drip paintings, an
 
 ### Mural — Jackson Pollock (1943)
 URL: https://artclue.ferecord.com/works/pollock-mural-1943/
-Period: Modern Art · Medium: Oil, casein paint, canvas · Size: 243 × 604 cm · Location: Stanley Museum of Art, Iowa City · Primary source: https://stanleymuseum.uiowa.edu/jackson-pollock-mural
+Period: Modern Art · Medium: Oil, casein paint, canvas · Size: 243 × 604 cm · Location: Stanley Museum of Art, Iowa City · Reference: https://stanleymuseum.uiowa.edu/jackson-pollock-mural
 
 Titled Mural, yet painted off the wall: this hallway commission propelled Jackson Pollock beyond the easel for good.
 
@@ -4082,7 +4082,7 @@ In 1943, the collector Peggy Guggenheim commissioned Jackson Pollock to paint a 
 
 ### No. 1A, 1948 — Jackson Pollock (1948)
 URL: https://artclue.ferecord.com/works/pollock-number-1a-1948/
-Period: Modern Art · Medium: Oil paint, enamel paint, canvas · Size: 172.7 × 264.2 cm · Location: Museum of Modern Art, New York · Primary source: https://www.moma.org/collection/works/78699
+Period: Modern Art · Medium: Oil paint, enamel paint, canvas · Size: 172.7 × 264.2 cm · Location: Museum of Modern Art, New York · Reference: https://www.moma.org/collection/works/78699
 
 Poured entirely from mid-air, save for a row of crisp handprints pressed right into the canvas edge.
 
@@ -4092,7 +4092,7 @@ Jackson Pollock laid the unstretched canvas flat on the floor and circled all fo
 
 ### Autumn Rhythm (Number 30) — Jackson Pollock (1950)
 URL: https://artclue.ferecord.com/works/pollock-autumn-rhythm-number-30/
-Period: Modern Art · Medium: Enamel paint, canvas · Size: 266.7 × 525.8 cm · Location: Metropolitan Museum of Art, New York · Primary source: https://www.metmuseum.org/art/collection/search/488978
+Period: Modern Art · Medium: Enamel paint, canvas · Size: 266.7 × 525.8 cm · Location: Metropolitan Museum of Art, New York · Reference: https://www.metmuseum.org/art/collection/search/488978
 
 Named for autumn, yet not a single fallen leaf appears—only the brisk, sweeping beat of painted lines.
 
@@ -4102,7 +4102,7 @@ Painted in the autumn of 1950 on the floor of Jackson Pollock's Long Island barn
 
 ### One: No. 31, 1950 — Jackson Pollock (1950)
 URL: https://artclue.ferecord.com/works/pollock-one-number-31-1950/
-Period: Modern Art · Medium: Oil paint, enamel paint, canvas · Size: 269.5 × 530.8 cm · Location: Museum of Modern Art, New York · Primary source: https://www.moma.org/collection/works/78386
+Period: Modern Art · Medium: Oil paint, enamel paint, canvas · Size: 269.5 × 530.8 cm · Location: Museum of Modern Art, New York · Reference: https://www.moma.org/collection/works/78386
 
 Over five metres wide, without a single focal point—and distilled to a title of just one word.
 
@@ -4112,7 +4112,7 @@ Painted in 1950, One: No. 31, 1950—now at the Museum of Modern Art, New York�
 
 ### Blue Poles — Jackson Pollock (1952)
 URL: https://artclue.ferecord.com/works/pollock-blue-poles/
-Period: Modern Art · Medium: Enamel paint, aluminum paint, glass fragments, canvas · Size: 210 × 486.8 cm · Location: National Gallery of Australia, Canberra · Primary source: https://bluepoles.nga.gov.au/artwork/blue-poles/
+Period: Modern Art · Medium: Enamel paint, aluminum paint, glass fragments, canvas · Size: 210 × 486.8 cm · Location: National Gallery of Australia, Canberra · Reference: https://bluepoles.nga.gov.au/artwork/blue-poles/
 
 Australians were far from convinced when their national gallery spent A$1.3 million on a canvas of flung paint.
 
@@ -4122,7 +4122,7 @@ Jackson Pollock never stretched this canvas on an easel; he laid it flat on the 
 
 ### Campbell’s Soup Cans — Andy Warhol (1962)
 URL: https://artclue.ferecord.com/works/warhol-campbell-s-soup-cans/
-Period: Modern Art · Medium: Synthetic polymer paint, canvas (series of 32 pieces) · Size: 246.4 × 414 cm · Location: Museum of Modern Art, New York · Primary source: https://commons.wikimedia.org/wiki/File:Campbell%27s_Soup_Cans_by_Andy_Warhol.jpg
+Period: Modern Art · Medium: Synthetic polymer paint, canvas (series of 32 pieces) · Size: 246.4 × 414 cm · Location: Museum of Modern Art, New York
 
 Thirty-two red-and-white soup cans lined a gallery wall, marching the supermarket aisle straight into fine art.
 
@@ -4136,7 +4136,7 @@ Close looking:
 
 ### Green Coca-Cola Bottles — Andy Warhol (1962)
 URL: https://artclue.ferecord.com/works/warhol-green-coca-cola-bottles/
-Period: Modern Art · Medium: Acrylic, silkscreen, pencil, canvas · Size: 210.2 × 120.5 cm · Location: Whitney Museum of American Art, New York
+Period: Modern Art · Medium: Acrylic, silkscreen, pencil, canvas · Size: 210.2 × 120.5 cm · Location: Whitney Museum of American Art, New York · Reference: https://zh.wikipedia.org/zh-cn/%E7%B6%A0%E8%89%B2%E5%8F%AF%E5%8F%A3%E5%8F%AF%E6%A8%82%E7%93%B6
 
 One hundred and twelve green Coke bottles march in neat rows—until you step closer and spot every smudge and slip.
 
@@ -4146,7 +4146,7 @@ Using the commercial silkscreen process of poster advertising, Andy Warhol lifte
 
 ### Gold Marilyn Monroe — Andy Warhol (1962)
 URL: https://artclue.ferecord.com/works/warhol-gold-marilyn-monroe/
-Period: Modern Art · Medium: Screen ink, acrylic, canvas · Size: 211.5 × 144.8 cm · Location: Museum of Modern Art, New York · Primary source: https://www.moma.org/collection/works/79737
+Period: Modern Art · Medium: Screen ink, acrylic, canvas · Size: 211.5 × 144.8 cm · Location: Museum of Modern Art, New York · Reference: https://www.moma.org/collection/works/79737
 
 An expanse of empty gold paint frames a single publicity still of Marilyn Monroe, turning stardom into a modern icon.
 
@@ -4156,7 +4156,7 @@ After Monroe’s sudden death in August 1962, Andy Warhol turned to a publicity 
 
 ### The Cradle — Berthe Morisot (1872)
 URL: https://artclue.ferecord.com/works/morisot-the-cradle/
-Period: Impressionism · Medium: Oil on canvas · Size: 56 × 46.5 cm · Location: Musée d’Orsay, Paris · Primary source: https://commons.wikimedia.org/wiki/File:Berthe_Morisot_008.jpg
+Period: Impressionism · Medium: Oil on canvas · Size: 56 × 46.5 cm · Location: Musée d’Orsay, Paris
 
 Berthe Morisot brought a quiet bedroom into the first Impressionist show, painting a mother’s tender, inward gaze.
 
@@ -4170,7 +4170,7 @@ Close looking:
 
 ### Summer’s Day — Berthe Morisot (Circa 1879)
 URL: https://artclue.ferecord.com/works/morisot-summers-day/
-Period: Impressionism · Medium: Oil on canvas · Size: 45.7 × 75.2 cm · Location: National Gallery, London · Primary source: https://commons.wikimedia.org/wiki/File:Berthe_Morisot_-_Jour_d%27%C3%A9t%C3%A9,_1879.jpg
+Period: Impressionism · Medium: Oil on canvas · Size: 45.7 × 75.2 cm · Location: National Gallery, London
 
 Both women and water flicker like a passing breeze—no wonder critics once asked why Morisot left it “unfinished.”
 
@@ -4184,7 +4184,7 @@ Close looking:
 
 ### The Child’s Bath — Mary Cassatt (1893)
 URL: https://artclue.ferecord.com/works/cassatt-childs-bath/
-Period: Impressionism · Medium: Oil on canvas · Size: 100.3 × 66.1 cm · Location: Art Institute of Chicago · Primary source: https://www.artic.edu/artworks/111442/the-child-s-bath
+Period: Impressionism · Medium: Oil on canvas · Size: 100.3 × 66.1 cm · Location: Art Institute of Chicago · Reference: https://www.artic.edu/artworks/111442/the-child-s-bath
 
 Mary Cassatt turned a child’s everyday foot-wash into a quiet, sculptural marvel, borrowing bold angles from Japanese prints.
 
@@ -4198,7 +4198,7 @@ Close looking:
 
 ### Little Girl in a Blue Armchair — Mary Cassatt (1878)
 URL: https://artclue.ferecord.com/works/cassatt-blue-armchair/
-Period: Impressionism · Medium: Oil on canvas · Size: 89.5 × 129.8 cm · Location: National Gallery of Art, Washington, DC · Primary source: https://commons.wikimedia.org/wiki/File:Cassat_-_Blue_Armchair_NGA.jpg
+Period: Impressionism · Medium: Oil on canvas · Size: 89.5 × 129.8 cm · Location: National Gallery of Art, Washington, DC
 
 Sunk in a maze of oversized blue armchairs, a little girl sprawls in bored abandon—polite manners be damned.
 
@@ -4212,7 +4212,7 @@ Close looking:
 
 ### Self-Portrait as Saint Catherine of Alexandria — Artemisia Gentileschi (c. 1615 – 1617)
 URL: https://artclue.ferecord.com/works/artemisia-saint-catherine/
-Period: Baroque · Medium: Oil on canvas · Size: 71.4 × 69 cm · Location: National Gallery, London · Primary source: https://commons.wikimedia.org/wiki/File:Self-Portrait_as_Saint_Catherine_of_Alexandria_(Gentileschi).jpg
+Period: Baroque · Medium: Oil on canvas · Size: 71.4 × 69 cm · Location: National Gallery, London
 
 Where others painted female martyrs as fragile sufferers, Artemisia Gentileschi put her own defiant face in the light.
 
@@ -4226,7 +4226,7 @@ Close looking:
 
 ### Self-Portrait as the Allegory of Painting — Artemisia Gentileschi (c. 1638 – 1639)
 URL: https://artclue.ferecord.com/works/artemisia-allegory-of-painting/
-Period: Baroque · Medium: Oil on canvas · Size: 98.6 × 75.2 cm · Location: British Royal Collection · Primary source: https://commons.wikimedia.org/wiki/File:Self-portrait_as_the_Allegory_of_Painting_(La_Pittura)_-_Artemisia_Gentileschi.jpg
+Period: Baroque · Medium: Oil on canvas · Size: 98.6 × 75.2 cm · Location: British Royal Collection
 
 Painting was traditionally personified as a woman—a role Artemisia Gentileschi claimed in a way no male master could.
 
@@ -4240,7 +4240,7 @@ Close looking:
 
 ### Rain, Steam and Speed – The Great Western Railway — Joseph Mallord William Turner (1844)
 URL: https://artclue.ferecord.com/works/turner-rain-steam-speed/
-Period: Romanticism · Medium: Oil on canvas · Size: 91 × 121.8 cm · Location: National Gallery, London · Primary source: https://commons.wikimedia.org/wiki/File:Rain_Steam_and_Speed_the_Great_Western_Railway.jpg
+Period: Romanticism · Medium: Oil on canvas · Size: 91 × 121.8 cm · Location: National Gallery, London
 
 Sky and earth dissolve into golden-grey rain—no crisp outlines, yet Turner makes sheer velocity surge off the canvas.
 
@@ -4254,7 +4254,7 @@ Close looking:
 
 ### The Fighting Temeraire — Joseph Mallord William Turner (1839)
 URL: https://artclue.ferecord.com/works/turner-fighting-temeraire/
-Period: Romanticism · Medium: Oil on canvas · Size: 90.7 × 121.6 cm · Location: National Gallery, London · Primary source: https://commons.wikimedia.org/wiki/File:The_Fighting_Temeraire,_JMW_Turner,_National_Gallery.jpg
+Period: Romanticism · Medium: Oil on canvas · Size: 90.7 × 121.6 cm · Location: National Gallery, London
 
 An old warship towed to the breakers beneath a blazing sunset—Turner’s grand farewell to the age of sail.
 
@@ -4268,7 +4268,7 @@ Close looking:
 
 ### The Hay Wain — John Constable (1821)
 URL: https://artclue.ferecord.com/works/constable-hay-wain/
-Period: Romanticism · Medium: Oil on canvas · Size: 130.2 × 185.4 cm · Location: National Gallery, London · Primary source: https://commons.wikimedia.org/wiki/File:John_Constable_-_The_Hay_Wain_(1821).jpg
+Period: Romanticism · Medium: Oil on canvas · Size: 130.2 × 185.4 cm · Location: National Gallery, London
 
 No grand sights, no heroes—John Constable gave an ordinary afternoon of drifting clouds and home waters monumental scale.
 
@@ -4282,7 +4282,7 @@ Close looking:
 
 ### Flatford Mill: Scene on the Navigable River — John Constable (1816 – 1817)
 URL: https://artclue.ferecord.com/works/constable-flatford-mill/
-Period: Romanticism · Medium: Oil on canvas · Size: 102 × 127 cm · Location: Tate Gallery, London · Primary source: https://www.tate.org.uk/art/artworks/constable-flatford-mill-scene-on-a-navigable-river-n01273
+Period: Romanticism · Medium: Oil on canvas · Size: 102 × 127 cm · Location: Tate Gallery, London · Reference: https://www.tate.org.uk/art/artworks/constable-flatford-mill-scene-on-a-navigable-river-n01273
 
 It looks like a sleepy idyll—until you notice the real work unfolding along a busy commercial waterway.
 
@@ -4296,7 +4296,7 @@ Close looking:
 
 ### Composition with Red, Blue, Black, Yellow, and Gray — Piet Mondrian (1921)
 URL: https://artclue.ferecord.com/works/mondrian-composition-1921/
-Period: Modern Art · Medium: Oil on canvas · Size: 76 × 52.4 cm · Location: Museum of Modern Art, New York · Primary source: https://www.moma.org/collection/works/79002
+Period: Modern Art · Medium: Oil on canvas · Size: 76 × 52.4 cm · Location: Museum of Modern Art, New York · Reference: https://www.moma.org/collection/works/79002
 
 Stripping away landscape and curve, Piet Mondrian suspends black lines and pure colour in quiet equilibrium.
 
@@ -4310,7 +4310,7 @@ Close looking:
 
 ### Broadway Boogie Woogie — Piet Mondrian (1942 – 1943)
 URL: https://artclue.ferecord.com/works/mondrian-broadway-boogie-woogie/
-Period: Modern Art · Medium: Oil on canvas · Size: 127 × 127 cm · Location: Museum of Modern Art, New York · Primary source: https://commons.wikimedia.org/wiki/File:Piet_Mondrian,_1942_-_Broadway_Boogie_Woogie.jpg
+Period: Modern Art · Medium: Oil on canvas · Size: 127 × 127 cm · Location: Museum of Modern Art, New York
 
 Fleeing war for New York, Piet Mondrian turned his austere grids into pulsing jazz.
 
@@ -4324,7 +4324,7 @@ Close looking:
 
 ### Portrait of Pablo Picasso — Juan Gris (1912)
 URL: https://artclue.ferecord.com/works/gris-portrait-of-picasso/
-Period: Modern Art · Medium: Oil on canvas · Size: 93.3 × 74.4 cm · Location: Art Institute of Chicago · Primary source: https://www.artic.edu/artworks/4799/portrait-of-pablo-picasso
+Period: Modern Art · Medium: Oil on canvas · Size: 93.3 × 74.4 cm · Location: Art Institute of Chicago · Reference: https://www.artic.edu/artworks/4799/portrait-of-pablo-picasso
 
 Shattering Picasso into geometric facets, his Spanish neighbour painted with cooler precision than the master himself.
 
@@ -4338,7 +4338,7 @@ Close looking:
 
 ### Still Life with Checked Tablecloth — Juan Gris (1915)
 URL: https://artclue.ferecord.com/works/gris-still-life-with-checked-tablecloth/
-Period: Modern Art · Medium: Oil and graphite on canvas · Size: 116.5 × 89.3 cm · Location: The Metropolitan Museum of Art, New York · Primary source: https://www.metmuseum.org/art/collection/search/490013
+Period: Modern Art · Medium: Oil and graphite on canvas · Size: 116.5 × 89.3 cm · Location: The Metropolitan Museum of Art, New York · Reference: https://www.metmuseum.org/art/collection/search/490013
 
 Bottles, guitar, and fruit bowl look cut and pasted from paper, yet not a single scrap is glued to the canvas.
 
@@ -4352,7 +4352,7 @@ Close looking:
 
 ### Windows Open Simultaneously (First Part, Third Motif) — Robert Delaunay (1912)
 URL: https://artclue.ferecord.com/works/delaunay-windows-open-simultaneously/
-Period: Modern Art · Medium: Oil on canvas · Size: 45.7 × 37.5 cm · Location: Tate Modern, London · Primary source: https://www.tate.org.uk/art/artworks/delaunay-windows-open-simultaneously-first-part-third-motif-t00920
+Period: Modern Art · Medium: Oil on canvas · Size: 45.7 × 37.5 cm · Location: Tate Modern, London · Reference: https://www.tate.org.uk/art/artworks/delaunay-windows-open-simultaneously-first-part-third-motif-t00920
 
 Tired of Cubist browns and greys, Robert Delaunay built a sunlit Parisian window from pure, shimmering panes of colour.
 
@@ -4366,7 +4366,7 @@ Close looking:
 
 ### The Fate of the Animals — Franz Marc (1913)
 URL: https://artclue.ferecord.com/works/marc-the-fate-of-the-animals/
-Period: Modern Art · Medium: Oil on canvas · Size: 196 × 266 cm · Location: Kunstmuseum Basel · Primary source: https://sammlungonline.kunstmuseumbasel.ch/eMP/eMuseumPlus?service=ExternalInterface&module=collection&objectId=1095
+Period: Modern Art · Medium: Oil on canvas · Size: 196 × 266 cm · Location: Kunstmuseum Basel · Reference: https://sammlungonline.kunstmuseumbasel.ch/eMP/eMuseumPlus?service=ExternalInterface&module=collection&objectId=1095
 
 A forest collapses in flames on canvas; a year later the First World War broke out, and Franz Marc fell at Verdun.
 
@@ -4380,7 +4380,7 @@ Close looking:
 
 ### Red Balloon — Paul Klee (1922)
 URL: https://artclue.ferecord.com/works/klee-red-balloon/
-Period: Modern Art · Medium: Oil on chalk-primed gauze, mounted on board · Size: 31.8 × 31.1 cm · Location: Solomon R. Guggenheim Museum, New York · Primary source: https://www.guggenheim.org/artwork/2178
+Period: Modern Art · Medium: Oil on chalk-primed gauze, mounted on board · Size: 31.8 × 31.1 cm · Location: Solomon R. Guggenheim Museum, New York · Reference: https://www.guggenheim.org/artwork/2178
 
 Amid the Bauhaus's cool rationalism, Paul Klee needed only a few pale washes to send a red balloon drifting skyward.
 
@@ -4392,15 +4392,15 @@ Close looking:
 - The Floating Red Orb: Built almost entirely from rectangles, diamonds, and triangles, the composition breaks its straight-edged rule for one plump red circle. That simple contrast of form and hue lets it slip free of gravity and drift lazily aloft.
 - Coloured Blocks Like Rooftops: Though the lower shapes are deeply abstract, peaked triangles, arches, and squares still recall gables, doors, windows, and narrow lanes. Klee liked to leave a thread of everyday memory inside geometry rather than severing ties with the lived world.
 
-### The Kiss — Gustav Klimt (1907–1908)
+### The Kiss — Gustav Klimt (c. 1907–1909)
 URL: https://artclue.ferecord.com/works/klimt-the-kiss/
-Period: Modern Art · Medium: Oil, gold and silver leaf on canvas · Size: 180 × 180 cm · Location: Belvedere, Vienna · Primary source: https://sammlung.belvedere.at/objects/6678/der-kuss-liebespaar
+Period: Modern Art · Medium: Oil-resin paint and gold, silver, platinum and brass leaf on canvas · Size: 180 × 180 cm · Location: Belvedere, Vienna · Reference: https://sammlung.belvedere.at/objects/6678/der-kuss-liebespaar
 
-Crusted in real gold and silver leaf, Gustav Klimt wraps an earthly embrace in the glow of a medieval shrine.
+Klimt used gold, silver and platinum leaf on the figures in The Kiss. Look beyond their robes to see how he made brass glow in the background.
 
-Standing before this 180-centimetre square canvas at the Belvedere, Vienna, what greets you first is a shifting sea of gold. Real gold and silver leaf catch the light as you move, rippling across the surface. Sweeping robes wrap the embracing couple into one radiant mass, shutting out the world—less an ordinary oil painting than a gilded shrine built around a fleeting moment of intimacy.
+Klimt first showed this painting in Vienna in June 1908 as Lovers. The Austrian state bought it at the exhibition. By the autumn of 1909, the museum catalogue listed it under the name we know today, The Kiss.
 
-The son of a gold and silver engraver, Gustav Klimt grew up steeped in metalwork. Having led the Vienna Secession away from academic orthodoxy, he fused fine painting with decorative craft, deeply stirred by the Byzantine gold mosaics he saw in Ravenna, Italy. In his Golden Phase, he bestowed the splendour once reserved for medieval saints upon modern lovers; first shown in Vienna in 1908, the canvas was swiftly acquired by the Austrian state.
+The son of a gold and silver engraver, Klimt knew the craft of metalwork from childhood. In Ravenna, Italy, he saw Byzantine mosaics in which tiny pieces of gold glass catch light at different angles. Here, on a canvas 180 centimetres square, he gives an embrace the glow of a sacred image.
 
 Close looking:
 - Flesh Against Flat Gold: The man bends to kiss the woman's cheek as she tilts her head back, eyes closed. Their faces and fingers are modelled in tender, lifelike relief, before dropping abruptly into the flattened ornament of their gilded robes.

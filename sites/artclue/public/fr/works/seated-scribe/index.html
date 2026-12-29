@@ -38,7 +38,10 @@
   <meta name="twitter:description" content="Artiste inconnu · Vers 2600–2350 av. J.-C. · Musée du Louvre, Paris. Destiné à l’ombre d’une chambre funéraire close, pourquoi ce haut fonctionnaire a-t-il…">
   <meta name="twitter:image" content="https://artclue.ferecord.com/images/optimized/seated-scribe-f6b344f93ac8.display.webp">
   <link rel="icon" type="image/png" href="/favicon.png">
-  <link rel="stylesheet" href="/de/guide.css">
+  <meta name="theme-color" content="#07090d">
+  <script>try{const t=JSON.parse(localStorage.getItem("aha.theme"));if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch{}</script>
+  <link rel="stylesheet" href="/guides/site.css">
+  <script defer src="/guides/menu.js"></script>
   <link rel="stylesheet" href="/guides/catalogue.css">
   
   <script src="/guides/referral.js" defer></script>
@@ -46,26 +49,46 @@
 </head>
 <body>
   <a class="skip" href="#main">Aller au contenu</a>
-  <header><a class="brand" href="/?lang=fr">Artclue</a>
-    <div class="header-links"><a href="/fr/periods/">Frise chronologique de l’histoire de l’art</a>
-    <a href="/fr/works/">Tableaux et sculptures par époque</a>
-    
-    <a href="/?lang=fr">Voir dans Artclue</a></div>
+  <header class="site-bar">
+    <div class="site-row">
+      <a class="brand" href="/?lang=fr">Artclue</a>
+      <nav class="site-nav"><a href="/fr/works/" aria-current="true">Œuvres</a><a href="/fr/periods/">Chronologie</a></nav>
+      <a class="store-badge" href="https://apps.apple.com/app/apple-store/id6832430652?pt=129738547&amp;ct=geo-fr-works&amp;mt=8"><img src="/guides/app-store/fr.svg" height="40" alt="Télécharger dans l’App Store"></a>
+      <details class="site-menu">
+        <summary aria-label="Menu"><span>Français</span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></summary>
+        <div class="site-panel">
+          <nav><a href="/fr/works/" aria-current="true">Œuvres</a><a href="/fr/periods/">Chronologie</a></nav>
+          
+          <div class="lang-switch"><a href="/works/seated-scribe/" lang="en" hreflang="en">English</a><a href="/ja/works/seated-scribe/" lang="ja" hreflang="ja">日本語</a><a href="/zh/works/seated-scribe/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="/zh-hant/works/seated-scribe/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="/de/works/seated-scribe/" lang="de" hreflang="de">Deutsch</a><strong aria-current="true" lang="fr">Français</strong><a href="/es/works/seated-scribe/" lang="es" hreflang="es">Español</a><a href="/it/works/seated-scribe/" lang="it" hreflang="it">Italiano</a><a href="/ko/works/seated-scribe/" lang="ko" hreflang="ko">한국어</a></div>
+        </div>
+      </details>
+    </div>
   </header>
   <main id="main">
-    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/?lang=fr">Artclue</a> / <a href="/fr/works/">Tableaux et sculptures par époque</a> / <span>Le Scribe accroupi</span></nav>
+    <div class="pathbar">
+      <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/?lang=fr">Artclue</a><a href="/fr/works/">Tableaux et sculptures par époque</a></nav>
+      <a class="atlas-link" href="/?lang=fr#work-seated-scribe">Vue interactive <span aria-hidden="true">↗</span></a>
+    </div>
     
       <article>
-        <p class="eyebrow"><a href="/fr/works/#egypt">Égypte ancienne</a></p>
-        <h1>Le Scribe accroupi</h1>
-        <div class="opening">
-          <figure><img src="/images/optimized/seated-scribe-f6b344f93ac8.display.webp" alt="Le Scribe accroupi" width="859" height="960">
-            <figcaption><a href="https://commons.wikimedia.org/wiki/File:Le_Scribe_accroupi_-_Mus%C3%A9e_du_Louvre_Antiquit%C3%A9s_%C3%A9gyptiennes_E_3023.jpg">CC0 ↗</a></figcaption></figure>
-          <div><p><strong>Artiste inconnu</strong> · Vers 2600–2350 av. J.-C.</p>
+        <div class="work-opening">
+          <figure class="art-stage">
+    <a class="art-wall" href="/?lang=fr#work-seated-scribe">
+      <span class="art-frame"><span class="visit-frame"><img src="/images/optimized/seated-scribe-f6b344f93ac8.display.webp" width="859" height="960"
+        alt="Le Scribe accroupi — Artiste inconnu" fetchpriority="high"></span></span>
+    </a>
+    <figcaption>
+      
+      <span class="source"><a href="https://commons.wikimedia.org/wiki/File:Le_Scribe_accroupi_-_Mus%C3%A9e_du_Louvre_Antiquit%C3%A9s_%C3%A9gyptiennes_E_3023.jpg">CC0 ↗</a></span>
+    </figcaption>
+  </figure>
+          <div class="work-label">
+            <p class="eyebrow"><a href="/fr/works/#egypt">Égypte ancienne</a></p>
+            <h1>Le Scribe accroupi</h1>
+            <p><strong>Artiste inconnu</strong> · Vers 2600–2350 av. J.-C.</p>
             <p class="meta">Calcaire peint · Musée du Louvre, Paris</p>
             <p class="lead">Destiné à l’ombre d’une chambre funéraire close, pourquoi ce haut fonctionnaire a-t-il le regard si vif ?</p><div class="actions">
     <a class="button" href="/?lang=fr#work-seated-scribe">Voir dans Artclue</a>
-    <a class="button secondary" href="https://apps.apple.com/app/apple-store/id6832430652?pt=129738547&amp;ct=geo-fr-works&amp;mt=8">App Store ↗</a>
   </div></div>
         </div>
         <div class="reading"><p>À l’opposé des statues royales raidies dans une solennité intemporelle, ce haut fonctionnaire vieux de plus de quatre mille ans frappe par sa présence immédiate. Légèrement penché en avant, les épaules relâchées, il semble saisi dans l’instant suspendu où il attend un ordre. Le sculpteur a fixé l’attention calme d’un homme prêt à remplir sa charge.</p><p>Cette figure en calcaire peint était jadis murée dans le serdab — la chambre close d’une tombe égyptienne — afin que l’âme du défunt puisse reconnaître son enveloppe et y revenir. Plus la statue paraissait vivante, plus ce retour devenait sûr. Dans une société où très peu savaient lire et écrire, le scribe jouissait d’un prestige éminent : cette posture alerte constituait le plus beau des passeports pour l’éternité.</p></div>
@@ -75,11 +98,15 @@
   </section>
         <section class="reading"><h2>À la même époque</h2><ul><li><a href="/fr/works/giza-pyramids/">Pyramides de Gizeh</a> · Artiste inconnu</li><li><a href="/fr/works/abu-simbel/">Temples d’Abou Simbel</a> · Édifié sur l’ordre de Ramsès II</li></ul></section>
       </article>
+    <aside class="app-line">
+    <img src="/apple-touch-icon.png" alt="" width="48" height="48" loading="lazy">
+    <div><strong>Artclue · iPhone</strong><p>Enregistrez vos œuvres préférées et consultez-les hors ligne.</p></div>
+    <div class="app-download"><a href="https://apps.apple.com/app/apple-store/id6832430652?pt=129738547&amp;ct=geo-fr-works&amp;mt=8">Télécharger dans l’App Store <span aria-hidden="true">↗</span></a><small class="store-hint">Ou recherchez « Artclue » dans l’App Store.</small></div>
+  </aside>
     <nav><a href="/fr/periods/">Frise chronologique de l’histoire de l’art</a>
     <a href="/fr/works/">Tableaux et sculptures par époque</a>
     
     <a href="/?lang=fr">Voir dans Artclue</a></nav>
-    <nav><span class="lang-switch" aria-label="Language"><a href="/works/seated-scribe/" hreflang="en">EN</a> · <a href="/ja/works/seated-scribe/" hreflang="ja">日本語</a> · <a href="/zh/works/seated-scribe/" hreflang="zh-Hans">简体中文</a> · <a href="/zh-hant/works/seated-scribe/" hreflang="zh-Hant">繁體中文</a> · <a href="/de/works/seated-scribe/" hreflang="de">Deutsch</a> · <strong aria-current="true">Français</strong> · <a href="/es/works/seated-scribe/" hreflang="es">Español</a> · <a href="/it/works/seated-scribe/" hreflang="it">Italiano</a> · <a href="/ko/works/seated-scribe/" hreflang="ko">한국어</a></span></nav>
   </main>
   <footer><span>Artclue · <time datetime="2026-12-29">2026-12-29</time></span><a href="/privacy-en.html">Confidentialité</a></footer>
 </body>

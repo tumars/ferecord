@@ -38,7 +38,10 @@
   <meta name="twitter:description" content="Artclue permet de retrouver une œuvre, son auteur et le musée qui la conserve, puis de la situer dans l’histoire de l’art occidental.">
   <meta name="twitter:image" content="https://artclue.ferecord.com/og-artclue.jpg">
   <link rel="icon" type="image/png" href="/favicon.png">
-  <link rel="stylesheet" href="/de/guide.css">
+  <meta name="theme-color" content="#07090d">
+  <script>try{const t=JSON.parse(localStorage.getItem("aha.theme"));if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch{}</script>
+  <link rel="stylesheet" href="/guides/site.css">
+  <script defer src="/guides/menu.js"></script>
   <link rel="stylesheet" href="/guides/catalogue.css">
   
   <script src="/guides/referral.js" defer></script>
@@ -46,14 +49,26 @@
 </head>
 <body>
   <a class="skip" href="#main">Aller au contenu</a>
-  <header><a class="brand" href="/?lang=fr">Artclue</a>
-    <div class="header-links"><a href="/fr/periods/">Frise chronologique de l’histoire de l’art</a>
-    <a href="/fr/works/">Tableaux et sculptures par époque</a>
-    
-    <a href="/?lang=fr">Voir dans Artclue</a></div>
+  <header class="site-bar">
+    <div class="site-row">
+      <a class="brand" href="/?lang=fr">Artclue</a>
+      <nav class="site-nav"><a href="/fr/works/" aria-current="true">Œuvres</a><a href="/fr/periods/">Chronologie</a></nav>
+      <a class="store-badge" href="https://apps.apple.com/app/apple-store/id6832430652?pt=129738547&amp;ct=geo-fr-works&amp;mt=8"><img src="/guides/app-store/fr.svg" height="40" alt="Télécharger dans l’App Store"></a>
+      <details class="site-menu">
+        <summary aria-label="Menu"><span>Français</span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></summary>
+        <div class="site-panel">
+          <nav><a href="/fr/works/" aria-current="true">Œuvres</a><a href="/fr/periods/">Chronologie</a></nav>
+          
+          <div class="lang-switch"><a href="/works/" lang="en" hreflang="en">English</a><a href="/ja/works/" lang="ja" hreflang="ja">日本語</a><a href="/zh/works/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="/zh-hant/works/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="/de/works/" lang="de" hreflang="de">Deutsch</a><strong aria-current="true" lang="fr">Français</strong><a href="/es/works/" lang="es" hreflang="es">Español</a><a href="/it/works/" lang="it" hreflang="it">Italiano</a><a href="/ko/works/" lang="ko" hreflang="ko">한국어</a></div>
+        </div>
+      </details>
+    </div>
   </header>
   <main id="main">
-    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/?lang=fr">Artclue</a> / <span>Tableaux et sculptures par époque</span></nav>
+    <div class="pathbar">
+      <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/?lang=fr">Artclue</a></nav>
+      <a class="atlas-link" href="/?lang=fr">Vue interactive <span aria-hidden="true">↗</span></a>
+    </div>
     
     <h1>Tableaux et sculptures par époque</h1><p class="lead">Artclue permet de retrouver une œuvre, son auteur et le musée qui la conserve, puis de la situer dans l’histoire de l’art occidental.</p>
     <nav><a href="#prehistory">Préhistoire</a><a href="#egypt">Égypte</a><a href="#greece">Grèce</a><a href="#rome">Rome</a><a href="#byzantine">Byzance</a><a href="#gothic">Gothique</a><a href="#early-ren">Première Renaissance</a><a href="#high-ren">Haute Renaissance</a><a href="#venice">Venise</a><a href="#north-ren">Renaissance du Nord</a><a href="#baroque">Baroque</a><a href="#rococo">Rococo</a><a href="#neoclassic">Néoclassique</a><a href="#romantic">Romantisme</a><a href="#realism">Réalisme</a><a href="#impression">Impressionnisme</a><a href="#post-impression">Postimpressionnisme</a><a href="#modern">Moderne</a></nav>
@@ -344,13 +359,17 @@
         <span class="meta">Robert Delaunay · 1912<br>Tate Modern, Londres</span></li><li><a href="/fr/works/marc-the-fate-of-the-animals/">Le Destin des animaux</a>
         <span class="meta">Franz Marc · 1913<br>Kunstmuseum Basel</span></li><li><a href="/fr/works/klee-red-balloon/">Ballon rouge</a>
         <span class="meta">Paul Klee · 1922<br>Musée Solomon R. Guggenheim, New York</span></li><li><a href="/fr/works/klimt-the-kiss/">Le Baiser</a>
-        <span class="meta">Gustav Klimt · 1907–1908<br>Palais du Belvédère, Vienne</span></li></ul>
+        <span class="meta">Gustav Klimt · vers 1907–1909<br>Palais du Belvédère, Vienne</span></li></ul>
     </section>
+    <aside class="app-line">
+    <img src="/apple-touch-icon.png" alt="" width="48" height="48" loading="lazy">
+    <div><strong>Artclue · iPhone</strong><p>Enregistrez vos œuvres préférées et consultez-les hors ligne.</p></div>
+    <div class="app-download"><a href="https://apps.apple.com/app/apple-store/id6832430652?pt=129738547&amp;ct=geo-fr-works&amp;mt=8">Télécharger dans l’App Store <span aria-hidden="true">↗</span></a><small class="store-hint">Ou recherchez « Artclue » dans l’App Store.</small></div>
+  </aside>
     <nav><a href="/fr/periods/">Frise chronologique de l’histoire de l’art</a>
     <a href="/fr/works/">Tableaux et sculptures par époque</a>
     
     <a href="/?lang=fr">Voir dans Artclue</a></nav>
-    <nav><span class="lang-switch" aria-label="Language"><a href="/works/" hreflang="en">EN</a> · <a href="/ja/works/" hreflang="ja">日本語</a> · <a href="/zh/works/" hreflang="zh-Hans">简体中文</a> · <a href="/zh-hant/works/" hreflang="zh-Hant">繁體中文</a> · <a href="/de/works/" hreflang="de">Deutsch</a> · <strong aria-current="true">Français</strong> · <a href="/es/works/" hreflang="es">Español</a> · <a href="/it/works/" hreflang="it">Italiano</a> · <a href="/ko/works/" hreflang="ko">한국어</a></span></nav>
   </main>
   <footer><span>Artclue · <time datetime="2026-12-29">2026-12-29</time></span><a href="/privacy-en.html">Confidentialité</a></footer>
 </body>

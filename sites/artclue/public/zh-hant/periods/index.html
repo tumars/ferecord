@@ -38,7 +38,10 @@
   <meta name="twitter:description" content="從《蒙娜麗莎》到《星月夜》，對照明清兩代，看看西方畫家如何從肖像畫走到戶外的光與色。">
   <meta name="twitter:image" content="https://artclue.ferecord.com/og-artclue.jpg">
   <link rel="icon" type="image/png" href="/favicon.png">
-  <link rel="stylesheet" href="/de/guide.css">
+  <meta name="theme-color" content="#07090d">
+  <script>try{const t=JSON.parse(localStorage.getItem("aha.theme"));if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch{}</script>
+  <link rel="stylesheet" href="/guides/site.css">
+  <script defer src="/guides/menu.js"></script>
   <link rel="stylesheet" href="/guides/catalogue.css">
   
   <script src="/guides/referral.js" defer></script>
@@ -46,19 +49,30 @@
 </head>
 <body>
   <a class="skip" href="#main">跳至正文</a>
-  <header><a class="brand" href="/?lang=zh-Hant">畫海</a>
-    <div class="header-links"><a href="/zh-hant/periods/">西洋藝術史年表</a>
-    <a href="/zh-hant/works/">西洋名畫與雕塑圖錄</a>
-    
-    <a href="/?lang=zh-Hant">在畫海中開啟</a></div>
+  <header class="site-bar">
+    <div class="site-row">
+      <a class="brand" href="/?lang=zh-Hant">畫海</a>
+      <nav class="site-nav"><a href="/zh-hant/works/">作品</a><a href="/zh-hant/periods/" aria-current="true">年表</a></nav>
+      <a class="store-badge" href="https://apps.apple.com/app/apple-store/id6832430652?pt=129738547&amp;ct=geo-zh-hant-timeline&amp;mt=8"><img src="/guides/app-store/zh-Hant.svg" height="40" alt="在 App Store 下載"></a>
+      <details class="site-menu">
+        <summary aria-label="選單"><span>繁體中文</span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></summary>
+        <div class="site-panel">
+          <nav><a href="/zh-hant/works/">作品</a><a href="/zh-hant/periods/" aria-current="true">年表</a></nav>
+          
+          <div class="lang-switch"><a href="/periods/" lang="en" hreflang="en">English</a><a href="/ja/periods/" lang="ja" hreflang="ja">日本語</a><a href="/zh/periods/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><strong aria-current="true" lang="zh-Hant">繁體中文</strong><a href="/de/periods/" lang="de" hreflang="de">Deutsch</a><a href="/fr/periods/" lang="fr" hreflang="fr">Français</a><a href="/es/periods/" lang="es" hreflang="es">Español</a><a href="/it/periods/" lang="it" hreflang="it">Italiano</a><a href="/ko/periods/" lang="ko" hreflang="ko">한국어</a></div>
+        </div>
+      </details>
+    </div>
   </header>
   <main id="main">
-    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/?lang=zh-Hant">畫海</a> / <span>西洋藝術史年表</span></nav>
+    <div class="pathbar">
+      <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/?lang=zh-Hant">畫海</a></nav>
+      <a class="atlas-link" href="/?lang=zh-Hant#chronology">進入互動圖譜 <span aria-hidden="true">↗</span></a>
+    </div>
     
     <h1>西洋藝術史年表</h1><p class="lead">從《蒙娜麗莎》到《星月夜》，對照明清兩代，看看西方畫家如何從肖像畫走到戶外的光與色。</p>
     <div class="actions">
     <a class="button" href="/?lang=zh-Hant#chronology">開啟互動年表</a>
-    <a class="button secondary" href="https://apps.apple.com/app/apple-store/id6832430652?pt=129738547&amp;ct=geo-zh-hant-timeline&amp;mt=8">App Store ↗</a>
   </div>
     <h2>從三幅畫看時代</h2>
     <div class="cards-3"><article>
@@ -82,11 +96,15 @@
     <section class="faq" id="faq"><h2>畫海</h2><p>從名畫認識西洋藝術史，按畫家與年代找作品，查詢美術館館藏。</p>
       <dl><dt>西洋藝術史從哪裡開始學？</dt><dd>先選一幅認得的畫，在年表找出它的年代。再選同時期另一位畫家，比較兩人如何畫光。</dd><dt>如何查詢館藏？</dt><dd>在作品圖錄中查看收藏地。作品可能外借或輪替，出發前請查閱館方公告。</dd></dl>
     </section>
+    <aside class="app-line">
+    <img src="/apple-touch-icon.png" alt="" width="48" height="48" loading="lazy">
+    <div><strong>畫海 · iPhone</strong><p>收藏喜愛的作品，離線也能看畫。</p></div>
+    <div class="app-download"><a href="https://apps.apple.com/app/apple-store/id6832430652?pt=129738547&amp;ct=geo-zh-hant-timeline&amp;mt=8">在 App Store 下載 <span aria-hidden="true">↗</span></a><small class="store-hint">也可在 App Store 搜尋「畫海」。</small></div>
+  </aside>
     <nav><a href="/zh-hant/periods/">西洋藝術史年表</a>
     <a href="/zh-hant/works/">西洋名畫與雕塑圖錄</a>
     
     <a href="/?lang=zh-Hant">在畫海中開啟</a></nav>
-    <nav><span class="lang-switch" aria-label="Language"><a href="/periods/" hreflang="en">EN</a> · <a href="/ja/periods/" hreflang="ja">日本語</a> · <a href="/zh/periods/" hreflang="zh-Hans">简体中文</a> · <strong aria-current="true">繁體中文</strong> · <a href="/de/periods/" hreflang="de">Deutsch</a> · <a href="/fr/periods/" hreflang="fr">Français</a> · <a href="/es/periods/" hreflang="es">Español</a> · <a href="/it/periods/" hreflang="it">Italiano</a> · <a href="/ko/periods/" hreflang="ko">한국어</a></span></nav>
   </main>
   <footer><span>畫海 · <time datetime="2026-12-29">2026-12-29</time></span><a href="/privacy-zh-Hant.html">隱私權</a></footer>
 </body>

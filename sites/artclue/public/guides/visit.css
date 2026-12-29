@@ -1,46 +1,18 @@
 /* The museum cover is a crop. The works inside always start with the full image. */
-body[data-guide] {
-  --serif: "Baskerville", "Songti SC", "Hiragino Mincho ProN", Georgia, serif;
-  --ink: #25231e;
-  --muted: #706a61;
-  --rule: #dfdbd1;
-  --accent: #905031;
-  background: #fcfbf8;
-  color: var(--ink);
-  overflow-wrap: anywhere;
-}
-body[data-guide="orsay"] { --accent:#2f655d }
-h1,h2,h3 {font-family:var(--serif)}
-a {color:var(--accent)}
-.skip {z-index:4}
-.visit-header, main:has(.visit-cover), body:has(.visit-header) > footer {
+main:has(.visit-cover) {
   --edge: max(6vw, (100vw - 1160px) / 2);
   width:100%;
-  padding-inline: var(--edge);
+  padding:0 var(--edge);
 }
-.visit-header {
-  position:absolute;
-  z-index:2;
-  border:0;
-  color:white;
-  padding-block:20px;
-  gap:30px;
-  font-size:14px;
-}
-.visit-header a {color:inherit;font-size:inherit}
-.visit-header .brand {display:flex;align-items:center;gap:11px;font:600 25px/1 var(--serif);margin-right:auto}
-.visit-header .lang-switch {display:flex;align-items:center;gap:12px;padding:0 0 0 28px;border:0;border-radius:0;border-left:1px solid #ffffff50;background:none;color:#ffffff80;font-size:13px}
-.visit-header .lang-switch a {color:#fff}
-.visit-header strong {color:#f5d49c;font-weight:500}
-.visit-header a:hover {text-decoration:underline}
-main:has(.visit-cover) {padding-block:0}
+.visit-cover .atlas-link {margin-top:12px;color:var(--hero-gold-surface)}
+.visit-cover .atlas-link:focus-visible {outline-color:var(--hero-gold)}
 .visit-cover {
   --dark:#16130f;
   position:relative;
   isolation:isolate;
   overflow:hidden;
   margin-inline:calc(-1 * var(--edge));
-  padding:116px var(--edge) 62px;
+  padding:56px var(--edge) 44px;
   min-height:clamp(465px,39vw,610px);
   display:flex;
   align-items:center;
@@ -81,7 +53,6 @@ main:has(.visit-cover) {padding-block:0}
 .visit-extra h3 a {color:var(--ink);text-decoration:none}
 .visit-extra h3 a:hover {text-decoration:underline}
 .visit-extra+.visit-related {margin-top:0}
-.visit-header ~ footer .guide-analytics {border:0;flex-basis:100%;margin:0;padding:0}
 .visit-stop:nth-of-type(even) {grid-template-columns:1fr 54%}
 .visit-stop:nth-of-type(even) figure {grid-area:1/2}
 .visit-stop figure {width:100%;max-width:620px;justify-self:center}
@@ -91,21 +62,23 @@ main:has(.visit-cover) {padding-block:0}
 .visit-stop h2,.visit-scale h2 {font-size:clamp(36px,3.6vw,54px);line-height:1.24;margin:20px 0 12px;font-weight:500}
 .visit-stop .meta {font-size:15px;color:var(--muted)}
 .visit-stop h3 {font-size:22px;font-weight:600;margin-top:36px;line-height:1.4}
-.visit-stop h3+p,.visit-scale h2+p {margin:12px 0 24px;font-size:17px;line-height:1.9;color:#4d4942}
+.visit-stop h3+p,.visit-scale h2+p {margin:12px 0 24px;font-size:17px;line-height:1.9;color:var(--ink)}
 .visit-stop a[data-select] {display:inline-flex;align-items:center;gap:22px;border-bottom:1px solid;font-size:15px;text-decoration:none;padding:4px 0}
 .visit-stop a[data-select] span {font-size:21px}
 .visit-frame {overflow:hidden}
+body[data-guide="klimt-the-kiss"] h1 {margin-bottom:4px}
+.gold-question {margin:0 0 24px;font:italic clamp(24px,3vw,36px)/1.25 var(--serif);color:var(--accent)}
 .visit-frame img {max-height:none}
 .visit-frame.is-zoomed img {transform:scale(3)}
-figure:has(.visit-frame) figcaption {display:flex;align-items:center;gap:12px;justify-content:space-between;flex-wrap:wrap;margin-top:12px}
+.visit-stop figcaption {display:flex;align-items:center;gap:12px;justify-content:space-between;flex-wrap:wrap;margin-top:12px}
 .visit-frame+figcaption a {color:var(--muted);text-decoration:none;font-size:14px}
 .visit-frame+figcaption a:hover {text-decoration:underline}
-button[data-zoom] {font:inherit;font-size:14px;background:none;border:1px solid #cbc6bc;border-radius:24px;color:var(--ink);padding:8px 17px;min-height:44px;cursor:pointer}
-button[data-zoom]::before {content:"";display:inline-block;width:16px;height:16px;vertical-align:-3px;margin-right:9px;background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%2325231e' stroke-width='1.6'%3E%3Ccircle cx='8' cy='8' r='6'/%3E%3Cpath d='m12 12 6 6M5 8h6M8 5v6'/%3E%3C/svg%3E")}
+button[data-zoom] {font:inherit;font-size:14px;background:none;border:1px solid var(--border-strong);border-radius:24px;color:var(--ink);padding:8px 17px;min-height:44px;cursor:pointer}
+button[data-zoom]::before {content:"";display:inline-block;width:16px;height:16px;vertical-align:-3px;margin-right:9px;background:currentColor;mask:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%2325231e' stroke-width='1.6'%3E%3Ccircle cx='8' cy='8' r='6'/%3E%3Cpath d='m12 12 6 6M5 8h6M8 5v6'/%3E%3C/svg%3E")}
 button[data-zoom][aria-pressed=true]::before {display:none}
-button[data-zoom]:hover {background:#eeeae3}
+button[data-zoom]:hover {background:var(--surface-subtle)}
 button[data-zoom]:focus-visible {outline:3px solid var(--accent);outline-offset:4px}
-.visit-scale {padding:5%;grid-template-columns:37% 1fr;background:#ede9df;gap:6%}
+.visit-scale {padding:5%;grid-template-columns:37% 1fr;background:var(--surface-canvas);gap:6%}
 .visit-scale h2 {font-size:clamp(28px,2.6vw,40px)}
 .visit-scale h2+p {margin-bottom:0}
 .visit-wall {display:flex;align-items:center;justify-content:space-between;padding-right:4%}
@@ -134,20 +107,6 @@ main:has(.visit-cover)>nav a:hover {text-decoration:underline}
   .visit-stop {gap:5%}
 }
 @media(max-width:760px) {
-  header {padding:12px 0;gap:8px}
-  .header-links>a {display:none}
-  main {padding-top:20px}
-  h1 {font-size:30px;line-height:1.3;margin-bottom:16px}
-  .lead {font-size:18px}
-  .facts-table th {white-space:normal}
-  .facts-table :is(th,td) {padding-inline:6px}
-  .visit-header {gap:16px;padding-block:15px;font-size:13px}
-  .visit-header .brand {font-size:20px;gap:8px}
-  .visit-header img {width:26px;height:26px}
-  .visit-header .lang-switch {gap:7px;padding:0;border:0;font-size:12px}
-  .visit-header .brand+a {display:none}
-  .visit-header .lang-switch a {padding-block:10px}
-  .visit-header {padding-block:6px}
   .visit-cover {min-height:0;padding-block:clamp(200px,54vw,320px) 26px}
   .cover-art {width:100%;height:clamp(278px,76vw,440px);object-position:50% 54%}
   [data-guide="rijksmuseum"] .cover-art {width:167%;right:-29%;object-position:50% 52%}
@@ -179,14 +138,11 @@ main:has(.visit-cover)>nav a:hover {text-decoration:underline}
   .visit-related h2 {width:100%}
 }
 @media(max-width:360px) {
-  .visit-header .brand {font-size:17px;gap:6px}
-  .visit-header .lang-switch {gap:8px;font-size:12px}
-  .visit-header {gap:5px}
   [data-guide="rijksmuseum"] .visit-cover h1:lang(ja) {font-size:28px;max-width:7.4em}
   .visit-stop h2 {font-size:26px}
 }
 @media print {
-  .visit-header,button[data-zoom],.visit-cover::after,.cover-art,.visit-index {display:none}
+  button[data-zoom],.visit-cover::after,.cover-art,.visit-index {display:none}
   .visit-cover {color:black;margin:0;min-height:0;padding:0;background:none}
   .cover-text {width:100%}
   .visit-cover .lead,.visit-cover .eyebrow {color:black}
