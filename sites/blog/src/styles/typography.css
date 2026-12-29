@@ -4,8 +4,18 @@
   /* ===== Override default Tailwind Typography styles ===== */
   .app-prose {
     @apply prose;
-    font-size: 1.0625rem;
-    line-height: 1.85;
+    font-size: clamp(1.0625rem, 1.5vw, 1.125rem);
+    line-height: 1.95;
+    overflow-wrap: anywhere;
+
+    :is(h1, h2, h3) {
+      font-weight: 600;
+      line-height: 1.5;
+      text-wrap: balance;
+    }
+
+    p { margin-block: 1.25em; text-wrap: pretty; }
+    strong { font-weight: 650; }
 
     h1,
     h2,
@@ -92,7 +102,10 @@
     }
 
     blockquote {
-      @apply border-s-accent/80 wrap-break-word opacity-80;
+      @apply border-s-accent/60 wrap-break-word font-normal not-italic;
+      border-inline-start-width: 2px;
+      padding-inline-start: 1em;
+      p::before, p::after { content: none; }
     }
 
     details:not(.callout) {

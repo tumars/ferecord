@@ -8,32 +8,32 @@
   --color-muted: var(--muted);
   --color-muted-foreground: var(--muted-foreground);
   --color-border: var(--border);
-  --font-app: "Noto Sans SC Variable", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-app: "Nunito Variable", "Noto Sans SC Variable", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
 }
 
 /* ferecord 暖白与墨蓝 */
 :root,
 [data-theme="light"] {
   color-scheme: light;
-  --background: #f7f5f1;
+  --background: #faf9f6;
   --surface: #fffdf9;
-  --foreground: #23201d;
+  --foreground: #1c2835;
   --accent: #384c77;
   --accent-foreground: #fffdf9;
   --muted: #eee8e1;
-  --muted-foreground: #645b54;
-  --border: #ddd5ce;
+  --muted-foreground: #58636d;
+  --border: #dcdedc;
 }
 
 /* ferecord 深色模式 */
 [data-theme="dark"] {
   color-scheme: dark;
-  --background: #1f1b18;
-  --surface: #2a2420;
-  --foreground: #f3eae1;
-  --accent: #bac9f3;
-  --accent-foreground: #1f1b18;
-  --muted: #38302a;
-  --muted-foreground: #c8b9ac;
-  --border: #54463d;
+  --background: #111e2c;
+  --surface: #192a3c;
+  --foreground: #f6f3ed;
+  --accent: #f1cf94;
+  --accent-foreground: #111e2c;
+  --muted: #253547;
+  --muted-foreground: #b7c4d2;
+  --border: #344556;
 }

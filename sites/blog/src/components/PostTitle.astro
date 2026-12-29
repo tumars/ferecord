@@ -1,0 +1,8 @@
+---
+type Props = { title: string };
+const { title } = Astro.props;
+// 标题较长时优先在全角冒号后换行，窄屏上各段仍可自然折行。
+const parts = title.split(/(?<=：)/u);
+---
+
+{parts.map(part => <span class="inline-block max-w-full align-top">{part}</span>)}

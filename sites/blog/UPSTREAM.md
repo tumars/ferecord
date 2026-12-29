@@ -6,6 +6,11 @@
 - 列表与正文结构参考上游提交 `ed7d65b424333271955ba2ff8e9d8832a6bbdfb4`，卡片、封面与目录样式适配自 `astro-pure@1.4.9`。
 - 许可证为 Apache-2.0，原文见 `LICENSE-PURE`。移植后的组件匹配本站的中文界面、数据字段与原有链接。
 
+## Nunito
+
+- 英文和数字使用 `@fontsource-variable/nunito@5.3.1`，通过本站构建产物按字符范围加载。
+- 许可证为 OFL-1.1，原文见 `public/licenses/nunito-OFL.txt`。
+
 ## Noto Sans SC
 
 - 网页字体来自 `@fontsource-variable/noto-sans-sc@5.3.1`，通过本站构建产物提供 WOFF2 子集。

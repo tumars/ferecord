@@ -2,7 +2,7 @@
 
 作者：tumars。域名：`https://blog.ferecord.com`。
 
-Astro 静态博客，采用 Astro Theme Pure 的博客版式和自托管的 Noto Sans SC。Makers 仅发布构建后的 `dist/`。
+Astro 静态博客，沿用 Astro Theme Pure 的文章结构。标题与正文统一使用自托管字体，中文用 Noto Sans SC，英文和数字用 Nunito。页头「主站」与页脚入口都使用 `astro-paper.config.ts` 的 `site.profile`。Makers 仅发布构建后的 `dist/`。
 
 ## 本地写作
 
@@ -41,7 +41,7 @@ tags:
 - 文章文件名决定链接地址，发布后尽量不改。子目录也会进入 URL。
 - 法语和日语等译文在头部填写 `contentLanguage`，对应文章的 HTML 语言及结构化数据会随之设置。
 - 图片建议放在文章旁的 `assets/` 目录并使用相对路径引用；不要把私密文件放入 `public/`。
-- 可选的 `heroImage` 接收 `src`、`alt` 和可选的 `caption`。它会显示在文章标题上方，在桌面列表中作为淡化的缩略图。未指定 `ogImage` 时也作为分享图。
+- 可选的 `heroImage` 接收 `src`、`alt` 和可选的 `caption`。它会显示在文章标题上方，在桌面列表中作为卡片右侧淡化的背景图。手机列表仅展示文字和标签。未指定 `ogImage` 时也作为分享图。
 - 草稿、未来文章不会进入生产页面、RSS、站点地图和搜索索引。未来文章到时仍需要触发一次构建，日期本身不会自动触发部署。
 - 本地搜索使用最近一次 `npm run build` 的索引，不检索草稿。
 

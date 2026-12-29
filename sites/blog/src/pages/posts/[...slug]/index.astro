@@ -4,6 +4,7 @@ import { type CollectionEntry, getCollection, render } from "astro:content";
 import PostLayout from "@/layouts/PostLayout.astro";
 import Header from "@/components/Header.astro";
 import Footer from "@/components/Footer.astro";
+import PostTitle from "@/components/PostTitle.astro";
 import PostToc from "@/components/PostToc.astro";
 import Datetime from "@/components/Datetime.astro";
 import Tag from "@/components/Tag.astro";
@@ -129,7 +130,7 @@ const ogImage = ogImageUrl
             <p class="bg-muted mb-5 rounded-lg p-3 text-sm">草稿 · 仅本地预览可见。</p>
           )}
           {heroImage && (
-            <figure class="post-cover mb-6">
+            <figure class="post-cover mb-7">
               <Image
                 src={heroImage.src}
                 alt={heroImage.alt}
@@ -139,25 +140,25 @@ const ogImage = ogImageUrl
                 fetchpriority="high"
               />
               {heroImage.caption && (
-                <figcaption class="text-muted-foreground mt-2 text-xs">{heroImage.caption}</figcaption>
+                <figcaption class="text-muted-foreground mt-2 text-sm">{heroImage.caption}</figcaption>
               )}
             </figure>
           )}
           <div class="flex flex-wrap items-center gap-x-3 gap-y-2">
-            <Datetime {pubDatetime} {modDatetime} {timezone} />
+            <Datetime showIcon={false} {pubDatetime} {modDatetime} {timezone} />
             <EditPost {hideEditPost} {post} />
           </div>
           <h1
-            class="mt-4 text-2xl leading-[1.32] font-semibold text-pretty sm:text-3xl"
+            class="mt-3 wrap-anywhere text-[clamp(1.75rem,3.4vw,2.625rem)] leading-[1.4] font-semibold text-balance"
             style={{ viewTransitionName: toTransitionName(post.id) }}
           >
-            {title}
+            <PostTitle {title} />
           </h1>
-          <p class="text-muted-foreground mt-3 text-sm leading-relaxed sm:text-base">{description}</p>
+          <p class="text-muted-foreground mt-4 text-base text-pretty leading-[1.85] sm:text-lg">{description}</p>
         </header>
 
         {toc.length > 0 && (
-          <details class="border-border bg-muted mt-5 rounded-lg border px-4 py-2 text-sm md:hidden" data-pagefind-ignore>
+          <details class="border-border mt-6 border-y py-2 md:hidden" data-pagefind-ignore>
             <summary class="py-1 font-medium">文章目录</summary>
             <div class="py-2"><PostToc headings={toc} /></div>
           </details>
@@ -172,14 +173,14 @@ const ogImage = ogImageUrl
             { "translated-post": contentLanguage },
           ]}
         >
-          <hr class="post-divider" />
+          <hr class:list={["post-divider", { "hidden md:block": toc.length > 0 }]} />
           <Content />
         </div>
 
         <footer class="border-border mt-9 border-t pt-5" data-pagefind-ignore>
           <BackToTopButton />
           {tags.length > 0 && (
-            <ul class="mt-4 flex flex-wrap gap-2">
+            <ul class="mt-4 flex flex-wrap gap-x-4">
               {tags.map(tag => <Tag tag={slugifyStr(tag)} tagName={tag} size="sm" />)}
             </ul>
           )}
@@ -193,8 +194,8 @@ const ogImage = ogImageUrl
       </article>
 
       {toc.length > 0 && (
-        <aside class="post-sidebar hidden text-sm md:block" data-pagefind-ignore>
-          <h2 class="mb-4 font-medium">文章目录</h2>
+        <aside class="post-sidebar hidden text-[15px] md:block" data-pagefind-ignore>
+          <h2 class="mb-4 text-lg font-medium">文章目录</h2>
           <PostToc headings={toc} />
         </aside>
       )}
@@ -214,7 +215,7 @@ const ogImage = ogImageUrl
     aspect-ratio: 2 / 1;
     object-fit: cover;
     object-position: center 45%;
-    border-radius: .875rem;
+    border-radius: .5rem;
     cursor: zoom-in;
   }
 
@@ -231,7 +232,7 @@ const ogImage = ogImageUrl
     .post-grid.has-toc {
       display: grid;
       grid-template-columns: minmax(0, 1fr) minmax(11rem, 23%);
-      gap: 2.5rem;
+      gap: clamp(2rem, 5vw, 4rem);
       max-width: none;
       align-items: start;
     }
