@@ -13,105 +13,95 @@ if (new URLSearchParams(location.search).get('utm_source') === chatGptSource) {
   artclueLink.href = destination.href;
 }
 
-let scene;
-let loading;
+const page = document.documentElement;
+const sceneModule = () => import('./assets/universe-scene.js?v=reading1');
 let manuallyPaused = false;
-let theme = 'stars';
-let focusedProject = null;
+let clouds;
+function syncClouds() {
+  const enabled = page.dataset.theme !== 'night' && !motionPreference.matches && !manuallyPaused;
+  if (enabled && !clouds) {
+    clouds = sceneModule().then(({ createClouds }) => createClouds(root.querySelector('.sky'), root.querySelector('.mist')))
+      .catch(() => null);
+  }
+  clouds?.then(layer => layer?.setEnabled(enabled));
+}
+function syncTheme() {
+  const night = page.dataset.theme === 'night';
+  themeToggle.setAttribute('aria-pressed', String(night));
+  themeToggle.title = night ? '切换到云端' : '切换到星空';
+  themeToggle.setAttribute('aria-label', themeToggle.title);
+  document.querySelector('meta[name="theme-color"]').content = night ? '#101e32' : '#a5d6fa';
+}
+themeToggle.hidden = false;
+syncTheme();
+themeToggle.addEventListener('click', () => {
+  page.dataset.theme = page.dataset.theme === 'night' ? 'day' : 'night';
+  try { localStorage.setItem('ferecord-theme', page.dataset.theme); } catch {}
+  syncTheme();
+  scene?.refresh();
+  syncClouds();
+});
 
-function syncMotionControl() {
-  const paused = manuallyPaused || motionPreference.matches;
-  motionToggle.hidden = motionPreference.matches || root.dataset.sceneState !== 'ready';
-  motionToggle.setAttribute('aria-pressed', String(paused));
-  motionToggle.title = paused ? '继续动画' : '暂停动画';
-  motionToggle.setAttribute('aria-label', motionToggle.title);
-  starButton.hidden = paused || root.dataset.sceneState !== 'ready';
+const planet = root.querySelector('.planet');
+const flight = root.querySelector('.flight');
+const pathMotion = flight.querySelector('animateMotion');
+let scene;
+
+function finishFlight() {
+  flight.classList.remove('flying');
+  starButton.classList.remove('lit');
+}
+pathMotion.addEventListener('endEvent', finishFlight);
+flight.addEventListener('click', () => starButton.click());
+starButton.addEventListener('click', () => {
+  if (starButton.hidden || flight.classList.contains('flying')) return;
+  flight.classList.add('flying');
+  starButton.classList.add('lit');
+  pathMotion.beginElement();
+  notice.textContent = '你点亮了一颗好奇星，纸飞机出发了。';
+});
+
+function syncMotion() {
+  syncClouds();
+  const paused = motionPreference.matches || manuallyPaused;
   document.body.classList.toggle('motion-paused', paused);
-  scene?.setPaused(paused);
-  if (!motionPreference.matches) loadScene();
+  motionToggle.hidden = motionPreference.matches;
+  motionToggle.setAttribute('aria-pressed', String(paused));
+  motionToggle.title = paused ? '开启动效' : '关闭动效';
+  motionToggle.setAttribute('aria-label', motionToggle.title);
+  starButton.hidden = paused;
+  if (paused) {
+    if (flight.classList.contains('flying')) pathMotion.endElement();
+    finishFlight();
+    scene?.reset();
+  }
 }
-
-async function loadScene() {
-  if (scene || loading || motionPreference.matches) return;
-  root.dataset.sceneState = 'loading';
-  loading = import('./assets/universe-scene.js?v=relief2').then(({ createUniverse }) => {
-    scene = createUniverse({
-      root,
-      paused: manuallyPaused,
-      onReady() {
-        motionToggle.hidden = motionPreference.matches;
-        starButton.hidden = manuallyPaused || motionPreference.matches;
-      },
-      onError() { motionToggle.hidden = starButton.hidden = true; },
-    });
-    scene.setTheme(theme);
-    scene.setFocus(focusedProject);
-    scene.setPaused(manuallyPaused || motionPreference.matches);
-  }).catch(() => {
-    root.dataset.sceneState = 'fallback';
-    starButton.hidden = true;
-  });
-}
-
 motionToggle.addEventListener('click', () => {
   manuallyPaused = !manuallyPaused;
-  syncMotionControl();
+  syncMotion();
 });
+motionPreference.addEventListener('change', syncMotion);
+syncMotion();
 
-themeToggle.hidden = false;
-themeToggle.addEventListener('click', () => {
-  theme = theme === 'stars' ? 'midnight' : 'stars';
-  root.dataset.theme = theme;
-  themeToggle.setAttribute('aria-pressed', String(theme === 'midnight'));
-  themeToggle.title = theme === 'midnight' ? '切换到星空' : '切换到深夜';
-  themeToggle.setAttribute('aria-label', themeToggle.title);
-  document.querySelector('meta[name="theme-color"]').content = theme === 'midnight' ? '#0a101b' : '#111e2c';
-  scene?.setTheme(theme);
-});
-
-function focusProject(project) {
-  focusedProject = project;
-  scene?.setFocus(project);
-}
-
-document.querySelectorAll('.work-card').forEach(card => {
-  const project = card.dataset.project;
-  card.addEventListener('pointerenter', () => focusProject(project));
-  card.addEventListener('pointermove', event => {
-    if (event.pointerType === 'touch' || manuallyPaused || motionPreference.matches) return;
-    const rect = card.getBoundingClientRect();
-    const x = (event.clientX - rect.left) / rect.width;
-    const y = (event.clientY - rect.top) / rect.height;
-    card.style.setProperty('--x', x * 100 + '%');
-    card.style.setProperty('--rx', (0.5 - y) * 5 + 'deg');
-    card.style.setProperty('--ry', (x - 0.5) * 7 + 'deg');
-  });
-  card.addEventListener('pointerleave', () => {
-    for (const key of ['--x', '--rx', '--ry']) card.style.removeProperty(key);
-    focusProject(document.querySelector('.card-link:focus-visible')?.closest('.work-card').dataset.project ?? null);
-  });
-  card.addEventListener('focusin', () => focusProject(project));
-  card.addEventListener('focusout', () => focusProject(null));
-});
-
-// 点按天空放出星尘；整张作品卡始终一次点击直达官网。
-root.querySelector('.vista').addEventListener('click', event => {
-  if (!scene || manuallyPaused || motionPreference.matches) return;
-  const bounds = event.currentTarget.getBoundingClientRect();
-  if (starButton.contains(event.target)) {
-    const star = starButton.getBoundingClientRect();
-    scene.spark(star.left + star.width / 2 - bounds.left, star.top + star.height / 2 - bounds.top);
-    notice.textContent = '你点亮了一颗好奇星。';
-  } else {
-    scene.spark(event.clientX - bounds.left, event.clientY - bounds.top);
+// 星球浮雕独立于云层，仅在鼠标进入插画时创建。
+let pointer;
+planet.addEventListener('pointermove', async event => {
+  if (event.pointerType !== 'mouse' || motionPreference.matches || manuallyPaused) return;
+  pointer = event;
+  if (root.dataset.sceneState === 'poster') {
+    root.dataset.sceneState = 'loading';
+    try {
+      const { createUniverse } = await sceneModule();
+      await planet.querySelector('img').decode();
+      scene = createUniverse(root);
+    } catch {
+      root.dataset.sceneState = 'fallback';
+    }
   }
+  if (pointer && !motionPreference.matches && !manuallyPaused) scene?.move(pointer);
 });
-
-motionPreference.addEventListener('change', syncMotionControl);
-if (motionPreference.matches) document.body.classList.add('motion-paused');
-if ('requestIdleCallback' in window) requestIdleCallback(loadScene, { timeout: 1400 });
-else setTimeout(loadScene, 200);
-
-window.addEventListener('pagehide', event => {
-  if (!event.persisted) scene?.dispose();
+planet.addEventListener('pointerleave', () => {
+  pointer = null;
+  scene?.move(null);
 });
+window.addEventListener('pagehide', () => scene?.reset());

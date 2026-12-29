@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FErecord · 云上共读</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f1f5fa;color:#173353;font:15px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+main{width:min(94%,1360px);margin:0 auto;padding:24px 0 48px}
+header,nav,.tabs,aside{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,nav{justify-content:space-between}
+h1{margin:0;font-size:25px;letter-spacing:.02em}
+small{letter-spacing:.1em;font-size:12px}
+nav{margin:14px 0}
+.tabs{gap:3px;background:#e2eaf4;padding:4px;border-radius:12px}
+button{cursor:pointer;background:none;color:inherit;border:none;border-radius:9px;padding:8px 15px;line-height:1.4;font-family:inherit;font-size:14px}
+button[aria-pressed=true]{background:white;box-shadow:0 2px 5px #34577b19;color:#164f94;font-weight:600}
+figure{margin:0;display:grid;justify-items:center}
+img{display:block;width:100%;max-height:calc(100svh - 210px);border-radius:16px;box-shadow:0 14px 32px #25467716}
+figure a{display:block;width:min(100%,max(720px,calc((100svh - 210px)*1.6)))}
+figure.mobile a{width:min(100%,390px)}
+.mobile img{max-height:none}
+figcaption{text-align:center;margin:16px 0;color:#395574}
+aside{border-top:1px solid #cfdaea;padding-top:16px;justify-content:space-between}
+p{margin:0;max-width:72ch}
+a{color:#175695;text-underline-offset:4px}
+[hidden]{display:none}
+@media(max-width:800px),(max-height:660px){img{max-height:none}button{padding:8px 10px;font-size:13px}h1{font-size:21px}main{padding-top:14px}}
+</style>
+<main>
+<header><h1>云上共读</h1><small>FErecord　/　首页主体研究　·　静帧</small></header>
+<nav aria-label="切换设计对比">
+<div class="tabs" role="group" aria-label="主体方案" id="version">
+<button data-v="a">原稿</button><button data-v="f">只加前景云</button><button data-v="b">只换主体</button><button data-v="c">完整提案</button>
+</div>
+<div class="tabs" role="group" aria-label="环境" id="light"><button data-v="day">云端</button><button data-v="night">星空</button></div>
+<div class="tabs" role="group" aria-label="画面尺寸" id="screen"><button data-v="d">桌面</button><button data-v="m">手机</button></div>
+</nav>
+<figure>
+<a href="dc.webp" target="_blank" title="查看原尺寸"><img src="dc.webp" alt="少年与藏狐在云上共读"></a>
+<figcaption aria-live="polite"></figcaption>
+</figure>
+<aside><p>建议保留共读的姿态和球底的冷色反光。定稿时把人物稍微缩小，给草坡和星球多留一点空间。</p><a href="hero.webp">查看透明主体稿 ↗</a></aside>
+</main>
+<script>
+const state={version:'c',light:'day',screen:matchMedia('(max-width:650px)').matches?'m':'d'};
+const hints={
+a:'原稿的星球轮廓完整，球底和草坡都偏暖。留意它与白云之间的分界。',
+f:'同一帧远云。近云掠过球底，空间更清楚，球面的暖色仍然突出。',
+b:'共读姿态更亲近，星球下方接住蓝天的颜色。没有遮挡时，球底仍然完整露出。',
+c:'薄云只遮住右下的部分球面。沿着书页、靴尖看到云海，人物和画框都保持清楚。',
+n:'原稿切到星空后，人物与星球仍然保留了日间的明暗关系。',
+s:'夜间光色示意。暖光集中在书页和脸上，星球暗面收进蓝色夜空。'
+};
+function show(){
+ const night=state.light==='night';
+ const key=night?(state.version==='a'?'n':'s'):state.version;
+ document.querySelectorAll('button').forEach(button=>{
+   button.hidden=night&&['f','b'].includes(button.dataset.v);
+   button.setAttribute('aria-pressed',state[button.parentElement.id]===button.dataset.v);
+ });
+ const figure=document.querySelector('figure'), img=document.querySelector('img');
+ figure.classList.toggle('mobile',state.screen==='m');
+ img.src=state.screen+key+'.webp';
+ img.parentElement.href=img.src;
+ img.alt=hints[key];
+ document.querySelector('figcaption').textContent=hints[key];
+}
+document.querySelectorAll('button').forEach(button=>button.onclick=()=>{
+ state[button.parentElement.id]=button.dataset.v;
+ if(state.light==='night'&&state.version!=='a')state.version='c';
+ show();
+});
+show();
+</script>
+</html>

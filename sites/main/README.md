@@ -1,6 +1,6 @@
 # ferecord 主站
 
-原生 HTML/CSS/JavaScript 作品墙，Three.js 增强纸雕星空和作品卡交互。直接部署 `public/`，包含打包后的模块、字体和图片；产品内容与入口可在 3D 不可用时正常展示。
+原生 HTML/CSS/JavaScript 作品墙，默认云端，可切换纸雕星空。白天使用 Three.js 和 WebGL 2 渲染体积云，鼠标移入星球后按需创建浮雕。直接部署 `public/`，包含打包后的模块、字体和图片；产品内容与入口可在 3D 不可用时正常展示。
 
 ## 预览
 
@@ -10,7 +10,7 @@
 python3 -m http.server 4173 --bind 127.0.0.1 --directory sites/main/public
 ```
 
-打开 <http://127.0.0.1:4173/>。右上角可切换星空和深夜，也可以暂停动画。
+打开 <http://127.0.0.1:4173/>。右上角可切换云端和星空，也可以关闭动效。点按纸飞机或金星可播放一次飞行。
 
 ## 修改背景
 
@@ -22,9 +22,10 @@ npm run build:scene
 npm run check
 ```
 
-- `src/universe-relief.js` 维护主插画的 11 个网格、纹理坐标、视角和悬空物体的运动。
-- `src/universe-scene.js`：3D 纸页、星轨、星尘、鼠标视差、场景联动、渲染生命周期。
-- `public/home.js`：懒加载背景、主题、统一暂停、作品卡交互与星星反馈。
+- `src/cloud-volume.js` 维护远近体积云的密度、光照、逐帧累积与降档逻辑，使用同一个时钟驱动书页和草叶。
+- `src/universe-relief.js` 维护主插画的连续浮雕曲面、转动受光和昼夜着色。
+- `src/universe-scene.js`：鼠标视差、局部按需渲染、WebGL 丢失与恢复。
+- `public/home.js`：按需加载浮雕、主题、动效开关和金星互动。
 - `public/styles.css`：静态首页、作品区排版与悬停效果、响应式布局、低动态样式。
 - `public/assets/universe-scene.js`：esbuild 打包的浏览器模块，修改源文件后一起更新。
 
@@ -34,7 +35,11 @@ npm run check
 
 ## 场景素材
 
-- `public/assets/little-universe.webp` 是原版 1200×800 透明插画，静态首屏和 WebGL 纹理共用此图。换图时需核对分层曲面、金星与两颗小行星的边界以及飞页起点。
-- `public/assets/paper-sky.webp` 为纸雕星空，纸纹和云层随背景一起移动。旧版云团模型保留归档，当前首页不加载。
+- `public/assets/reading.webp` 是 1254×1254 透明插画，静态首屏、光照遮罩和 WebGL 纹理共用。换图时需核对浮雕、书页和草叶锚点、金星热区及球底的近云位置。
+- `public/assets/paper-sky.webp` 为纸雕星空，亮色模式的横版和竖版云海分别为 `cloud-sea.webp` 和 `cloud-sea-mobile.webp`。
+- `public/assets/cumulus.webp` 为透明积云，仅在首屏、静态模式和 WebGL 不可用时展示，位置由 `public/styles.css` 的 `.sky` 和 `.mist` 伪元素控制。
+- 纸飞机与虚线轨迹在 `public/index.html` 的内嵌 SVG 中，飞行复用同一条路径。
 
-设计和验证记录见[星空作品墙](../../docs/homepage-paper-sky.md)。
+测试云层时先启动上面的预览服务。在安装了 Playwright、Chrome 和 WebKit 的环境中执行 `node scripts/check-clouds.mjs`，也可以通过 `PLAYWRIGHT_MODULE` 指定本机 Playwright 模块路径。
+
+设计和验证记录见[云端首页](../../docs/homepage-clouds.md)。

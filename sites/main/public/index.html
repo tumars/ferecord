@@ -3,20 +3,25 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#111e2c">
+    <meta name="theme-color" content="#a5d6fa">
     <meta name="description" content="ferecord 的小小作品宇宙。用 Tibi 提比读英文，在 Artclue 画海看画，跟 MoveBits 的水獭动一分钟。">
     <meta name="robots" content="noindex, nofollow">
     <meta property="og:title" content="ferecord · 好奇心的小小宇宙">
     <meta property="og:description" content="读一篇文章，遇见一幅画，跟着节拍动一分钟。">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.ferecord.com/">
-    <meta property="og:image" content="https://www.ferecord.com/assets/little-universe.webp">
+    <meta property="og:image" content="https://www.ferecord.com/assets/reading.webp">
     <title>ferecord · 好奇心的小小宇宙</title>
     <link rel="icon" href="/assets/favicon.svg?v=fe-refined" type="image/svg+xml">
-    <link rel="preload" href="/assets/little-universe.webp" as="image" type="image/webp">
+    <link rel="preload" href="/assets/reading.webp" as="image" type="image/webp">
     <link rel="preload" href="/assets/noto-sans-sc.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="/styles.css?v=relief">
-    <script src="/home.js?v=relief2" defer></script>
+    <script>
+      try {
+        if (localStorage.getItem('ferecord-theme') === 'night') document.documentElement.dataset.theme = 'night';
+      } catch {}
+    </script>
+    <link rel="stylesheet" href="/styles.css?v=reading1">
+    <script src="/home.js?v=reading1" defer></script>
     <script src="/assets/analytics.js" data-analytics-site="main" defer></script>
   </head>
   <body>
@@ -27,7 +32,8 @@
       </defs>
     </svg>
 
-    <div class="universe" data-theme="stars" data-scene-state="poster">
+    <div class="universe" data-scene-state="poster">
+      <div class="sky" aria-hidden="true"></div>
       <header class="site-header">
         <a class="brand" href="/" aria-label="FErecord · 首页">
           <img src="/assets/favicon.svg?v=fe-refined" width="32" height="32" alt="">
@@ -38,29 +44,63 @@
           <a href="https://blog.ferecord.com">随笔 <svg aria-hidden="true"><use href="#external"/></svg></a>
         </nav>
         <div class="scene-controls">
-          <button class="theme-toggle" type="button" aria-pressed="false" title="切换到深夜" aria-label="切换到深夜" hidden>
+          <button class="theme-toggle" type="button" aria-pressed="false" title="切换到星空" aria-label="切换到星空" hidden>
             <svg aria-hidden="true" viewBox="0 0 24 24"><path class="moon" d="M20.6 14A9 9 0 0 1 10 3.4 9 9 0 1 0 20.6 14Z"/><path class="sun" d="M17 12a5 5 0 1 1-10 0 5 5 0 0 1 10 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20m0-16-1.5 1.5m-13 13L4 20"/></svg>
           </button>
-          <button class="motion-toggle" type="button" aria-pressed="false" aria-label="暂停动画" title="暂停动画" hidden>
+          <button class="motion-toggle" type="button" aria-pressed="false" aria-label="关闭动效" title="关闭动效" hidden>
             <svg aria-hidden="true" viewBox="0 0 24 24"><path class="pause" d="M8 5v14M16 5v14"/><path class="play" d="M7 4v16l12-8Z"/></svg>
           </button>
         </div>
       </header>
 
-      <main id="works">
+      <main>
         <section class="work-universe" aria-labelledby="page-title">
-          <h1 id="page-title">把好奇心，<br><strong>做成小世界。</strong></h1>
-
           <div class="vista">
-            <div class="sky" aria-hidden="true"></div>
+            <h1 id="page-title">把好奇心，<br><strong>做成小世界。</strong></h1>
+            <svg class="flight" aria-hidden="true" viewBox="0 0 320 150">
+              <path id="flight-path" class="trail" d="M5 139C72 143 163 101 153 66C144 37 98 65 121 91C142 115 204 83 263 41"/>
+              <g class="plane">
+                <circle r="55" fill="transparent"/>
+                <animateMotion begin="indefinite" dur="1.65s" rotate="auto" calcMode="paced">
+                  <mpath href="#flight-path"/>
+                </animateMotion>
+                <path fill="#d64a22" d="M-13 -4L-12 14 42 0Z"/>
+                <path fill="#ff9861" d="M-12 14L-2 3 42 0Z"/>
+                <path fill="#ff7745" d="M-37 -24L42 0 -13 -4Z"/>
+                <path fill="#fff9ec" d="M-28 -21L-23 -20 -5 -3 -9 -4Z"/>
+                <path fill="#ff602a" d="M-25 25L-3 2 42 0Z"/>
+                <path fill="#fff9ec" d="M-15 21L3 2 8 2 -7 18Z"/>
+              </g>
+            </svg>
             <div class="planet">
-              <img src="/assets/little-universe.webp" width="1200" height="800" alt="星空里，少年和戴花的藏狐坐在小星球上一起读书，旁边立着一幅海景画" fetchpriority="high">
-              <button class="curiosity-star" type="button" aria-label="点亮好奇星" title="点亮好奇星" hidden></button>
+              <img src="/assets/reading.webp" width="1254" height="1254" alt="少年和戴花的藏狐坐在小星球上一起读书，旁边立着一幅海景画" fetchpriority="high">
+              <div class="scene-backdrop" aria-hidden="true"></div>
+              <svg class="breeze" viewBox="0 0 1254 1254" aria-hidden="true">
+                <defs>
+                  <linearGradient id="leaf" x2=".3" y2="1">
+                    <stop stop-color="#fffcac"/><stop offset="1" stop-color="#839542"/>
+                  </linearGradient>
+                  <linearGradient id="page" x2=".2" y2="1">
+                    <stop stop-color="#fffef5"/><stop offset="1" stop-color="#f7d59d"/>
+                  </linearGradient>
+                </defs>
+                <path class="page-tip" fill="url(#page)" stroke="#fffbe6" stroke-width="2"/>
+                <path class="grass" fill="url(#leaf)"/>
+              </svg>
+              <div class="mist" aria-hidden="true"></div>
+              <svg class="gold-star" viewBox="0 0 60 66" aria-hidden="true">
+                <path fill="#f7ba4b" d="M30 0 39 24 60 33 39 41 30 66 21 41 0 33 21 24Z"/>
+                <path fill="#fff3ae" d="M30 0V33L21 24M0 33H30L21 24"/>
+                <path fill="#ffdb7d" d="M60 33H30V0L39 24Z"/>
+                <path fill="#cb801e" d="M30 66V33H60L39 41Z"/>
+                <path fill="#e49a29" d="M0 33H30V66L21 41Z"/>
+                <path fill="#fff8cd" d="M30 14L32 31 49 33 32 34 30 52 28 34 11 33 28 31Z"/>
+              </svg>
+              <button class="curiosity-star" type="button" aria-label="点亮好奇星，放飞纸飞机" title="点亮好奇星，放飞纸飞机" hidden></button>
             </div>
-            <div class="scene-backdrop" aria-hidden="true"></div>
             <span class="sr-only scene-notice" role="status" aria-live="polite"></span>
           </div>
-          <div class="work-stage">
+          <div class="work-stage" id="works">
             <article class="work-card tibi-card" data-project="tibi" aria-labelledby="tibi-title">
               <a class="card-link" href="https://tibi.ferecord.com" aria-labelledby="tibi-title tibi-tagline">
                 <img class="app-icon" src="/assets/tibi-icon.webp" alt="" width="64" height="64">
