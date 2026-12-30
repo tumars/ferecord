@@ -31,6 +31,7 @@ Choose the museum in the collection directory, then open a work for its artist, 
 The Artclue iPhone app includes text and images for offline reading. Download high-resolution images before you leave. The interactive website requires a connection.
 
 - Official website: https://artclue.ferecord.com/
+- Artclue (画海, Huahai) offers 234 free works on the web. The iPhone app is free to download. Some content requires unlocking in the app. Bundled content works offline. Original images require an initial download.
 - iOS App Store: https://apps.apple.com/app/id6832430652
 - Full machine-readable knowledge digest: https://artclue.ferecord.com/llms-full.txt
 - Multilingual static knowledge editions:
