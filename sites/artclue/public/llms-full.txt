@@ -1633,7 +1633,7 @@ Close looking:
 
 ### The Arnolfini Portrait — Jan van Eyck (1434)
 URL: https://artclue.ferecord.com/works/arnolfini-portrait/
-Period: Northern Renaissance · Medium: Oil paint, oak board · Size: 82.2 × 60 cm · Location: National Gallery, London
+Period: Northern Renaissance · Medium: Oil paint, oak board · Size: 82.2 × 60 cm · Location: National Gallery, London · Reference: https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait
 
 A convex mirror reveals unseen visitors at the door—and Jan van Eyck signs the wall like a witness.
 
@@ -1675,7 +1675,7 @@ Close looking:
 
 ### The Ambassadors — Hans Holbein the Younger (1533)
 URL: https://artclue.ferecord.com/works/the-ambassadors/
-Period: Northern Renaissance · Medium: Oil paint, oak board · Size: 207 × 209 cm · Location: National Gallery, London
+Period: Northern Renaissance · Medium: Oil paint, oak board · Size: 207 × 209.5 cm · Location: National Gallery, London · Reference: https://www.nationalgallery.org.uk/paintings/hans-holbein-the-younger-the-ambassadors
 
 A bizarre smear floats at their feet—walk to the side and glance back to see its chilling true form.
 
@@ -2668,7 +2668,7 @@ Close looking:
 
 ### The Agony in the Garden — Giovanni Bellini (c. 1458 – 1460)
 URL: https://artclue.ferecord.com/works/bellini-agony-in-the-garden-bellini/
-Period: Venetian School · Medium: Tempera on panel · Size: 81 × 127 cm · Location: National Gallery, London
+Period: Venetian School · Medium: Tempera on panel · Size: 80.4 × 127 cm · Location: National Gallery, London · Reference: https://www.nationalgallery.org.uk/paintings/giovanni-bellini-the-agony-in-the-garden
 
 In the quiet night before betrayal, Giovanni Bellini lets a breaking dawn over barren hills speak for Christ.
 
@@ -3046,7 +3046,7 @@ Close looking:
 
 ### Belshazzar’s Feast — Rembrandt van Rijn (c. 1635 – 1638)
 URL: https://artclue.ferecord.com/works/rembrandt-belshazzar-s-feast-rembrandt/
-Period: Baroque · Medium: Oil on canvas · Size: 167.6 × 209.2 cm · Location: National Gallery, London
+Period: Baroque · Medium: Oil on canvas · Size: 167.6 × 209.2 cm · Location: National Gallery, London · Reference: https://www.nationalgallery.org.uk/paintings/rembrandt-belshazzar-s-feast
 
 A lavish royal banquet snaps into panic as glowing letters flare across the dark wall.
 
@@ -3060,7 +3060,7 @@ Close looking:
 
 ### The Milkmaid — Johannes Vermeer (c. 1657 – 1658)
 URL: https://artclue.ferecord.com/works/vermeer-the-milkmaid-vermeer/
-Period: Baroque · Medium: Oil on canvas · Size: 45.5 × 41 cm · Location: Rijksmuseum, Amsterdam
+Period: Baroque · Medium: Oil on canvas · Size: 45.5 × 41 cm · Location: Rijksmuseum, Amsterdam · Reference: https://www.rijksmuseum.nl/en/collection/object/The-Milkmaid--42dd0e658c2979aec8e144d2357c55c0
 
 Dutch painters often mocked kitchen maids; Vermeer gave this one the weight of a statue.
 
@@ -3424,7 +3424,7 @@ Close looking:
 
 ### The Boulevard Montmartre on a Winter Morning — Camille Pissarro (1897)
 URL: https://artclue.ferecord.com/works/pissarro-the-boulevard-montmartre-on-a-winter-morning/
-Period: Impressionism · Medium: Oil on canvas · Size: 64.8 × 81.3 cm · Location: Metropolitan Museum of Art, New York
+Period: Impressionism · Medium: Oil on canvas · Size: 64.8 × 81.3 cm · Location: Metropolitan Museum of Art, New York · Reference: https://www.metmuseum.org/art/collection/search/437310
 
 After decades painting country mud, an ageing Camille Pissarro moved high above a Paris boulevard to watch the city wake.
 
@@ -3438,7 +3438,7 @@ Close looking:
 
 ### A Bar at the Folies-Bergère — Édouard Manet (1882)
 URL: https://artclue.ferecord.com/works/manet-a-bar-at-the-folies-bergere/
-Period: Realism · Medium: Oil on canvas · Size: 96 × 130 cm · Location: Courtauld Gallery, London
+Period: Realism · Medium: Oil on canvas · Size: 96 × 130 cm · Location: Courtauld Gallery, London · Reference: https://courtauld.ac.uk/highlights/a-bar-at-the-folies-bergere/
 
 Chandeliers blaze and crowds swirl in the vast mirror behind her—so why does the barmaid look utterly detached?
 
@@ -3578,7 +3578,7 @@ Close looking:
 
 ### The Theatre Box — Pierre-Auguste Renoir (1874)
 URL: https://artclue.ferecord.com/works/renoir-la-loge/
-Period: Impressionism · Medium: Oil on canvas · Size: 80 × 63.5 cm · Location: Courtauld Gallery, London
+Period: Impressionism · Medium: Oil on canvas · Size: 80 × 63.5 cm · Location: Courtauld Gallery, London · Reference: https://courtauld.ac.uk/highlights/la-loge-the-theatre-box/
 
 At the Paris Opera, not an inch of the stage appears—so what are this dressed-up couple actually watching?
 
@@ -3634,7 +3634,7 @@ Close looking:
 
 ### The Potato Eaters — Vincent van Gogh (1885)
 URL: https://artclue.ferecord.com/works/van-gogh-the-potato-eaters/
-Period: Post-Impressionism · Medium: Oil on canvas · Size: 82 × 114 cm · Location: Van Gogh Museum Amsterdam
+Period: Post-Impressionism · Medium: Oil on canvas · Size: 82 × 114 cm · Location: Van Gogh Museum Amsterdam · Reference: https://www.vangoghmuseum.nl/en/collection/s0005V1962
 
 Before his love affair with yellow, Vincent van Gogh used earthy mud-tones to paint a rough peasant supper.
 
@@ -3648,7 +3648,7 @@ Close looking:
 
 ### Sunflowers — Vincent van Gogh (1888)
 URL: https://artclue.ferecord.com/works/van-gogh-sunflowers-van-gogh-series/
-Period: Post-Impressionism · Medium: Oil on canvas · Size: 92.1 × 73 cm · Location: National Gallery, London
+Period: Post-Impressionism · Medium: Oil on canvas · Size: 92.1 × 73 cm · Location: National Gallery, London · Reference: https://www.nationalgallery.org.uk/paintings/vincent-van-gogh-sunflowers
 
 Yellow painted almost entirely in yellow, this blazing bouquet was meant to welcome Gauguin to his guest room.
 
@@ -3662,7 +3662,7 @@ Close looking:
 
 ### Self-Portrait with Bandaged Ear — Vincent van Gogh (1889)
 URL: https://artclue.ferecord.com/works/van-gogh-self-portrait-with-bandaged-ear/
-Period: Post-Impressionism · Medium: Oil on canvas · Size: 60.5 × 50 cm · Location: Courtauld Gallery, London
+Period: Post-Impressionism · Medium: Oil on canvas · Size: 60.5 × 50 cm · Location: Courtauld Gallery, London · Reference: https://gallerycollections.courtauld.ac.uk/object-p-1948-sc-175
 
 Home from hospital after severing his ear, Van Gogh stands bandaged in his studio—calm, unsentimental, unbroken.
 
@@ -3676,7 +3676,7 @@ Close looking:
 
 ### Bathers at Asnières — Georges Seurat (1884)
 URL: https://artclue.ferecord.com/works/seurat-bathers-at-asnieres/
-Period: Post-Impressionism · Medium: Oil on canvas · Size: 201 × 301.5 cm · Location: National Gallery, London
+Period: Post-Impressionism · Medium: Oil on canvas · Size: 201 × 300 cm · Location: National Gallery, London · Reference: https://www.nationalgallery.org.uk/paintings/georges-seurat-bathers-at-asnieres
 
 Working-class boys bathing on a summer afternoon, elevated by Georges Seurat to a monumental classical frieze.
 
@@ -3690,7 +3690,7 @@ Close looking:
 
 ### Models — Georges Seurat (1886 – 1888)
 URL: https://artclue.ferecord.com/works/seurat-models-seurat/
-Period: Post-Impressionism · Medium: Oil on canvas · Size: 200 × 249.9 cm · Location: Barnes Foundation, Philadelphia
+Period: Post-Impressionism · Medium: Oil on canvas · Size: 200 × 249.9 cm · Location: Barnes Foundation, Philadelphia · Reference: https://collection.barnesfoundation.org/objects/6994/Models-%28Poseuses%29/information
 
 Mocked for figures as stiff as puppets, Seurat brought his tiny dots indoors to paint three studio nudes.
 
@@ -3704,7 +3704,7 @@ Close looking:
 
 ### Young Woman Powdering Herself — Georges Seurat (1889 – 1890)
 URL: https://artclue.ferecord.com/works/seurat-young-woman-powdering-herself/
-Period: Post-Impressionism · Medium: Oil on canvas · Size: 95.5 × 79.5 cm · Location: Courtauld Gallery, London
+Period: Post-Impressionism · Medium: Oil on canvas · Size: 95.5 × 79.5 cm · Location: Courtauld Gallery, London · Reference: https://courtauld.ac.uk/highlights/young-woman-powdering-herself/
 
 Fiercely private in life, Seurat tucked both his secret lover and himself inside this boudoir.
 
@@ -3802,7 +3802,7 @@ Close looking:
 
 ### The Red Studio — Henri Matisse (1911)
 URL: https://artclue.ferecord.com/works/matisse-the-red-studio/
-Period: Modern Art · Medium: Oil on canvas · Size: 181 × 219.1 cm · Location: Museum of Modern Art, New York
+Period: Modern Art · Medium: Oil on canvas · Size: 181 × 219.1 cm · Location: Museum of Modern Art, New York · Reference: https://www.moma.org/collection/works/78389
 
 A flood of red swallows the whole room, sparing only the artworks inside it.
 
@@ -3892,7 +3892,7 @@ Close looking:
 
 ### Guernica — Pablo Picasso (1937)
 URL: https://artclue.ferecord.com/works/picasso-guernica-picasso/
-Period: Modern Art · Medium: Oil on canvas · Size: 349 × 776 cm · Location: Reina Sofía Museum, Madrid · Reference: https://zh.wikipedia.org/zh-cn/%E6%A0%BC%E5%B0%94%E5%B0%BC%E5%8D%A1%20(%E7%BB%98%E7%94%BB)
+Period: Modern Art · Medium: Oil on canvas · Size: 349.3 × 776.6 cm · Location: Reina Sofía Museum, Madrid · Reference: https://www.museoreinasofia.es/colecciones/obra/guernica/
 
 No warplanes appear—only black, white, grey, and screaming with nowhere left to run.
 
@@ -4104,7 +4104,7 @@ Jackson Pollock never stretched this canvas on an easel; he laid it flat on the 
 
 ### Campbell’s Soup Cans — Andy Warhol (1962)
 URL: https://artclue.ferecord.com/works/warhol-campbell-s-soup-cans/
-Period: Modern Art · Medium: Synthetic polymer paint, canvas (series of 32 pieces) · Size: 246.4 × 414 cm · Location: Museum of Modern Art, New York
+Period: Modern Art · Medium: Synthetic polymer paint, canvas (series of 32 pieces) · Size: 246.4 × 414 cm · Location: Museum of Modern Art, New York · Reference: https://www.moma.org/collection/works/79809
 
 Thirty-two red-and-white soup cans lined a gallery wall, marching the supermarket aisle straight into fine art.
 
